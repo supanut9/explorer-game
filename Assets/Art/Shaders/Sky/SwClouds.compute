@@ -1,0 +1,292 @@
+// Paints the cumulus clouds: marches through a bent cloud layer and stores the whole sky as one flat picture.
+// A few blocks are painted per frame, spread evenly over the picture, so every frame costs the same.
+// Result: r light that went straight through, g light that bounced on its way, b skylight (square roots), a cover. Premultiplied,
+// and without colour, so the sky shader can tint them with the light of this very moment.
+#pragma kernel BakeShape
+#pragma kernel Soften
+#pragma kernel Roofs
+#pragma kernel Slopes
+#pragma kernel Paint
+#pragma kernel Night
+
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Common.hlsl"
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/GlobalSamplers.hlsl"
+#include "Assets/Art/Shaders/SwGlobals.hlsl"
+#define SW_SKY_PAINTER
+#include "Assets/Art/Shaders/Sky/SwSkyCommon.hlsl"
+
+RW_TEXTURE3D(unorm float4, _ShapeOut);
+RW_TEXTURE2D(float4, _SoftOut);
+RW_TEXTURE2D(float4, _MapOut);
+RW_TEXTURE2D(unorm float4, _DomeOut);
+RW_TEXTURE2D(float4, _NightOut);
+TEXTURE3D(_Shape);
+TEXTURE2D(_Soft);
+TEXTURE2D(_Map);
+
+float4 _Eye;      // xz eye position in the drifting layer, y eye height, w seconds of billowing
+float4 _Light;    // xyz direction to the sun or moon
+float4 _Cover;    // x how much of the sky is covered, 0..1
+float4 _Blocks;   // xy stride, zw offset of the 8 x 8 blocks painted this frame
+float4 _DomeSize; // x pixels, y 1 / pixels
+float4 _MapArea;  // xy centre in the drifting layer, z size in metres, w 1 / size
+float4 _Home;     // xy where the island's middle lies in the drifting layer
+float4 _Star0, _Star1, _Star2; // rows that turn a direction into the star map, whose y axis is the pole of the milky way
+float4 _Glow;     // x milky way, y aurora, z seconds, w which quarter of the rows
+
+#define MAP_RES 512
+#define STEPS 80
+
+// ------------------------------------------------------------------ building block: tiling 3D billows
+uint3 Scramble(uint3 v)
+{
+    v = v * 1664525u + 1013904223u;
+    v.x += v.y * v.z; v.y += v.z * v.x; v.z += v.x * v.y;
+    v = v ^ (v >> 16u);
+    v.x += v.y * v.z; v.y += v.z * v.x; v.z += v.x * v.y;
+    return v;
+}
+
+float3 Lattice(int3 c, int cells, uint seed)
+{
+    uint3 u = uint3(c + cells) % uint(cells) + seed;
+    return float3(Scramble(u) & 0xffffu) / 65535.0;
+}
+
+// Round lumps: 1 at the heart of a lump, 0 between them.
+float Lumps(float3 p, int cells, uint seed)
+{
+    p *= float(cells);
+    int3 i = int3(floor(p));
+    float3 f = p - floor(p);
+    float best = 4.0;
+    for (int z = -1; z <= 1; z++)
+        for (int y = -1; y <= 1; y++)
+            for (int x = -1; x <= 1; x++)
+            {
+                int3 o = int3(x, y, z);
+                float3 r = float3(o) + Lattice(i + o, cells, seed) - f;
+                best = min(best, dot(r, r));
+            }
+    return saturate(1.0 - best * 0.95);
+}
+
+[numthreads(4, 4, 4)]
+void BakeShape(uint3 id : SV_DispatchThreadID)
+{
+    float3 p = (float3(id) + 0.5) / 128.0;
+    float big = Lumps(p, 4, 11u) * 0.70 + Lumps(p, 8, 23u) * 0.30;
+    float mid = Lumps(p, 10, 37u) * 0.66 + Lumps(p, 17, 41u) * 0.34;
+    float fine = Lumps(p, 22, 53u) * 0.62 + Lumps(p, 36, 67u) * 0.38;
+    _ShapeOut[id] = float4(big, mid, fine, 1.0);
+}
+
+// The shared noise without its small wrinkles, so clouds are round while their shadows stay where they belong.
+[numthreads(8, 8, 1)]
+void Soften(uint3 id : SV_DispatchThreadID)
+{
+    float2 uv = (float2(id.xy) + 0.5) / 256.0;
+    float2 sum = 0.0;
+    float w = 0.0;
+    for (int y = -6; y <= 6; y++)
+        for (int x = -6; x <= 6; x++)
+        {
+            float2 o = float2(float(x), float(y)) / 6.0;
+            float k = exp(-2.2 * dot(o, o));
+            sum.x += k * SAMPLE_TEXTURE2D_LOD(_SwNoise, sampler_LinearRepeat, uv + o * 0.075, 0).r;
+            sum.y += k * SAMPLE_TEXTURE2D_LOD(_SwNoise, sampler_LinearRepeat, uv + o * 0.085, 0).g;
+            w += k;
+        }
+    sum = saturate((sum / w - 0.5) * 1.22 + 0.5);
+    _SoftOut[id.xy] = float4(sum, 0.0, 1.0);
+}
+
+// ------------------------------------------------------------------ how high the clouds reach, seen from above
+float Roof(float2 q)
+{
+    float n = SAMPLE_TEXTURE2D_LOD(_Soft, sampler_LinearRepeat, q * 0.0016, 0).r * 0.86 + SAMPLE_TEXTURE2D_LOD(_Soft, sampler_LinearRepeat, q * 0.0061, 0).g * 0.14;
+    // over the island the shadows on the ground decide, further out the clouds gather in big heaps with blue between them
+    float away = smoothstep(300.0, 1200.0, length(q - _Home.xy));
+    // the heaps repeat every 2.4 km: turned, bent and shifted, or copies of one cloud would stand in straight rows
+    float2 bent = float2(q.x * 0.83 - q.y * 0.56, q.x * 0.56 + q.y * 0.83) + (SAMPLE_TEXTURE2D_LOD(_Soft, sampler_LinearRepeat, q * 0.000087 + 0.23, 0).rg - 0.5) * 2600.0;
+    float heap = SAMPLE_TEXTURE2D_LOD(_Soft, sampler_LinearRepeat, bent * 0.00041 + 0.31, 0).r;
+    float big = SAMPLE_TEXTURE2D_LOD(_Soft, sampler_LinearRepeat, q * 0.00013 + 0.67, 0).g;
+    n = lerp(n, heap * 0.84 + n * 0.16, away);
+    float cover = _Cover.x + away * (big - 0.55) * 0.4;
+    float c = (n - (0.78 - cover * 0.55)) / 0.42 - 0.03;
+    float tall = lerp(170.0, 520.0, away);
+    return tall * (c > 0.0 ? 1.0 - exp(-2.2 * c) : 2.2 * c);
+}
+
+[numthreads(8, 8, 1)]
+void Roofs(uint3 id : SV_DispatchThreadID)
+{
+    float2 q = _MapArea.xy + ((float2(id.xy) + 0.5) / float(MAP_RES) - 0.5) * _MapArea.z;
+    float r = Roof(q);
+    float2 g = float2(Roof(q + float2(16.0, 0.0)), Roof(q + float2(0.0, 16.0))) - r;
+    _MapOut[id.xy] = float4(r, dot(g, g) / 256.0, 0.0, 1.0);
+}
+
+// Spreads how steep it gets close by, which turns "metres below the roof" into "metres to the cloud".
+[numthreads(8, 8, 1)]
+void Slopes(uint3 id : SV_DispatchThreadID)
+{
+    int2 c = int2(id.xy);
+    float steep = 0.0;
+    for (int y = -3; y <= 3; y += 2)
+        for (int x = -3; x <= 3; x += 2)
+            steep = max(steep, LOAD_TEXTURE2D(_Map, clamp(c + int2(x, y), int2(0, 0), int2(MAP_RES - 1, MAP_RES - 1))).g);
+    _MapOut[id.xy] = float4(LOAD_TEXTURE2D(_Map, c).r, 1.0 / sqrt(1.0 + steep), 0.0, 1.0);
+}
+
+// ------------------------------------------------------------------ the clouds
+#define LUMP_SIZE 600.0
+#define LUMP_BIG 110.0
+#define LUMP_MID 42.0
+#define LUMP_FINE 15.0
+#define LEAN 38.0      // metres the towers sway to the sides
+
+// Metres to the cloud's smooth body: above 0 inside, below 0 outside. h comes back as the height above the cloud base.
+float Body(float3 p, out float h, out float roof)
+{
+    h = p.y + _Eye.y + dot(p.xz, p.xz) * (0.5 / SW_CLOUD_BEND) - SW_CLOUD_BASE;
+    float2 q = p.xz + _Eye.xz;
+    q += float2(sin(h * 0.0125 + q.y * 0.0037), sin(h * 0.0102 + q.x * 0.0031 + 2.0)) * (LEAN * saturate(h / 160.0)) // towers sway, nothing up there is built with a ruler
+       + float2(sin(h * 0.029 + q.y * 0.0071 + 1.0), sin(h * 0.026 - q.x * 0.0067)) * (18.0 * saturate(h / 60.0));
+    float2 m = SAMPLE_TEXTURE2D_LOD(_Map, sampler_LinearClamp, (q - _MapArea.xy) * _MapArea.w + 0.5, 0).rg;
+    roof = m.r;
+    return min(min(m.r - h, m.r - 110.0 + h * 1.5) * m.g, h * 0.9); // the belly is a little narrower than the shoulders, else the sides stand like walls
+}
+
+float Billow(float3 p, float h, float d, float fine)
+{
+    float3 s = float3(p.x + _Eye.x, h - _Eye.w * 1.5, p.z + _Eye.z) / LUMP_SIZE;
+    float3 b = SAMPLE_TEXTURE3D_LOD(_Shape, sampler_LinearRepeat, s, 0).rgb;
+    float up = lerp(0.18, 1.0, saturate(h / 70.0)); // bases stay flat, tops billow
+    float n = (b.r - 0.74) * LUMP_BIG + (b.g - 0.66) * LUMP_MID + (b.b - 0.6) * LUMP_FINE * fine;
+    n *= n > 0.0 ? saturate(1.15 + d / 48.0) : 1.0; // no lost bubbles floating beside a cloud
+    return d + n * up;
+}
+
+[numthreads(8, 8, 1)]
+void Paint(uint3 group : SV_GroupID, uint3 local : SV_GroupThreadID)
+{
+    int2 px = (int2(group.xy) * int2(_Blocks.xy) + int2(_Blocks.zw)) * 8 + int2(local.xy);
+    float2 uv = (float2(px) + 0.5) * _DomeSize.y;
+    float2 rim = uv * 2.0 - 1.0;
+    if (dot(rim, rim) > 1.01) { _DomeOut[px] = float4(0.0, 0.0, 0.0, 0.0); return; }
+
+    float3 dir = SwDomeDir(uv);
+    float t = SwShell(dir, SW_CLOUD_BASE - 14.0 - _Eye.y);
+    float end = SwShell(dir, lerp(1000.0, 640.0, smoothstep(0.10, 0.45, dir.y)) - _Eye.y);
+    float through = 1.0, before = -1.0, last = t;
+    float3 sum = 0.0;
+
+    [loop] for (int i = 0; i < STEPS; i++)
+    {
+        if (t > end || through < 0.02) break;
+        float3 p = dir * t;
+        float h, roof;
+        float d = Body(p, h, roof);
+        float small = 3.0 + t * 0.0024 + float(i) * 0.12;
+        if (d < -70.0) { before = -1.0; last = t; t += clamp((-d - 60.0) * 0.85, small * 3.0, 110.0); continue; }
+        d = Billow(p, h, d, 1.0);
+        if (d <= 0.0) { before = d; last = t; t += max(-d * 0.5, small); continue; }
+        if (before < 0.0)
+        {   // step back to where the surface was crossed, so the shape has no stair steps
+            t = lerp(last, t, saturate(before / (before - d))) + 1.0;
+            p = dir * t;
+            d = Body(p, h, roof);
+            d = max(Billow(p, h, d, 1.0), 1.0);
+        }
+        before = 1.0;
+
+        float dens = saturate(d / 14.0) * 0.10;
+        float stepLen = 6.0 + t * 0.0035;
+
+        // how much cloud lies between here and the light
+        float thick = 0.0, reach = 9.0, at = 4.5, facing = 0.0;
+        [loop] for (int k = 0; k < 5; k++)
+        {
+            float3 lp = p + _Light.xyz * at;
+            float lh, lr;
+            float ld = Body(lp, lh, lr);
+            if (ld > -70.0) ld = Billow(lp, lh, ld, k < 2 ? 1.0 : 0.0);
+            if (k == 1) facing = saturate((d - ld) / at * 0.9 + 0.25);
+            thick += saturate(ld / 24.0) * reach;
+            at += reach * 0.5; reach *= 1.9; at += reach * 0.5;
+        }
+        float above = max(roof - h, 0.0);
+        float3 light = float3(exp(-thick * 0.055) * lerp(0.35, 1.0, facing), exp(-thick * 0.010), exp(-above * 0.0045) * (0.45 + 0.55 * saturate(h / 160.0)));
+
+        float stay = exp(-dens * stepLen);
+        sum += light * (through * (1.0 - stay));
+        through *= stay;
+        t += stepLen;
+    }
+    // square roots keep the dark sides smooth in 8 bits
+    float grain = (frac(52.9829189 * frac(dot(float2(px), float2(0.06711056, 0.00583715)))) - 0.5) / 255.0;
+    _DomeOut[px] = float4(sqrt(saturate(sum)) + grain, (1.0 - through) / 0.98);
+}
+
+// ------------------------------------------------------------------ milky way and aurora, soft things that need no sharp picture
+float4 Noise4(float2 uv) { return SAMPLE_TEXTURE2D_LOD(_SwNoise, sampler_LinearRepeat, uv, 0); }
+
+float3 MilkyWay(float3 dir)
+{
+    float3 d = float3(dot(_Star0.xyz, dir), dot(_Star1.xyz, dir), dot(_Star2.xyz, dir));
+    float2 around = d.xz / max(length(d.xz), 1e-3); // noise laid around the band like a ribbon around a ball
+    float4 n = Noise4(around * (0.52 + 0.45 * d.y) + 0.37);
+    float4 m = Noise4(around * (1.45 + 1.35 * d.y) + 0.11);
+    float4 k = Noise4(around * (3.90 + 3.70 * d.y) + 0.71);
+    float heart = 0.62 + 0.38 * d.x;
+    float y = d.y + (n.g - 0.5) * 0.10;
+    float band = exp(-y * y * lerp(34.0, 15.0, heart));
+    float dust = smoothstep(0.42, 0.66, n.r * 0.50 + m.g * 0.32 + k.r * 0.18) * exp(-y * y * 70.0);
+    float cloud = band * (0.30 + 1.05 * n.b * (0.45 + 0.7 * m.r + 0.4 * k.b)) * heart * (1.0 - 0.82 * dust);
+    float3 c = lerp(float3(0.13, 0.17, 0.34), float3(0.40, 0.29, 0.34), saturate(band * heart * 1.15 - 0.25)) * cloud;
+    float knot = saturate(m.b * n.a * 2.0); knot *= knot;
+    return c + float3(0.30, 0.13, 0.22) * (knot * knot * band * 0.22);
+}
+
+float3 Aurora(float3 dir)
+{
+    float up = max(dir.y, 0.05);
+    float3 sum = 0.0;
+    float t = _Glow.z;
+    float2 slope = dir.xz / up;
+    float blur = max(-2.0 * log2(up) - 0.2, 0.0); // far curtains crowd together, so their threads melt into each other
+    float rise = min(0.75, 1.15 * up);            // and they look less tall, else the layers below would show one by one
+    float4 wander = Noise4(slope * 0.035 + float2(t * 0.0013, -t * 0.0009));
+    float2 bend = (wander.rg - 0.5) * 2.4 + (Noise4(slope * 0.11 + float2(-t * 0.0021, t * 0.0017)).ba - 0.5) * 0.7;
+    [loop] for (int i = 0; i < 22; i++)
+    {
+        float h = (float(i) + 0.5) / 22.0;            // 0 at the bright lower hem, 1 where it fades into space
+        float2 p = slope * (1.0 + h * rise) + bend;
+        float n = SAMPLE_TEXTURE2D_LOD(_SwNoise, sampler_LinearRepeat, float2(p.x * 0.050 + t * 0.0011, p.y * 0.125 - t * 0.0016), max(blur - 2.0, 0.0)).b;
+        float hem = 1.0 - abs(n - 0.5) * 17.0;
+        if (hem <= 0.0) continue;
+        float rays = SAMPLE_TEXTURE2D_LOD(_SwNoise, sampler_LinearRepeat, float2(p.x * 1.10 + p.y * 0.16 + t * 0.0085, p.y * 0.30 - t * 0.0040), blur).r; // upright threads that run along the curtain
+        rays = 0.18 + 2.1 * rays * rays * rays;
+        float fade = smoothstep(0.0, 0.06, h) * exp(-h * (3.6 - 1.9 * min(rays, 1.4)));
+        float3 tint = lerp(lerp(float3(0.10, 1.00, 0.52), float3(0.12, 0.74, 0.80), smoothstep(0.02, 0.30, h)), float3(0.52, 0.18, 0.95), smoothstep(0.22, 0.75, h));
+        sum += tint * (hem * hem * fade * rays);
+    }
+    float north = smoothstep(-0.75, 0.35, dir.z);
+    return sum * (0.150 * north * smoothstep(0.04, 0.26, dir.y) * (0.50 + 1.0 * wander.b));
+}
+
+[numthreads(8, 8, 1)]
+void Night(uint3 id : SV_DispatchThreadID)
+{
+    int2 px = int2(id.xy); // every fourth row at a time, these things move slowly
+    px.y = px.y * 4 + int(_Glow.w);
+    float3 dir = SwDomeDir((float2(px) + 0.5) * _DomeSize.y);
+    float3 c = 0.0;
+    if (dir.y > -0.03)
+    {
+        if (_Glow.x > 0.0) c += MilkyWay(dir) * _Glow.x;
+        if (_Glow.y > 0.0) c += Aurora(dir) * _Glow.y;
+    }
+    _NightOut[px] = float4(c, 1.0);
+}
