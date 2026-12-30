@@ -102,7 +102,7 @@ namespace Stillwind.EditorTools
             Camera eye = Camera.main;
             if (s_Cam == null || eye == null) return;
             string reel = Path.GetDirectoryName(name);
-            if (int.Parse(Path.GetFileName(name)) % s_Step != 0) return;
+            if (!int.TryParse(Path.GetFileName(name), out int number) || number % s_Step != 0) return; // another robot's picture has a name instead
             bool first = s_Step > 1 || name.EndsWith("0000");
             if (first) Directory.CreateDirectory($"{s_Folder}/{reel}");
             s_Go.transform.SetPositionAndRotation(eye.transform.position, eye.transform.rotation);

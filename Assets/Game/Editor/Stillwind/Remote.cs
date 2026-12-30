@@ -42,7 +42,7 @@ namespace Stillwind.EditorTools
 
         static string State() => $"compiling={EditorApplication.isCompiling} updating={EditorApplication.isUpdating} failed={EditorUtility.scriptCompilationFailed} playing={EditorApplication.isPlaying} time={Time.time.ToString("F1", CultureInfo.InvariantCulture)} at={DateTime.Now:HH:mm:ss}";
 
-        static string Run(string[] a)
+        internal static string Run(string[] a)
         {
             switch (a[0])
             {
