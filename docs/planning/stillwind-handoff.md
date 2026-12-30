@@ -8,6 +8,7 @@
 | Mac app | M25 in `Builds/Play/Stillwind.app` and `Builds/Mac/`. |
 | Windows version | `Builds/Windows/Stillwind.exe` has never been started on a PC. |
 | Trailer | `Builds/Stillwind_trailer.mp4` (1080p, 73.5 seconds) and `Builds/Stillwind_trailer_small.mp4`, filmed on 30 December. The raw recordings are gone. `FilmRoll` in the Editor makes new ones in about nine minutes. |
+| Game book | [Stillwind-Game-Book.pdf](../game-book/Stillwind-Game-Book.pdf), 61 pages for players of version 2.0.0, also beside the apps. How to rebuild it: [game-book/README.md](../game-book/README.md) |
 | Report | [Evaluation](../ai-evaluation.md) and [diary](../evaluation/notes.md) |
 | How an AI drives Unity here | [tools/dev/README.md](../../tools/dev/README.md) |
 
@@ -109,8 +110,10 @@ The builds folder is not in git. `Builder.Mac` and `Builder.Windows` make everyt
   9. Windows in Thai, a Thai user name, then both kinds of gamepad.
   10. If loading hangs, switch DirectStorage off in the player settings and build again.
 
-## Decisions before the first commit
-- The new files are about 2,760, 587 MB together, 241 MB of them sounds as WAV. Git LFS is the usual way and is not installed on this Mac. Turning the sounds into OGG would make them much smaller.
+## On GitHub
+- Everything is on the branch `sprint/10` since 31 December. The repository is public and has the MIT licence, so anybody may use the code, the art and the sounds.
+- The pull request into `main` waits until the owner has played the game.
+- Pictures, sounds, models and the book are in Git LFS, about 600 MB. 241 MB of them are sounds as WAV. As OGG they would be much smaller.
 - Analytics, crash reports and ads are off. Unity's own hardware statistics (`submitAnalytics`) are on, as they were in the first game. Decide on that before publishing.
 - "Generate Project Scaffolding", the menu command of the first game, rewrites its scenes. Don't use it any more.
 
