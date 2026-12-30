@@ -1,0 +1,31 @@
+﻿STILLWIND - READ ME FIRST
+
+1. Unpack the whole zip file first (right-click it, then "Extract All").
+   The game does not start from inside the zip.
+2. Open Stillwind.exe.
+3. Windows may say "Windows protected your PC", because this game carries no
+   paid signature. If it comes from somebody you know and trust, click
+   "More info" and then "Run anyway". If you are not sure where it comes from,
+   do not start it.
+4. Some newer Windows 11 computers have "Smart App Control" switched on. It
+   blocks every program without a signature, and this game with it.
+
+Your journey and your photographs are kept in this folder:
+   %USERPROFILE%\AppData\LocalLow\Explorer Game\Stillwind
+Paste that line into the address bar of any folder window to get there.
+
+
+STILLWIND - อ่านก่อนเล่น
+
+1. แตกไฟล์ zip ออกมาทั้งหมดก่อน (คลิกขวาที่ไฟล์ แล้วเลือกแยกทั้งหมด)
+   ถ้าเปิดจากในไฟล์ zip เลย เกมจะไม่ทำงาน
+2. เปิดไฟล์ Stillwind.exe
+3. Windows อาจเตือนว่า "Windows protected your PC" เพราะเกมนี้ไม่มีลายเซ็นดิจิทัล
+   ถ้าได้ไฟล์มาจากคนที่รู้จักและไว้ใจ ให้กด "More info" (ข้อมูลเพิ่มเติม)
+   แล้วกด "Run anyway" (เรียกใช้ต่อไป) ถ้าไม่แน่ใจว่าไฟล์มาจากไหน อย่าเปิด
+4. คอมพิวเตอร์ Windows 11 รุ่นใหม่บางเครื่องเปิด "Smart App Control" ไว้
+   ระบบนี้จะบล็อกทุกโปรแกรมที่ไม่มีลายเซ็นดิจิทัล รวมถึงเกมนี้ด้วย
+
+การเดินทางและรูปถ่ายของคุณเก็บไว้ในโฟลเดอร์นี้
+   %USERPROFILE%\AppData\LocalLow\Explorer Game\Stillwind
+วางข้อความบรรทัดนี้ในช่องที่อยู่ของหน้าต่างโฟลเดอร์ แล้วกด Enter
