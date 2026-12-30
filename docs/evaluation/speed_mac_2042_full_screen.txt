@@ -1,0 +1,16 @@
+Stillwind 2.0.0, Stillwind Balanced, 2880 x 1800, Apple M1, Apple M1, 16384 MB, Mac OS X 26.6.2
+round 1: everything is seen for the first time
+pier, looking at the island        59.7 fps   mean  16.8 ms   slowest of a hundred  17.6 ms   under 30 fps   0 of  191   main   5.0   render   2.8   graphics chip  13.0 ms (191)   world 1145 x 716 (3 changes)
+      slow: 0.63s:33
+village square                     59.7 fps   mean  16.8 ms   slowest of a hundred  17.7 ms   under 30 fps   1 of  191   main   5.5   render   2.5   graphics chip  12.5 ms (191)   world 1145 x 716 (3 changes)
+      slow: 0.72s:34
+windmill hill over the village     60.0 fps   mean  16.7 ms   slowest of a hundred  17.7 ms   under 30 fps   0 of  193   main   4.8   render   2.1   graphics chip  10.4 ms (193)   world 1237 x 773 (4 changes)
+meadow at the stones               60.0 fps   mean  16.7 ms   slowest of a hundred  17.7 ms   under 30 fps   0 of  193   main   5.0   render   1.9   graphics chip  12.3 ms (193)   world 1237 x 773 (4 changes)
+forest path                        60.0 fps   mean  16.7 ms   slowest of a hundred  17.6 ms   under 30 fps   0 of  193   main   4.6   render   1.8   graphics chip  12.7 ms (193)   world 1237 x 773 (4 changes)
+summit over the whole island       60.0 fps   mean  16.7 ms   slowest of a hundred  17.7 ms   under 30 fps   0 of  193   main   4.1   render   2.2   graphics chip   8.6 ms (193)   world 1336 x 835 (5 changes)
+cherry grove                       60.0 fps   mean  16.7 ms   slowest of a hundred  17.7 ms   under 30 fps   0 of  192   main   3.8   render   1.8   graphics chip  11.1 ms (192)   world 1443 x 902 (6 changes)
+hot spring                         60.0 fps   mean  16.7 ms   slowest of a hundred  17.7 ms   under 30 fps   0 of  193   main   4.1   render   1.8   graphics chip  13.1 ms (193)   world 1443 x 902 (6 changes)
+lake dock                          60.0 fps   mean  16.7 ms   slowest of a hundred  17.7 ms   under 30 fps   0 of  193   main   3.8   render   1.7   graphics chip  10.8 ms (193)   world 1558 x 974 (7 changes)
+beach                              60.0 fps   mean  16.7 ms   slowest of a hundred  17.6 ms   under 30 fps   0 of  193   main   4.1   render   1.6   graphics chip  13.1 ms (193)   world 1399 x 874 (8 changes)
+village at night                   60.0 fps   mean  16.7 ms   slowest of a hundred  17.6 ms   under 30 fps   0 of  193   main   5.3   render   2.6   graphics chip  13.6 ms (193)   world 1183 x 739 (10 changes)
+everything together                59.9 fps   mean  16.7 ms   slowest of a hundred  17.7 ms   under 30 fps   1 of 2118   main   0.0   render   0.0   graphics chip   0.0 ms (0)   world 1183 x 739 (10 changes)

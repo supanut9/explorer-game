@@ -567,3 +567,92 @@
   - Files: `Assets/Game/World/ZonePortal.cs`, `Assets/Game/Editor/ExplorerProjectBootstrapper.cs`, `Assets/Scenes/VillageZone.unity`, `Assets/Scenes/ForestZone.unity`, `Assets/Scenes/MountainZone.unity`, `Assets/Game/Tests/PlayMode/WorldPlayableBaselineTests.cs`
   - Acceptance: zone entry, return, and spawn anchors feel embedded in routes and landmarks instead of isolated portal placements while keeping the supported traversal loop stable.
   - Sprint detail: `docs/planning/sprint-09.md#eg-71-portal-and-spawn-layout-cleanup`
+
+## Epic 24: Stillwind, The AI Showcase
+- Status: in progress
+- Goal: rebuild the game as one living island that shows how far AI can take a Unity exploration game: movement everywhere, rich surfaces and scenery, and things that answer to touch. The v1 scenes and code stay as they are for comparison.
+- Note: everything below is built and tested by robots. It stays "in progress" until the owner has played it and it is merged. What is still open: `docs/planning/stillwind-handoff.md`.
+- Story 24.1: shared contracts, world systems and scene builder
+  - Tracking ID: `EG-72`
+  - Status: in progress
+  - Owner: `Game.Stillwind`
+  - Files: `Assets/Game/Stillwind/Core`, `World`, `Fx`, `Assets/Game/Editor/Stillwind`
+  - Acceptance: the whole scene is built from data by one command, with no hand wiring in the Inspector.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.2: island shape, plants and placement
+  - Tracking ID: `EG-73`
+  - Status: in progress
+  - Owner: `Content`
+  - Files: `tools/world`, `Assets/Art/World`
+  - Acceptance: every place can be reached on foot, and nothing stands in water, in the air or inside another thing.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.3: models, textures and sound made by scripts
+  - Tracking ID: `EG-74`
+  - Status: in progress
+  - Owner: `Content`
+  - Files: `tools/art`, `tools/audio`, `Assets/Art`, `Assets/Audio`
+  - Acceptance: all art and sound can be made again from the scripts in the repository.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.4: sky, time of day and weather
+  - Tracking ID: `EG-75`
+  - Status: in progress
+  - Owner: `Game.Stillwind`
+  - Files: `Assets/Game/Stillwind/Sky`
+  - Acceptance: clouds, stars, rain, snow and light change without a visible jump.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.5: sea, lake, river and waterfall
+  - Tracking ID: `EG-76`
+  - Status: in progress
+  - Owner: `Game.Stillwind`
+  - Files: `Assets/Game/Stillwind/Water`
+  - Acceptance: the player can swim, row and skip stones, and the water answers.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.6: player movement and camera
+  - Tracking ID: `EG-77`
+  - Status: in progress
+  - Owner: `Game.Stillwind`
+  - Files: `Assets/Game/Stillwind/Player`
+  - Acceptance: walk, run, jump, glide, swim and ride work with keyboard, mouse and gamepad.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.7: animals and villagers
+  - Tracking ID: `EG-78`
+  - Status: in progress
+  - Owner: `Game.Stillwind`, `Content`
+  - Files: `Assets/Game/Stillwind/Life`, `People`
+  - Acceptance: animals react to the player, and seven villagers follow their day.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.8: interactions, six landmarks and the whale
+  - Tracking ID: `EG-79`
+  - Status: in progress
+  - Owner: `Game.Stillwind`
+  - Files: `Assets/Game/Stillwind/Interact`, `Play`, `Landmarks`
+  - Acceptance: every landmark can be woken in any order, and the whale can be ridden afterwards.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.9: screens, journal, photo mode and saving
+  - Tracking ID: `EG-80`
+  - Status: in progress
+  - Owner: `Game.Stillwind`
+  - Files: `Assets/Game/Stillwind/UI`, `Assets/UI`
+  - Acceptance: a journey can be left and continued.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.10: tests by robots, builds and the AI evaluation
+  - Tracking ID: `EG-81`
+  - Status: in progress
+  - Owner: `Game.Stillwind`, `Game.Tests`
+  - Files: `Assets/Game/Stillwind/Dev`, `Assets/Game/Tests`, `docs/ai-evaluation.md`
+  - Acceptance: a robot finishes the whole journey with stick and buttons only, there are Mac and Windows builds, and the evaluation says honestly what AI did and did not do well.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.11: music and sound playback
+  - Tracking ID: `EG-82`
+  - Status: in progress
+  - Owner: `Game.Stillwind`
+  - Files: `Assets/Game/Stillwind/Audio`
+  - Acceptance: the music gains an instrument with every landmark, and sounds come from where things are.
+  - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.12: Unity upgrade and large files
+  - Tracking ID: `EG-83`
+  - Status: in progress
+  - Owner: `Repo`
+  - Files: `.gitattributes`, `.gitignore`, `Packages`, `ProjectSettings`, `Assets/Settings`
+  - Acceptance: the project opens in Unity 6000.7.1f1 without questions, and pictures, sounds and models are stored in Git LFS.
+  - Sprint detail: `docs/planning/sprint-10.md`
