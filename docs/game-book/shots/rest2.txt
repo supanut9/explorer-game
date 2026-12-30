@@ -1,0 +1,41 @@
+run UiSetup.Late - false - true 10
+wait 2
+run Bot.Meet miller 4
+wait 3
+folk p_bram miller 2.2 5 800 940
+run UiSetup.Late 0,1,2,3,4 false - true 10
+wait 2
+at 18 -326 180 11 Clear 6
+crowd a_manta_ray _mantas _rays 8 55 8 900 675
+crowd a_distant_birds _far _birds 14 -8 8 900 675
+at 48 14 40 9 Clear 6
+beast a_songbird Songbird 120 8 900 675 2.6 40
+at 24 -290 150 10 Clear 2
+go 2.4
+cam move_swim_0 50 3.6 1.5 1.3 42 900 675
+cam move_swim_1 120 3.6 1.5 1.3 42 900 675
+stop
+at 90 214 90 10 Clear 2
+run Bot.Put 90.4 90 213.9 60
+wait 0.5
+run Bot.Jump 3
+wait 1.2
+cam move_rise_0 60 7 -1 1 50 900 1035
+wait 1.5
+cam move_rise_1 60 7 -1.5 1 50 900 1035
+wait 1.5
+cam move_rise_2 120 7 -1.5 1 50 900 1035
+wait 1.5
+cam move_rise_3 160 7 0.5 1 50 900 1035
+at 0 -60 0 15.5 Fair 2
+look 0
+cam look_natural 150 5 2.2 1.2 55 900 765
+look 1
+cam look_golden 150 5 2.2 1.2 55 900 765
+look 2
+cam look_watercolour 150 5 2.2 1.2 55 900 765
+look 3
+cam look_moonlight 150 5 2.2 1.2 55 900 765
+look 4
+cam look_oldfilm 150 5 2.2 1.2 55 900 765
+look -1

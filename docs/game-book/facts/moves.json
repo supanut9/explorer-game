@@ -1,0 +1,314 @@
+[
+  {
+    "name": "Walk",
+    "keyboard": "W A S D or Arrows",
+    "gamepad": "Left stick",
+    "what": "Move relative to the camera.",
+    "tip": "Turn the view to change which way is forward.",
+    "source": "Player/PlayerActor.cs:205, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Run",
+    "keyboard": "Hold Shift while moving",
+    "gamepad": "Hold RT",
+    "what": "Move faster.",
+    "tip": "While moving, tap Right Shift or click the left stick to keep running until you stop.",
+    "source": "Player/PlayerActor.cs:223, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Walk softly",
+    "keyboard": "Hold Ctrl or C and move",
+    "gamepad": "Tilt left stick lightly",
+    "what": "Make less noise near animals.",
+    "tip": "Stop and wait for shy animals to approach.",
+    "source": "Player/PlayerMotor.cs:290, Core/GameInput.cs:184, Core/GameInput.cs:192, UI/HintLine.cs:91"
+  },
+  {
+    "name": "Walk on by itself",
+    "keyboard": "R",
+    "gamepad": "",
+    "what": "Follow the direction you look. Also works while rowing or pushing.",
+    "tip": "Tap R again, steer with a fresh movement or interact to stop. Tap Shift to change pace.",
+    "source": "Player/PlayerActor.cs:209, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Skid",
+    "keyboard": "Reverse direction at speed",
+    "gamepad": "Reverse left stick at speed",
+    "what": "Turn sharply while running to skid.",
+    "tip": "Try a full turn on level ground.",
+    "source": "Player/PlayerMotor.cs:256, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Jump",
+    "keyboard": "Space",
+    "gamepad": "A",
+    "what": "Tap to hop or hold for a higher jump.",
+    "tip": "You can still jump just after leaving an edge.",
+    "source": "Player/PlayerMotor.cs:510, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Vault",
+    "keyboard": "Space and move towards a ledge",
+    "gamepad": "A and left stick towards a ledge",
+    "what": "Jump into a low edge to climb over it.",
+    "tip": "Keep moving towards the top as you rise.",
+    "source": "Player/PlayerMotor.cs:543, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Slide",
+    "keyboard": "Move onto a steep slope",
+    "gamepad": "Move onto a steep slope",
+    "what": "Slide downhill automatically.",
+    "tip": "Steer across it or jump away.",
+    "source": "Player/PlayerMotor.cs:476, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Climb the tower",
+    "keyboard": "Move up the stairs",
+    "gamepad": "Left stick up the stairs",
+    "what": "Follow the winding stair around the lighthouse.",
+    "tip": "On the stairs pushing towards the wall helps turn you uphill.",
+    "source": "Player/WindingStair.cs:41, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Glide",
+    "keyboard": "Press Space again in the air",
+    "gamepad": "Press A again in the air",
+    "what": "Open the wing outdoors with enough height left. Press again to fold it.",
+    "tip": "Hold the first jump high, release and press again. Glide for over 1.2 seconds for the journal. Falling does not hurt.",
+    "source": "Player/PlayerMotor.cs:511, Player/PlayerMotorGlide.cs:60, UI/HintLine.cs:96, Core/GameInput.cs:184, Player/PlayerActor.cs:271"
+  },
+  {
+    "name": "Turn in flight",
+    "keyboard": "A or D",
+    "gamepad": "Left stick left or right",
+    "what": "Bank to turn the glider.",
+    "tip": "Let go to level the wing.",
+    "source": "Player/PlayerMotorGlide.cs:145, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Dive or slow in flight",
+    "keyboard": "W or S",
+    "gamepad": "Left stick forward or back",
+    "what": "Push forward to dive faster or pull back to slow down.",
+    "tip": "Ease back before landing.",
+    "source": "Player/PlayerMotorGlide.cs:160, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Ride rising air",
+    "keyboard": "Release movement in rising air",
+    "gamepad": "Centre left stick",
+    "what": "After waking the Summit Bell, fly into rising air and let the glider circle upwards.",
+    "tip": "Steer out when high enough.",
+    "source": "Player/PlayerMotorGlide.cs:80, Landmarks/SummitBell.cs:167, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Wade and swim",
+    "keyboard": "W A S D or Arrows",
+    "gamepad": "Left stick",
+    "what": "Walk into deep water to swim at the surface. Release movement to float.",
+    "tip": "The river carries you. There is no underwater dive button.",
+    "source": "Player/PlayerMotorSwim.cs:45, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Swim fast",
+    "keyboard": "Shift and move",
+    "gamepad": "RT and left stick",
+    "what": "Use a faster stroke.",
+    "tip": "Slow down near turtles.",
+    "source": "Player/PlayerMotorSwim.cs:54, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Jump out of water",
+    "keyboard": "Space",
+    "gamepad": "A",
+    "what": "Hop when you are near the surface.",
+    "tip": "Wait a moment after entering the water.",
+    "source": "Player/PlayerMotorSwim.cs:46, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Climb out",
+    "keyboard": "Keep swimming into an edge",
+    "gamepad": "Hold left stick towards the edge",
+    "what": "Swim against a ladder, pier or low rock to pull out automatically.",
+    "tip": "Choose a spot with space overhead.",
+    "source": "Player/PlayerMotorSwim.cs:84, World/Ladder.cs:5, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Bounce",
+    "keyboard": "Land on a cap, then Space",
+    "gamepad": "Land on a cap, then A",
+    "what": "Spring off a large bouncing mushroom.",
+    "tip": "Jump in time to gain height.",
+    "source": "Landmarks/BounceMushroom.cs:114, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Bounce on the bed",
+    "keyboard": "E then Space",
+    "gamepad": "X then A",
+    "what": "Hop on Pip’s bed.",
+    "tip": "Jump on landing for a bigger bounce.",
+    "source": "Homes/PipThings.cs:338, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Sit on a seat",
+    "keyboard": "E",
+    "gamepad": "X",
+    "what": "Rest on a bench, log, stool, blanket or pier edge.",
+    "tip": "After 1.5 seconds hold Interact to pass time. Tap Interact, move or jump to get up.",
+    "source": "Interact/Seat.cs:209, Core/GameInput.cs:184, Interact/Seat.cs:201"
+  },
+  {
+    "name": "Rock",
+    "keyboard": "E then W and S",
+    "gamepad": "X then left stick forward and back",
+    "what": "Lean in the rocking chair.",
+    "tip": "Try it while Wren is out.",
+    "source": "Homes/WrenThings.cs:58, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Lie down",
+    "keyboard": "E",
+    "gamepad": "X",
+    "what": "Lie in a hammock, on your bed or at a star drawing spot.",
+    "tip": "Look for stars on a clear night.",
+    "source": "Interact/LieSpot.cs:82, Homes/YourThings.cs:19, Play/StarPictures.cs:44, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Sleep",
+    "keyboard": "E again on your bed",
+    "gamepad": "X again on your bed",
+    "what": "From 05:30 to before 16:30 sleep until 18:12. Otherwise wake at 06:54 with clear skies.",
+    "tip": "Jump before sleeping to get back up.",
+    "source": "Homes/YourThings.cs:45, Core/GameInput.cs:184, Homes/YourThings.cs:73"
+  },
+  {
+    "name": "Wave",
+    "keyboard": "G",
+    "gamepad": "D-pad down",
+    "what": "Wave while free of a seat or ride.",
+    "tip": "Wait over six seconds to start the gesture sequence again.",
+    "source": "Player/PlayerHands.cs:294, Player/PlayerActor.cs:237, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Cheer",
+    "keyboard": "G twice",
+    "gamepad": "D-pad down twice",
+    "what": "Cheer after waving.",
+    "tip": "Press again within six seconds.",
+    "source": "Player/PlayerHands.cs:294, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Stretch",
+    "keyboard": "G three times",
+    "gamepad": "D-pad down three times",
+    "what": "Stretch after cheering.",
+    "tip": "Keep each pause under six seconds.",
+    "source": "Player/PlayerHands.cs:294, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Sit on the ground",
+    "keyboard": "G four times",
+    "gamepad": "D-pad down four times",
+    "what": "Sit after stretching on steady ground.",
+    "tip": "Move or press the gesture button again to stand.",
+    "source": "Player/PlayerHands.cs:309, Player/PlayerHands.cs:377, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Pick up and carry",
+    "keyboard": "E",
+    "gamepad": "X",
+    "what": "Take a loose item. Interact again away from other prompts to use it.",
+    "tip": "Bring whole bread or an apple to a friend.",
+    "source": "Interact/HandItem.cs:47, Interact/HandItem.cs:152, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Throw",
+    "keyboard": "Hold left mouse button and release",
+    "gamepad": "Hold LT or Y and release",
+    "what": "Aim and let go. Power builds for 0.9 seconds.",
+    "tip": "Flat stones can also be thrown with Interact.",
+    "source": "Interact/HandItem.cs:152, Interact/SkipStone.cs:23, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Push and pull",
+    "keyboard": "E then move",
+    "gamepad": "X then left stick",
+    "what": "Move carts, wheelbarrows and large snowballs.",
+    "tip": "You can also nudge loose objects by walking into them.",
+    "source": "Interact/Barrow.cs:118, Interact/Pushable.cs:221, Interact/Snowball.cs:138, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Swing",
+    "keyboard": "E then W and S",
+    "gamepad": "X then left stick forward and back",
+    "what": "Pump back and forth to go higher.",
+    "tip": "Jump on the way up to fly off.",
+    "source": "Interact/SwingSeat.cs:66, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Row",
+    "keyboard": "E then move",
+    "gamepad": "X then left stick",
+    "what": "Guide the boat and sprint to row faster.",
+    "tip": "Interact or jump to get out.",
+    "source": "Interact/Rowboat.cs:130, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Ride a dolphin",
+    "keyboard": "E while swimming",
+    "gamepad": "X while swimming",
+    "what": "Take the offered fin and steer. Sprint to go faster and jump to leap.",
+    "tip": "Interact to let go.",
+    "source": "Interact/DolphinRide.cs:90, Core/GameInput.cs:184"
+  },
+  {
+    "name": "Ride the whale",
+    "keyboard": "G then walk",
+    "gamepad": "D-pad down then move",
+    "what": "After she wakes, wave on open ground and walk into the wind by her eye.",
+    "tip": "Ringing the bell can call her too. Wave while riding for a response.",
+    "source": "Landmarks/SkyWhale.cs:576, Landmarks/SkyWhale.cs:615, Core/GameInput.cs:184, Landmarks/SkyWhale.cs:233"
+  },
+  {
+    "name": "Hop on little red caps",
+    "keyboard": "Land and hold Space",
+    "gamepad": "Land and hold A",
+    "what": "A small red toadstool sends you up when you land.",
+    "tip": "Hold Jump to keep the bounce strong.",
+    "source": "World/Toadstools.cs:58, World/Toadstools.cs:76, Core/GameInput.cs:189"
+  },
+  {
+    "name": "Roll and stack snow",
+    "keyboard": "E then move",
+    "gamepad": "X then left stick",
+    "what": "Wait on snow with empty hands. Make a ball and interact again to roll it.",
+    "tip": "Roll a smaller ball against a still, larger one to make a snowman.",
+    "source": "Interact/SnowPatch.cs:18, Interact/Snowball.cs:100, Interact/Snowball.cs:330, Core/GameInput.cs:189"
+  },
+  {
+    "name": "Play an instrument",
+    "keyboard": "E then 1 to 8 or left click",
+    "gamepad": "X then left stick, LB, RB or LT",
+    "what": "Sit or stand at an instrument to play.",
+    "tip": "Look at a note and use the left button or LT to play it.",
+    "source": "Interact/Instrument.cs:127, Core/GameInput.cs:189"
+  },
+  {
+    "name": "Fly a kite",
+    "keyboard": "E then A, D and S",
+    "gamepad": "X then left stick left, right and back",
+    "what": "Steer the swallow kite and pull its string.",
+    "tip": "Try a loop or skim the ground.",
+    "source": "Play/SwallowKite.cs:164, Play/SwallowKite.cs:266, Core/GameInput.cs:189"
+  },
+  {
+    "name": "Pet an animal",
+    "keyboard": "E",
+    "gamepad": "X",
+    "what": "Approach a calm cat, dog, sheep or friendly fox and reach out.",
+    "tip": "Wait for the animal to stop jumping or running away.",
+    "source": "Life/Mind/Petting.cs:39, Life/Mind/Petting.cs:96, Core/GameInput.cs:189"
+  }
+]

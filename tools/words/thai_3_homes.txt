@@ -1,0 +1,197 @@
+# The Thai of the rooms: what can be done in the houses of the village, and what their owners say about it.
+# One text per line: English => Thai. See thai_1_game.txt for the rules.
+
+## Coming in for the first time
+It smells of wood smoke, wool and a very long story. => กลิ่นควันไม้ กลิ่นไหมพรม แล้วก็กลิ่นเรื่องเล่ายาว ๆ
+Careful where you step. Everything in here is a race track. => เดินดี ๆ นะ ทุกอย่างในห้องนี้คือสนามแข่ง
+Warm bread. The whole room is an oven with a bed in it. => กลิ่นขนมปังอุ่น ๆ ทั้งห้องเหมือนเตาอบที่มีเตียงอยู่ข้างใน
+Nobody lives here. Somebody has put a flower in the window anyway. => ไม่มีใครอยู่ที่นี่ แต่ก็ยังมีคนเอาดอกไม้มาวางไว้ริมหน้าต่าง
+Even the silence is in tune in here. => ในห้องนี้ แม้แต่ความเงียบก็ไม่เพี้ยน
+Turpentine, rain and nine different blues. => กลิ่นน้ำมันสน กลิ่นฝน และสีฟ้าเก้าแบบ
+
+## Wren's room
+Sit in the rocking chair => นั่งเก้าอี้โยก
+[Move] forward and back: lean => [Move] โยกหน้าโยกหลัง
+[Interact] sip the tea. In the chair: tap [Use]. => [Interact] จิบชา ถ้านั่งเก้าอี้อยู่ ให้กด [Use] แทน
+Turn the hands => หมุนเข็มนาฬิกา
+Take the cup => หยิบถ้วย
+Take the tea => หยิบถ้วยชา
+Sip the tea => จิบชา
+Put the cup down => วางถ้วย
+Pour some tea => รินชา
+Quiet the kettle => หยุดเสียงกาน้ำ
+Put a log on the fire => เติมฟืน
+There is a cup on the small table. => มีถ้วยอยู่บนโต๊ะตัวเล็ก
+The cup is still where you put it. => ถ้วยยังอยู่ตรงที่เธอวางไว้
+Smoke, honey and a little bit of sea. => หอมควันไม้ น้ำผึ้ง แล้วก็กลิ่นทะเลนิด ๆ
+Read about the whale => อ่านเรื่องวาฬ
+Turn the page => พลิกหน้า
+Put the book back => เก็บหนังสือ
+Page 1. It was here before the island. It says so itself. => หน้า 1 วาฬอยู่มาก่อนเกาะนี้เสียอีก เจ้าตัวบอกเอง
+Page 2. It eats clouds. Only the grey ones. => หน้า 2 วาฬกินเมฆ แต่กินเฉพาะก้อนสีเทา
+Page 3. It has never once been late, because nobody dares to ask. => หน้า 3 วาฬไม่เคยมาสายเลยสักครั้ง เพราะไม่มีใครกล้าว่า
+Page 4. When it sleeps, the wind lies down beside it. => หน้า 4 พอวาฬหลับ ลมก็ล้มตัวลงนอนข้าง ๆ
+Page 5. Somebody drew a very small person on its back. It looks a bit like you. => หน้า 5 มีใครไม่รู้วาดคนตัวจิ๋วไว้บนหลังวาฬ ดูคล้ายเธออยู่นะ
+Page 6 is empty. At the bottom, in pencil: “Your turn.” => หน้า 6 ว่างเปล่า ข้างล่างมีคนเอาดินสอเขียนไว้ว่า “ถึงตาเธอแล้ว”
+Roll the ball of wool => กลิ้งก้อนไหมพรม
+Wind up the wool => ม้วนไหมพรมเก็บ
+That is a lot of wool for one ball. => ไหมพรมก้อนเดียว ยาวขนาดนี้เลยเหรอ
+Lift the scarf => ยกผ้าพันคอขึ้นดู
+A hundred metres so far. Whales are wide. => ถักไปได้ร้อยเมตรแล้ว ก็วาฬตัวใหญ่นี่นา
+One corner smells of the sea already. => มุมหนึ่งมีกลิ่นทะเลแล้ว
+The label says: do not wash in clouds. => ป้ายเขียนว่า ห้ามซักในก้อนเมฆ
+It can finally be tried on. => ได้ลองใส่จริงเสียที
+The next one. A tail gets cold too. => ผืนต่อไป หางก็หนาวเป็นเหมือนกัน
+
+## Pip's room
+Blow on the paper whales => เป่าวาฬกระดาษ
+Let the marble run => ปล่อยลูกแก้ว
+Ride along => ตามลูกแก้วไป
+{0#} seconds. Pip would like that in writing. => {0} วินาที พิปอยากให้จดไว้เป็นหลักฐาน
+{0#} seconds. A new best! => {0} วินาที สถิติใหม่!
+{0#} seconds. The best is {1#}. => {0} วินาที สถิติดีที่สุดคือ {1}
+Hop on the bed => กระโดดบนเตียง
+[Jump] in time with the bed: higher => กด [Jump] ให้ตรงจังหวะที่เตียงเด้ง จะกระโดดได้สูงขึ้น
+Pip's record is a hundred. Pip says so. => สถิติของพิปคือหนึ่งร้อยครั้ง พิปบอกเอง
+Spin the top => หมุนลูกข่าง
+Give it another turn => หมุนอีกรอบ
+Look at the slate => ดูกระดานชนวน
+Pip keeps the score. Your side is still empty. => พิปจดคะแนนไว้ ฝั่งของเธอยังว่างอยู่
+One for you. The other side is Pip's. => ของเธอหนึ่งขีด อีกฝั่งเป็นของพิป
+{0#} for you. The other side is Pip's. => ของเธอ {0} ขีด อีกฝั่งเป็นของพิป
+
+## Bram's room
+Open the oven => เปิดเตาอบ
+Close the oven => ปิดเตาอบ
+Take a loaf => หยิบขนมปังสักก้อน
+Take your loaf => หยิบขนมปังของตัวเอง
+Still too hot. Worth it. => ยังร้อนอยู่เลย แต่คุ้ม
+You made this. It tastes of being proud. => ก้อนนี้ทำเอง รสชาติเหมือนความภูมิใจ
+It smells done. => กลิ่นแบบนี้สุกแล้ว
+Bram never locks it. “Bread that nobody eats is only a warm stone.” => น้าแบรมไม่เคยล็อกเตา “ขนมปังที่ไม่มีใครกิน ก็แค่หินอุ่น ๆ ก้อนหนึ่ง”
+Knead the dough => นวดแป้ง
+Put it in the oven => เอาเข้าเตา
+Round, smooth, and a little proud of itself. => กลม เนียน แล้วก็ดูภูมิใจในตัวเองนิด ๆ
+Run a hand along the ladles => ไล่เคาะทัพพี
+Pat the flour sack => ตบกระสอบแป้ง
+Bless you, says nobody. The flour says nothing either. => จามแบบนี้ ต้องมีคนคิดถึงแน่เลย ไม่ก็แป้งเข้าจมูก
+
+## Juno's room
+Wind up the gramophone => ไขลานเครื่องเล่นแผ่นเสียง
+Lift the needle => ยกเข็มขึ้น
+The island's own tune, from before you came. => เพลงของเกาะนี้เอง มีมาตั้งแต่ก่อนเธอมาถึง
+Start the metronome => เปิดเครื่องเคาะจังหวะ
+Stop the metronome => หยุดเครื่องเคาะจังหวะ
+Strum the lute => ดีดลูต
+Play the little piano => เล่นเปียโนหลังเล็ก
+
+## Ines' studio
+Touch the glass => แตะแก้วสี
+Look through the canvases => พลิกดูภาพวาด
+The next picture => ภาพต่อไป
+Lean them back => วางพิงกลับที่เดิม
+Green light in the sky, painted by somebody who was cold and did not mind. => แสงสีเขียวบนฟ้า คนวาดคงหนาวน่าดู แต่ไม่สนใจเลย
+The windmill, painted very quickly, before the wind could change its mind. => กังหันลม วาดเร็วมาก ก่อนที่ลมจะเปลี่ยนใจ
+The colours are wrong. It is exactly like this. => สีผิดหมดเลย แต่ของจริงเป็นแบบนี้เป๊ะ
+The last one is still wet. Your thumb is part of it now. => ภาพสุดท้ายสียังไม่แห้ง ตอนนี้มีรอยนิ้วโป้งของเธออยู่ในภาพแล้ว
+Ines will say: “I always wanted a floor like this.” => เดี๋ยวอิเนสก็จะบอกว่าอยากได้พื้นแบบนี้มานานแล้ว
+Paint the sky => วาดท้องฟ้า
+Paint the water => วาดผืนน้ำ
+Paint the boat => วาดเรือ
+Paint the sails => วาดใบเรือ
+Paint whoever is in it => วาดคนในเรือ
+Paint the scarf => วาดผ้าพันคอ
+Look at the picture => ดูภาพวาด
+Water. Now something has to float on it. => มีน้ำแล้ว ทีนี้ก็ต้องมีอะไรสักอย่างลอยอยู่
+It wants to go already. => เรือลำนี้อยากออกไปแล้ว
+So that is who was missing. => อ๋อ คนที่ขาดไปคือคนนี้เอง
+Ines has signed it twice. The second one looks like yours. => อิเนสเซ็นชื่อไว้สองรอบ รอบหลังเหมือนลายเซ็นเธอเลย
+
+## The house nobody lives in
+Sleep until morning => นอนจนถึงเช้า
+Sleep until evening => นอนจนถึงเย็น
+[Jump] get up => [Jump] ลุกขึ้น
+The light has moved to the other wall. => แสงย้ายไปอยู่ผนังอีกฝั่งแล้ว
+Morning. Nobody woke you. The house only creaked a little, to be polite. => เช้าแล้ว ไม่มีใครมาปลุก มีแต่บ้านที่ส่งเสียงเอี๊ยดเบา ๆ ตามมารยาท
+Morning. The house is still here, and so are you. => เช้าแล้ว บ้านยังอยู่ เธอก็ยังอยู่
+Look at the island => ดูเกาะจำลอง
+You are here => เธออยู่ตรงนี้
+Blow on the tiny windmill => เป่ากังหันลมจิ๋ว
+Touch the sleeping windmill => แตะกังหันลมที่หลับอยู่
+Run a finger round the tiny stones => ลากนิ้ววนรอบหินจิ๋ว
+Touch the sleeping stones => แตะหินที่หลับอยู่
+Dip a finger into the tiny lake => จุ่มนิ้วลงในทะเลสาบจิ๋ว
+Touch the sleeping gate => แตะประตูน้ำที่หลับอยู่
+Shake the tiny Heart Tree => เขย่าต้นไม้หัวใจต้นจิ๋ว
+Touch the sleeping tree => แตะต้นไม้ที่หลับอยู่
+Flick the tiny lighthouse => ดีดประภาคารจิ๋ว
+Touch the sleeping lighthouse => แตะประภาคารที่หลับอยู่
+Ring the tiny summit bell => ตีระฆังยอดเขาใบจิ๋ว
+Touch the sleeping bell => แตะระฆังที่หลับอยู่
+Stroke the tiny whale => ลูบวาฬจิ๋ว
+Tap on your own roof => เคาะหลังคาบ้านตัวเอง
+Out on the hill, the big one has felt it too. => บนเนินโน้น กังหันตัวจริงก็รู้สึกเหมือนกัน
+The meadow hums one note back. => ทุ่งหญ้าฮัมตอบมาโน้ตหนึ่ง
+Far off, something very big says splash. => ไกลออกไป มีอะไรใหญ่มาก ๆ ลงน้ำดังตูม
+In the west, half a forest has just looked up. => ทางตะวันตก ต้นไม้ครึ่งป่าเพิ่งเงยหน้าขึ้นมอง
+Sol will wonder about that all day. => โซลคงสงสัยเรื่องนั้นไปทั้งวัน
+A moment later, the mountain answers. => อีกอึดใจหนึ่ง ภูเขาก็ตอบกลับมา
+It hums twice: once under your finger, once above the roof. => วาฬฮัมสองครั้ง ครั้งหนึ่งใต้นิ้วเธอ อีกครั้งเหนือหลังคา
+It is better not to think about this for too long. => เรื่องนี้อย่าคิดนานจะดีกว่า
+Cold under the finger. This one is still asleep. => แตะแล้วเย็น อันนี้ยังหลับอยู่
+Wind up the little windmill => ไขลานกังหันลมตัวน้อย
+Wind up the little stones => ไขลานหินก้อนน้อย
+Wind up the little lake gate => ไขลานประตูน้ำบานน้อย
+Wind up the little Heart Tree => ไขลานต้นไม้หัวใจต้นน้อย
+Wind up the little lighthouse => ไขลานประภาคารหลังน้อย
+Wind up the little bell => ไขลานระฆังใบน้อย
+Wind up the little whale => ไขลานวาฬตัวน้อย
+Stop the music box => หยุดกล่องดนตรี
+Look at the empty frame => ดูกรอบรูปเปล่า
+Straighten the picture => จัดรูปให้ตรง
+Another picture => เปลี่ยนรูป
+An empty frame. It is waiting for a photograph of yours. => กรอบรูปเปล่า รอรูปที่เธอจะถ่ายมาใส่
+Tap the barometer => เคาะบารอมิเตอร์
+“Not tonight,” says the barometer. Something up there wants to be seen. => บารอมิเตอร์บอกว่า “คืนนี้ไม่ได้” บนฟ้ามีอะไรบางอย่างอยากให้เธอเห็น
+“Clouds,” says the barometer. Outside, the sky does as it is told. => บารอมิเตอร์บอกว่า “เมฆ” ท้องฟ้าข้างนอกก็ทำตาม
+“Rain,” says the barometer. You should not have insisted. => บารอมิเตอร์บอกว่า “ฝน” ก็เธอเคาะเองนะ
+“Sun,” says the barometer, as if it had never said anything else. => บารอมิเตอร์บอกว่า “แดดออก” ทำเหมือนไม่เคยพูดอย่างอื่นเลย
+
+## At home in the evening
+Come in, come in. Mind the scarf. I've lost sight of where it ends. => เข้ามา ๆ ระวังผ้าพันคอนะ ยายเองก็ไม่รู้แล้วว่ามันไปจบตรงไหน
+Put the kettle on, would you? It listens better to the young. => ตั้งกาน้ำให้ยายหน่อยสิ มันเชื่อฟังเด็ก ๆ มากกว่า
+Sit down. The floor is free, and it's a very good floor. => นั่งก่อน พื้นว่างอยู่ พื้นบ้านยายนั่งสบายนะ
+You found my room! Mind the track. It goes everywhere. => พี่เจอห้องพิปแล้ว! ระวังรางนะ มันไปทั่วเลย
+The bed can do two hundred hops. Then I fell asleep. => เตียงนี้โดดได้สองร้อยที แล้วพิปก็หลับไปเลย
+I'm not tired. This is just how I sit. => พิปไม่ได้ง่วงนะ พิปก็นั่งแบบนี้อยู่แล้ว
+You smelled the bread. Everybody smells the bread. => ได้กลิ่นขนมปังล่ะสิ ใคร ๆ ก็ได้กลิ่นขนมปัง
+Take one from the oven. Mind your fingers, they aren't baked yet. => หยิบจากเตาไปก้อนหนึ่งสิ ระวังนิ้วด้วย นิ้วยังไม่ได้อบ
+The dough has to be pushed. It thinks it's your friend. It is. => แป้งต้องนวดแรง ๆ ไม่ต้องเกรงใจ มันคิดว่าเราเป็นเพื่อนกัน ก็เพื่อนกันจริง ๆ นั่นแหละ
+Sit. Listen. Not to me. To the room. => นั่งสิ ฟังนะ ไม่ใช่ฟังเรา ฟังห้องนี้
+The piano is small because the door was. => เปียโนหลังเล็ก เพราะประตูมันเล็ก
+Play something wrong. I've had right all day. => ลองเล่นให้ผิดหน่อยสิ วันนี้เราเล่นถูกมาทั้งวัน เบื่อแล้ว
+
+## They come home in the evening, and somebody is there already
+A light in my window, and a guest. That's my favourite way to come home. => หน้าต่างมีแสงไฟ ในบ้านมีแขก ยายชอบกลับบ้านแบบนี้ที่สุดเลย
+You've found the good chair. Stay, stay. I'll stand and feel noble. => เจอเก้าอี้ตัวโปรดของยายเข้าแล้วสิ นั่งไปเถอะ ๆ ยายยืนได้ ดูสง่าดีด้วย
+That's MY room! You can stay. Did you try the marbles? => นี่ห้องพิปนะ! แต่พี่อยู่ได้ ลองเล่นลูกแก้วหรือยัง
+Ah, company. Don't tell me the bread's gone. Is the bread gone? => อ้าว มีแขก อย่าบอกนะว่าขนมปังหมดแล้ว หมดแล้วเหรอ
+Somebody's home, and for once it isn't me. Good. => มีคนอยู่บ้าน แล้วคราวนี้ไม่ใช่เรา ดีจัง
+
+## Somebody was in the house while they were out
+You looked in at my house today. I hope you tried the chair. It likes company. => วันนี้แวะไปบ้านยายมาใช่ไหม ได้ลองนั่งเก้าอี้หรือเปล่า มันชอบมีเพื่อน
+It fits! I had to guess. You can't ask a rock for the size of its neck. => ใส่พอดีเลย! ยายกะเอาทั้งนั้น จะไปถามก้อนหินว่าคอใหญ่แค่ไหนก็ไม่ได้
+North-west of the well a house has stood empty for years. The door isn't locked. => ทางตะวันตกเฉียงเหนือของบ่อน้ำมีบ้านว่างอยู่หลายปีแล้ว ประตูไม่ได้ล็อกนะ
+That scarf is done. Lift it for me? My house has the red letterbox. My back says no. => ผ้าพันคอเสร็จแล้ว ไปยกให้ยายทีนะ บ้านยายมีตู้จดหมายสีแดง ยายปวดหลัง ก้มไม่ไหว
+You've been in my studio. If you left footprints, leave them. They have rhythm. => เธอเข้าไปในห้องวาดรูปของฉันมา ถ้าทิ้งรอยเท้าไว้ก็ปล่อยไว้เถอะ จังหวะมันดี
+I hear somebody has put you into my big picture. Good hand, they say. => ได้ข่าวว่ามีใครบางคนวาดเธอลงในภาพใหญ่ของฉัน เขาว่าฝีมือดีนะ
+You looked in at my house today. I hope you took a loaf. That's what it's for. => วันนี้แวะไปบ้านน้ามาใช่ไหม หยิบขนมปังไปหรือเปล่า น้าอบไว้ให้หยิบนั่นแหละ
+You were in my room today. Did you say hello to the piano? It likes that. => วันนี้เธอแวะเข้าห้องเรามา ได้ทักเปียโนหรือยัง มันชอบให้ทักนะ
+You were in my room! Did the marble ring the bell? It has to ring the bell. => พี่เข้าไปในห้องพิปมา! ลูกแก้วชนกระดิ่งไหม มันต้องชนกระดิ่งนะ
+The whale has a scarf on! I always said it looked cold. => วาฬมีผ้าพันคอแล้ว! พิปบอกตลอดเลยว่าวาฬดูหนาว
+That's all. Talking makes my legs itch. => หมดแล้ว พูดนาน ๆ แล้วคันแข้งคันขา พิปอยากวิ่ง
+
+# The journal page
+The Empty House => บ้านว่าง
+North-west of the well in the village. The door is not locked. => อยู่ทางตะวันตกเฉียงเหนือของบ่อน้ำในหมู่บ้าน ประตูไม่ได้ล็อก
+I left a light on for myself. That was all it took. => แค่เปิดไฟทิ้งไว้รอตัวเองกลับมา ที่นี่ก็กลายเป็นบ้านแล้ว

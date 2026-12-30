@@ -13,6 +13,8 @@ Use this folder for live task state, not for AI instructions.
 - `sprint-07.md` - seventh sprint plan with connected-slice runtime hardening and validation scope follow-up
 - `sprint-08.md` - eighth sprint plan with mountain-route completion, verification, and content-boundary cleanup
 - `sprint-09.md` - ninth sprint plan with world scale, boundary treatment, and traversal-anchor cleanup
+- `sprint-10.md` - tenth sprint plan: Stillwind, the AI showcase
+- `stillwind-handoff.md` - where the work on Stillwind stands
 - `sprint-template.md` - reusable sprint planning format
 - `task-template.md` - reusable task or subtask format
 

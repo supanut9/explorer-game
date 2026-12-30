@@ -1,0 +1,842 @@
+[
+  {
+    "name": "Stillwater Village",
+    "where": "On the south coast, just north of the harbour. Signs say Stillwater.",
+    "look": "Coloured roofs and washing around a square.",
+    "to_do": [
+      "Spin the wind compass",
+      "Play with Juno",
+      "Meet the cat and dog"
+    ],
+    "best_time": "By day for the villagers",
+    "journal": [
+      "Stillwater Village",
+      "Joining In",
+      "The Harbour Cat"
+    ],
+    "x": 0.0,
+    "z": -208.0,
+    "source": "Core/Journal.cs:39, Core/IslandData.cs:7, tools/world/dress_island.py:212, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Interact/Curio.cs:74"
+  },
+  {
+    "name": "Village square",
+    "where": "At the centre of Stillwater Village.",
+    "look": "A compass with six petals between benches and instruments.",
+    "to_do": [
+      "Play catch with Pip",
+      "Make bubbles",
+      "Read the notices"
+    ],
+    "best_time": "Before 18:54 for tag",
+    "journal": [
+      "Joining In"
+    ],
+    "x": 0.0,
+    "z": -208.0,
+    "source": "People/Tag.cs:19, Core/IslandData.cs:7, tools/world/dress_island.py:212, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Village well",
+    "where": "Northwest edge of the square.",
+    "look": "A roof over a bucket and handle.",
+    "to_do": [
+      "Wind up the bucket",
+      "Meet Wren"
+    ],
+    "best_time": "11:30–16:00 for Wren",
+    "journal": [],
+    "x": -16.0,
+    "z": -198.5,
+    "source": "Interact/WellCrank.cs:84, Core/IslandData.cs:7, tools/world/dress_island.py:212, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, People/VillagerBook.cs:198"
+  },
+  {
+    "name": "Market",
+    "where": "Northeast of the square, with a second stall southwest.",
+    "look": "Two stalls with baskets of food.",
+    "to_do": [
+      "Take a snack",
+      "Share it with a neighbour"
+    ],
+    "best_time": "Daytime",
+    "journal": [],
+    "x": 16.0,
+    "z": -199.0,
+    "source": "Interact/Curio.cs:193, Core/IslandData.cs:7, tools/world/dress_island.py:212, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Orchard",
+    "where": "North of the square beyond the village gate.",
+    "look": "Fruit trees, baskets and a scarecrow.",
+    "to_do": [
+      "Shake down apples",
+      "Greet the scarecrow"
+    ],
+    "best_time": "When the fruit has grown back",
+    "journal": [],
+    "x": 18.0,
+    "z": -149.0,
+    "source": "Interact/ShakeTree.cs:93, Core/IslandData.cs:7, tools/world/dress_island.py:630, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Old pier",
+    "where": "South through the harbour.",
+    "look": "Planks extend out over schools of fish.",
+    "to_do": [
+      "Feed fish",
+      "Help Tam when the float dips",
+      "Row out"
+    ],
+    "best_time": "05:06–11:48 or 15:00–17:48 for fishing",
+    "journal": [
+      "Silver Fish",
+      "Row, Row"
+    ],
+    "x": 6.0,
+    "z": -261.0,
+    "source": "UI/UiWords.cs:39, Core/IslandData.cs:7, tools/world/dress_island.py:277, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, People/VillagerBook.cs:204, Life/WildlifeSystem.cs:375"
+  },
+  {
+    "name": "Harbour",
+    "where": "South of the square, beside the pier. The point marks the boathouse.",
+    "look": "Nets, traps, a sailboat and benches.",
+    "to_do": [
+      "Check the lines",
+      "Watch gulls",
+      "Meet Tam mending nets"
+    ],
+    "best_time": "11:48–15:00 for the nets",
+    "journal": [
+      "Row, Row",
+      "Silver Fish"
+    ],
+    "x": 33.0,
+    "z": -230.5,
+    "source": "People/Villager.cs:104, Core/IslandData.cs:7, tools/world/dress_island.py:277, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Bay",
+    "where": "South of the square, beyond the pier. The point is 14 m east and 34 m south of the arrival point.",
+    "look": "Open water with rays and turtles.",
+    "to_do": [
+      "Swim slowly near a turtle",
+      "Row farther out and wait for dolphins"
+    ],
+    "best_time": "Stay in deep water for the pod",
+    "journal": [
+      "Sea Turtle",
+      "Dolphins"
+    ],
+    "x": 20.0,
+    "z": -295.0,
+    "source": "Life/WildlifeSystem.cs:230, Core/IslandData.cs:7, tools/world/dress_island.py:277, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "The Tiny Island",
+    "where": "Southwest, across the sea from the pier.",
+    "look": "Palms, a chest and a hammock.",
+    "to_do": [
+      "Row over and step ashore",
+      "Open the chest",
+      "Light the campfire"
+    ],
+    "best_time": "After dark for the fire",
+    "journal": [
+      "The Tiny Island",
+      "Someone's Treasure",
+      "Fireside",
+      "So Many Stars"
+    ],
+    "x": -118.0,
+    "z": -338.0,
+    "source": "Core/Journal.cs:47, Core/IslandData.cs:7, tools/world/dress_island.py:596, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "The Old Windmill",
+    "where": "West and slightly north on windmill hill. Signs say Old Windmill.",
+    "look": "Tall sails above the pasture.",
+    "to_do": [
+      "Hold the lever by the door",
+      "Fly the kite",
+      "Watch Bram"
+    ],
+    "best_time": "Daylight after the sails turn",
+    "journal": [
+      "The Old Windmill",
+      "Meadow Rabbits"
+    ],
+    "x": -95.0,
+    "z": -178.0,
+    "source": "Core/Journal.cs:32, Core/IslandData.cs:7, tools/world/dress_island.py:310, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Interact/Curio.cs:74"
+  },
+  {
+    "name": "The Hill Swing",
+    "where": "West and a little north, behind the windmill.",
+    "look": "A swing on the hillside.",
+    "to_do": [
+      "Pump in time",
+      "Jump from the swing"
+    ],
+    "best_time": "Any time",
+    "journal": [
+      "The Hill Swing"
+    ],
+    "x": -113.5,
+    "z": -160.0,
+    "source": "Core/Journal.cs:66, Core/IslandData.cs:7, tools/world/dress_island.py:310, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Pasture",
+    "where": "Northwest, below the windmill.",
+    "look": "Fences, hay and grazing sheep.",
+    "to_do": [
+      "Pet a sheep",
+      "Watch the lamb",
+      "Jump into hay"
+    ],
+    "best_time": "Dry daylight",
+    "journal": [
+      "The Hill Sheep"
+    ],
+    "x": -140.0,
+    "z": -140.0,
+    "source": "Core/Journal.cs:52, Core/IslandData.cs:7, tools/world/dress_island.py:341, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Life/Species/Sheep.cs:124"
+  },
+  {
+    "name": "Wheat field",
+    "where": "Northwest, between the village and windmill.",
+    "look": "Wheat with a scarecrow.",
+    "to_do": [
+      "Watch for rabbit ears",
+      "Meet Bram after the mill wakes"
+    ],
+    "best_time": "09:48–11:00, 13:00–14:42 or 16:00–17:00 for Bram",
+    "journal": [
+      "Meadow Rabbits"
+    ],
+    "x": -52.0,
+    "z": -160.0,
+    "source": "People/VillagerBook.cs:218, Core/IslandData.cs:7, tools/world/dress_island.py:310, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, People/VillagerBook.cs:218"
+  },
+  {
+    "name": "The Singing Stones",
+    "where": "North in the open meadow. Signs say Singing Stones.",
+    "look": "Five stones stand in a ring.",
+    "to_do": [
+      "Listen to the whole song",
+      "Touch them in the same order",
+      "Wait among flowers",
+      "Look away from the sun after rain for a rainbow"
+    ],
+    "best_time": "Dry daylight for butterflies. Watch for rainbows after two places wake.",
+    "journal": [
+      "The Singing Stones",
+      "Butterflies",
+      "Meadow Rabbits",
+      "After the Rain"
+    ],
+    "x": 0.0,
+    "z": -40.0,
+    "source": "Core/Journal.cs:33, Core/IslandData.cs:7, tools/world/dress_island.py:356, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Interact/Curio.cs:74, Sky/SkyWatcher.cs:23, Core/Journal.cs:74"
+  },
+  {
+    "name": "Picnic spot",
+    "where": "Northeast, east of the stones and west of the lake.",
+    "look": "A picnic blanket on the grass.",
+    "to_do": [
+      "Sit and let time pass",
+      "Watch rabbits and butterflies"
+    ],
+    "best_time": "Dry daytime",
+    "journal": [
+      "Meadow Rabbits",
+      "Butterflies"
+    ],
+    "x": 52.0,
+    "z": 18.0,
+    "source": "Life/WildlifeSystem.cs:267, Core/IslandData.cs:7, tools/world/dress_island.py:356, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "High Camp",
+    "where": "North past the stones, below the mountain. The sign text also calls it The high camp.",
+    "look": "Two tents, a log, an easel and a campfire.",
+    "to_do": [
+      "Pose for Ines at the easel",
+      "Look through the telescope",
+      "Draw among the stars"
+    ],
+    "best_time": "06:48–12:36 or 14:00–18:00 for portraits. Return at night for the fire.",
+    "journal": [
+      "Fireside",
+      "So Many Stars"
+    ],
+    "x": 0.0,
+    "z": 88.0,
+    "source": "Interact/Curio.cs:75, Core/IslandData.cs:7, tools/world/dress_island.py:382, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, People/VillagerBook.cs:210"
+  },
+  {
+    "name": "Forest gate",
+    "where": "Northwest, on the road west from the stones.",
+    "look": "An arch at the edge of the trees.",
+    "to_do": [
+      "Approach the fox quietly",
+      "Watch for an owl after dark",
+      "Go deeper for the forest page"
+    ],
+    "best_time": "After dark for the owl",
+    "journal": [
+      "A Shy Fox",
+      "The Night Owl"
+    ],
+    "x": -128.0,
+    "z": -8.0,
+    "source": "Life/WildlifeSystem.cs:230, Core/IslandData.cs:7, tools/world/dress_island.py:496, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "The West Forest",
+    "where": "Northwest, west of the stones. Its map mark is at the forest gate. Walk towards the Heart Tree to record the visit.",
+    "look": "Deep woods with mushrooms, crystals and clearings.",
+    "to_do": [
+      "Walk quietly near deer",
+      "Bounce on red caps",
+      "Watch fireflies",
+      "Play the marimba south of the tree"
+    ],
+    "best_time": "Dry night for fireflies",
+    "journal": [
+      "The West Forest",
+      "Forest Deer",
+      "Fireflies",
+      "Mushroom Trampoline",
+      "Someone's Treasure",
+      "Joining In"
+    ],
+    "x": -128.0,
+    "z": -8.0,
+    "source": "Core/Journal.cs:41, Core/IslandData.cs:7, tools/world/dress_island.py:496, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "The Heart Tree",
+    "where": "Northwest in the forest. Signs say Heart Tree.",
+    "look": "A huge tree with a seed and a hollow.",
+    "to_do": [
+      "Follow three lost lights and lead them home",
+      "Use the three caps to reach the hollow",
+      "Touch the seed"
+    ],
+    "best_time": "After dark for the glow",
+    "journal": [
+      "The Heart Tree",
+      "Mushroom Trampoline",
+      "Fireflies"
+    ],
+    "x": -215.0,
+    "z": 40.0,
+    "source": "Landmarks/GiantTree.cs:257, Core/IslandData.cs:7, tools/world/dress_island.py:496, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Interact/Curio.cs:74"
+  },
+  {
+    "name": "The Moss Ruins",
+    "where": "Northwest, beyond the Heart Tree. Signs say Moss Ruins.",
+    "look": "Old walls, arches, columns and a tower.",
+    "to_do": [
+      "Walk among the walls",
+      "Open the chest",
+      "Tap a crystal"
+    ],
+    "best_time": "Any time",
+    "journal": [
+      "The Moss Ruins",
+      "Someone's Treasure"
+    ],
+    "x": -252.0,
+    "z": 84.0,
+    "source": "Core/Journal.cs:45, Core/IslandData.cs:7, tools/world/dress_island.py:496, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Interact/Curio.cs:74"
+  },
+  {
+    "name": "Cherry Terrace",
+    "where": "Northwest on the hills beyond the forest.",
+    "look": "Pink trees around a gazebo.",
+    "to_do": [
+      "Play the steel drum",
+      "Swing",
+      "Paint the view"
+    ],
+    "best_time": "Daylight for petals and butterflies",
+    "journal": [
+      "Cherry Terrace",
+      "Joining In",
+      "The Hill Swing",
+      "Butterflies"
+    ],
+    "x": -152.0,
+    "z": 196.0,
+    "source": "Core/Journal.cs:42, Core/IslandData.cs:7, tools/world/dress_island.py:532, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Lavender field",
+    "where": "Northwest above Cherry Terrace.",
+    "look": "Flowering ground north of the cherry trees.",
+    "to_do": [
+      "Wait still for butterflies",
+      "Look for rabbits"
+    ],
+    "best_time": "Dry daylight",
+    "journal": [
+      "Butterflies",
+      "Meadow Rabbits"
+    ],
+    "x": -176.0,
+    "z": 226.0,
+    "source": "UI/IslandMap.cs:112, Core/IslandData.cs:7, tools/world/dress_island.py:532, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "The lake",
+    "where": "Northeast, between High Camp and the east cliffs. Signs say Lake.",
+    "look": "A wide stretch of water with lilies and ducks.",
+    "to_do": [
+      "Feed the ducks",
+      "Listen for frogs",
+      "Look for dragonflies"
+    ],
+    "best_time": "Evening or rain for frogs",
+    "journal": [
+      "Lake Ducks",
+      "Lily Frogs",
+      "Fireflies"
+    ],
+    "x": 166.0,
+    "z": 32.0,
+    "source": "Interact/Curio.cs:74, Core/IslandData.cs:7, tools/world/dress_island.py:532, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Life/WildlifeSystem.cs:279, Sky/AirParticles.cs:122"
+  },
+  {
+    "name": "Lake dock",
+    "where": "Northeast on the west bank of the lake.",
+    "look": "A wooden pier with a boat.",
+    "to_do": [
+      "Row across the lake",
+      "Look down for fish",
+      "Light a paper lantern"
+    ],
+    "best_time": "Dusk for lanterns",
+    "journal": [
+      "Row, Row",
+      "Silver Fish",
+      "Lake Ducks",
+      "Stone Skipping"
+    ],
+    "x": 112.0,
+    "z": 34.0,
+    "source": "Life/WildlifeSystem.cs:279, Core/IslandData.cs:7, tools/world/dress_island.py:397, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "The Lake Gate",
+    "where": "Northeast at the south end of the lake.",
+    "look": "A gate with a large turning wheel.",
+    "to_do": [
+      "Take a bar and keep walking",
+      "Follow the water downstream",
+      "Fold a paper boat"
+    ],
+    "best_time": "After opening the gate for a river trip",
+    "journal": [
+      "The Lake Gate"
+    ],
+    "x": 147.7,
+    "z": -27.0,
+    "source": "Core/Journal.cs:34, Core/IslandData.cs:7, tools/world/dress_island.py:397, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Lantern Falls",
+    "where": "Northeast just below the lake gate.",
+    "look": "A rocky drop that fills with rushing water.",
+    "to_do": [
+      "Open the lake gate",
+      "Stand near the drop and look towards it"
+    ],
+    "best_time": "After the gate wakes",
+    "journal": [
+      "Lantern Falls"
+    ],
+    "x": 141.5,
+    "z": -52.0,
+    "source": "Interact/PlaceWatcher.cs:32, Core/IslandData.cs:7, tools/world/dress_island.py:412, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "River mill",
+    "where": "Northeast by the river above the stone bridge.",
+    "look": "A mill wheel beside the water.",
+    "to_do": [
+      "Watch the wheel",
+      "Fold and launch a paper boat"
+    ],
+    "best_time": "Once the river runs",
+    "journal": [],
+    "x": 98.2,
+    "z": -120.0,
+    "source": "UI/UiWords.cs:43, Core/IslandData.cs:7, tools/world/dress_island.py:412, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Stone bridge",
+    "where": "Northeast, just south of the river mill.",
+    "look": "Stone crossing below the wheel.",
+    "to_do": [
+      "Cross the river",
+      "Watch a paper boat drift by"
+    ],
+    "best_time": "After opening the lake gate",
+    "journal": [],
+    "x": 105.5,
+    "z": -137.0,
+    "source": "UI/UiWords.cs:43, Core/IslandData.cs:7, tools/world/dress_island.py:397, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Wooden bridge",
+    "where": "East, on the way to Long Beach.",
+    "look": "Wooden crossing near the coast.",
+    "to_do": [
+      "Walk to the beach",
+      "Look down at the river"
+    ],
+    "best_time": "After opening the lake gate",
+    "journal": [],
+    "x": 83.5,
+    "z": -204.0,
+    "source": "UI/UiWords.cs:60, Core/IslandData.cs:7, tools/world/dress_island.py:397, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Long Beach",
+    "where": "East and slightly south, across the wooden bridge. The sign text calls it The long beach.",
+    "look": "Sand, crabs, a kite and a boat.",
+    "to_do": [
+      "Build the sand castle",
+      "Fly a kite",
+      "Row out",
+      "Draw stars"
+    ],
+    "best_time": "Dry daylight for crabs or clear night for stars",
+    "journal": [
+      "Beach Crabs",
+      "Row, Row",
+      "Fireside",
+      "Stone Skipping",
+      "So Many Stars"
+    ],
+    "x": 150.0,
+    "z": -226.0,
+    "source": "Interact/Curio.cs:75, Core/IslandData.cs:7, tools/world/dress_island.py:397, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Play/SandCastle.cs:34, Play/SwallowKite.cs:27"
+  },
+  {
+    "name": "The East Lighthouse",
+    "where": "East past Long Beach. Signs say Lighthouse.",
+    "look": "A tower with an outside stair and a telescope nearby.",
+    "to_do": [
+      "Climb the stairs",
+      "Hold the lamp wheel",
+      "Ask Sol to name a star"
+    ],
+    "best_time": "With the lamp lit, 05:18 to before 07:00 or after 17:30 until midnight for Sol.",
+    "journal": [
+      "The East Lighthouse"
+    ],
+    "x": 250.0,
+    "z": -214.0,
+    "source": "Core/Journal.cs:36, Core/IslandData.cs:7, tools/world/dress_island.py:465, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, People/Pastimes.cs:108, Interact/Curio.cs:74"
+  },
+  {
+    "name": "The Warm Pool",
+    "where": "Northeast along the mountain trail. Signs say Warm Pool.",
+    "look": "Steam over a pool with chimes nearby.",
+    "to_do": [
+      "Sit at the edge",
+      "Warm your feet"
+    ],
+    "best_time": "Any time",
+    "journal": [
+      "The Warm Pool"
+    ],
+    "x": 92.0,
+    "z": 146.0,
+    "source": "Core/Journal.cs:43, Core/IslandData.cs:7, tools/world/dress_island.py:465, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Interact/Curio.cs:74"
+  },
+  {
+    "name": "The Summit Bell",
+    "where": "North at the snowy shrine. The sign says Summit and the directions say The summit.",
+    "look": "A great bell and a hanging log.",
+    "to_do": [
+      "Pull back and let go at full reach",
+      "Glide in rising air",
+      "Roll a snowball"
+    ],
+    "best_time": "At dawn or on a clear night after ringing",
+    "journal": [
+      "The Summit Bell",
+      "A Very Large Snowball",
+      "First Light",
+      "Green Fire",
+      "Riding the Rising Air",
+      "First Flight"
+    ],
+    "x": 30.0,
+    "z": 222.0,
+    "source": "Core/Journal.cs:37, Core/IslandData.cs:7, tools/world/dress_island.py:532, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Interact/Curio.cs:75, Sky/SkyWatcher.cs:24"
+  },
+  {
+    "name": "World's Edge",
+    "where": "Northeast above the lake on the golden cliffs.",
+    "look": "A high drop, benches, a telescope and a painting easel.",
+    "to_do": [
+      "Paint the view",
+      "Play the steel drum",
+      "Glide out over the cliffs"
+    ],
+    "best_time": "Clear dawn for sunrise",
+    "journal": [
+      "World's Edge",
+      "Joining In",
+      "First Light",
+      "First Flight"
+    ],
+    "x": 238.0,
+    "z": 182.0,
+    "source": "Core/Journal.cs:46, Core/IslandData.cs:7, tools/world/dress_island.py:532, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Sky/SkyWatcher.cs:26"
+  },
+  {
+    "name": "Floating rocks",
+    "where": "Northeast between the mountain and the cliffs. The point marks the rock with the chest.",
+    "look": "Three grassy rocks high in the air.",
+    "to_do": [
+      "Glide across",
+      "Open the chest"
+    ],
+    "best_time": "After the bell wakes rising air",
+    "journal": [
+      "Someone's Treasure",
+      "First Flight",
+      "Riding the Rising Air"
+    ],
+    "x": 142.0,
+    "z": 150.0,
+    "source": "Landmarks/SkyRocks.cs:6, Core/IslandData.cs:7, tools/world/dress_island.py:532, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Landmarks/SummitBell.cs:167"
+  },
+  {
+    "name": "The Island in the Sky",
+    "where": "Northeast over the west bank of the lake while asleep. She travels once awake.",
+    "look": "A high floating meadow with a bench and lantern.",
+    "to_do": [
+      "Wake all six places, stand outside and look up",
+      "Wave in the open or ring the Summit Bell",
+      "Walk into her rising breath",
+      "Try the bench, steel drum, pinwheels and lantern",
+      "Watch the scarf after lifting it in Wren’s house"
+    ],
+    "best_time": "When all six are awake",
+    "journal": [
+      "The Island in the Sky",
+      "Above the Clouds",
+      "It Fits",
+      "Joining In"
+    ],
+    "x": 100.0,
+    "z": 62.0,
+    "source": "Landmarks/SkyWhale.cs:12, Landmarks/SkyWhale.cs:576, Core/IslandData.cs:7, tools/world/dress_island.py:596, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11, Landmarks/SkyWhaleBody.cs:298, Landmarks/SkyWhale.cs:423, Landmarks/SkyWhale.cs:192"
+  },
+  {
+    "name": "West coast camp",
+    "where": "Northwest on the shore beyond the ruins.",
+    "look": "A lone tent, chest and campfire.",
+    "to_do": [
+      "Open the chest",
+      "Light the fire"
+    ],
+    "best_time": "Night for the fire",
+    "journal": [
+      "Fireside",
+      "Someone's Treasure"
+    ],
+    "x": -236.0,
+    "z": 136.0,
+    "source": "Interact/Campfire.cs:187, Core/IslandData.cs:7, tools/world/dress_island.py:596, UI/JournalPages.cs:100, Interact/PlaceWatcher.cs:11"
+  },
+  {
+    "name": "Juno's house",
+    "where": "Northwest of the square.",
+    "look": "Red roof and a balcony over the door. A piano and stool, a record player and a lute on the wall.",
+    "to_do": [
+      "Gramophone",
+      "Metronome",
+      "Wall lute",
+      "Little piano"
+    ],
+    "best_time": "Knock any time. Home from about 20:30–07:00",
+    "journal": [
+      "Joining In"
+    ],
+    "x": -14,
+    "z": -176,
+    "source": "tools/world/dress_island.py:850, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/JunoThings.cs:23, Homes/JunoThings.cs:131, Homes/JunoThings.cs:174, Interact/Instrument.cs:40"
+  },
+  {
+    "name": "Wren's house",
+    "where": "North of the square, by the red letterbox.",
+    "look": "Red roof and a balcony over the door. A piano and stool, a record player and a lute on the wall.",
+    "to_do": [
+      "Wind up the gramophone",
+      "Start the metronome",
+      "Strum the lute",
+      "Play the little piano"
+    ],
+    "best_time": "Knock any time. Home from about 19:54–06:18",
+    "journal": [
+      "It Fits"
+    ],
+    "x": 10,
+    "z": -174,
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/JunoThings.cs:23, Homes/JunoThings.cs:131, Homes/JunoThings.cs:174, Interact/Instrument.cs:40"
+  },
+  {
+    "name": "Pip's house",
+    "where": "Northeast of the square.",
+    "look": "Low red roof and a red letterbox. A rocker by the hearth, a tall clock and wool.",
+    "to_do": [
+      "Blow on the paper whales",
+      "Let the marble run and ride along",
+      "Hop on the bed",
+      "Spin the top",
+      "Check the tag score"
+    ],
+    "best_time": "Knock any time. Home from about 19:36–06:06",
+    "journal": [],
+    "x": 33,
+    "z": -186,
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181"
+  },
+  {
+    "name": "The Empty House",
+    "where": "Northwest of the square.",
+    "look": "Teal roofs over a porch and side wing. A toy room with a bed, a marble track and paper whales.",
+    "to_do": [
+      "Blow on the paper whales",
+      "Ride along",
+      "Hop on the bed",
+      "Give it another turn",
+      "Look at the slate"
+    ],
+    "best_time": "Knock any time. No host.",
+    "journal": [
+      "The Empty House"
+    ],
+    "x": -38,
+    "z": -186,
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:328, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/PipThings.cs:18, Homes/PipThings.cs:100, Homes/PipThings.cs:295, Homes/PipThings.cs:407, Homes/PipThings.cs:477"
+  },
+  {
+    "name": "Bram's house",
+    "where": "West of the square.",
+    "look": "Low red roof. A quilted bed, a model island, music boxes and six picture frames.",
+    "to_do": [
+      "Sleep under the quilt",
+      "Touch the model island",
+      "Play a music box after waking its landmark",
+      "Hang a photo",
+      "Tap the barometer to change the weather"
+    ],
+    "best_time": "Knock any time. Home from about 19:18–05:42",
+    "journal": [],
+    "x": -46,
+    "z": -210,
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/YourThings.cs:19, Homes/YourThings.cs:160, Homes/YourThings.cs:708, Homes/YourThings.cs:817, Homes/YourThings.cs:985, Homes/YourThings.cs:999, Sky/WeatherDirector.cs:111, Homes/YourThings.cs:73, Core/Journal.cs:40"
+  },
+  {
+    "name": "Ines’s studio",
+    "where": "East of the square.",
+    "look": "Round with a straw roof and a broom beside the door. A bakery with an oven, dough, sacks and hanging ladles.",
+    "to_do": [
+      "Knead the dough five times",
+      "Bake and collect a loaf",
+      "Run a hand along the ladles",
+      "Pat the flour sack"
+    ],
+    "best_time": "Knock any time. No evening host.",
+    "journal": [],
+    "x": 46,
+    "z": -211,
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:612, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/BramThings.cs:27, Homes/BramThings.cs:210, Homes/BramThings.cs:284, Homes/BramThings.cs:354"
+  },
+  {
+    "name": "Mountain trail",
+    "x": 4,
+    "z": 92,
+    "where": "North, starting just beyond High Camp.",
+    "look": "Three stone piles mark the lower trail. A warm pool is farther up.",
+    "to_do": [
+      "Stack stones",
+      "Rest at the pool",
+      "Climb on to the bell"
+    ],
+    "best_time": "Clear daylight",
+    "journal": [
+      "The Warm Pool",
+      "The Summit Bell"
+    ],
+    "source": "Core/Journal.cs:43, tools/world/dress_island.py:750"
+  },
+  {
+    "name": "River",
+    "x": 89.183,
+    "z": -183.353,
+    "where": "East and slightly north. The point marks the log crossing between the mill and the beach.",
+    "look": "A dry riverbed until the gate opens.",
+    "to_do": [
+      "Cross on the log",
+      "Follow a paper boat downstream"
+    ],
+    "best_time": "After the Lake Gate wakes",
+    "journal": [],
+    "source": "tools/world/dress_island.py:437, Play/PaperBoat.cs:388"
+  },
+  {
+    "name": "Mountain pass",
+    "x": -13.7,
+    "z": 259.7,
+    "where": "North beyond the summit, near the three snow figures.",
+    "look": "Snow figures stand close together by the trail.",
+    "to_do": [
+      "Say hello to the snow figures",
+      "Make a snowball on bare snow"
+    ],
+    "best_time": "When the snow is deep",
+    "journal": [
+      "A Very Large Snowball"
+    ],
+    "source": "tools/world/dress_island.py:765, Interact/SnowPatch.cs:18"
+  },
+  {
+    "name": "Open sea",
+    "x": 20,
+    "z": -307,
+    "where": "South of the square beyond the bay. The point marks the manta rays’ home water.",
+    "look": "Deep water beyond the pier.",
+    "to_do": [
+      "Swim slowly to watch rays",
+      "Wait for dolphins in open water"
+    ],
+    "best_time": "When swimming or rowing offshore",
+    "journal": [
+      "Dolphins"
+    ],
+    "source": "Life/WildlifeSystem.cs:395, Life/Species/DolphinPod.cs:115"
+  },
+  {
+    "name": "Forest shrine",
+    "x": -194.418,
+    "z": 104.436,
+    "where": "Northwest between the Heart Tree and the cherry path.",
+    "look": "A small bell with lanterns on either side.",
+    "to_do": [
+      "Ring the bell",
+      "Light the lanterns"
+    ],
+    "best_time": "After 16:00",
+    "journal": [],
+    "source": "tools/world/dress_island.py:723, Interact/Lantern.cs:33"
+  }
+]

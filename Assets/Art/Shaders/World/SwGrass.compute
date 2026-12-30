@@ -1,0 +1,202 @@
+// Decides every frame which blades of grass exist, how tall they are and which way the wind and feet bend them.
+// Candidates sit on a fixed grid in the world, so nothing swims or pops when the camera moves:
+// a coarse grid of blades is always there, finer ones grow in as you come closer.
+#pragma kernel GrassNear
+#pragma kernel GrassMid
+#pragma kernel GrassFar
+#pragma kernel Flowers
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Common.hlsl"
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Packing.hlsl"
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/GlobalSamplers.hlsl"
+#include "Assets/Art/Shaders/SwGlobals.hlsl"
+#include "Assets/Art/Shaders/World/SwBlade.hlsl"
+
+StructuredBuffer<float4> _Tiles;            // xy lowest corner of an 8 m tile
+AppendStructuredBuffer<SwBlade> _Out0;      // close, 15 points per blade
+AppendStructuredBuffer<SwBlade> _Out1;      // middle, 7 points
+AppendStructuredBuffer<SwBlade> _Out2;      // far, 3 points
+AppendStructuredBuffer<SwBlade> _OutF;      // flowers
+uint _TileStart;
+float4x4 _ViewProj;
+float4 _Eye;        // camera position, w widening for a narrow field of view
+float4 _Sides;      // xy clip space per metre at the sides and at top and bottom, z from which part of the way on only the coarsest grid is left
+float4 _Range;      // where the grids end, w where flowers end
+
+bool InView(float3 p, float margin)
+{
+    float4 c = mul(_ViewProj, float4(p, 1.0));
+    return c.w > -margin && abs(c.x) < c.w + margin * _Sides.x && abs(c.y) < c.w + margin * _Sides.y;
+}
+
+void Grow(uint id, uint stride)
+{
+    uint side = 64u / stride;
+    uint tile = id / (side * side);
+    uint k = id - tile * side * side;
+    float2 corner = _Tiles[_TileStart + tile].xy;
+    uint2 cell = uint2(k % side, k / side) * stride;
+    float2 key = round(corner * 8.0) + (float2)cell;
+    float level = all((cell & 7u) == 0u) ? 8.0 : (all((cell & 3u) == 0u) ? 4.0 : (all((cell & 1u) == 0u) ? 2.0 : 1.0));
+    float2 xz = corner + ((float2)cell + SwHash2(key + 3.7) * level) * 0.125;
+
+    float2 uv = SwUv(xz);
+    float4 map = SAMPLE_TEXTURE2D_LOD(_SwGrassMap, sampler_LinearClamp, uv, 0);
+    float3 r = SwHash3(key + 41.3);
+    if (r.x >= map.r) return;
+
+    float3 pos = float3(xz.x, SwHeight(xz), xz.y);
+    float dist = distance(pos, _Eye.xyz) * _Eye.w;
+    float few = _Range.z * _Sides.z;
+    float ends = level > 6.0 ? _Range.z : (level > 3.0 ? few : (level > 1.5 ? _Range.y : _Range.x));
+    float keep = saturate((ends - dist) / (ends * 0.24)) * saturate((distance(pos, _Eye.xyz) - 0.6) / 0.9); // and no giant blade right before the lens
+    if (keep <= 0.01 || !InView(pos, 1.4)) return;
+
+    float3 up = SwGroundNormal(xz);
+    if (up.y < 0.74 + r.y * 0.05) return;
+
+    int kind = (int)round(SAMPLE_TEXTURE2D_LOD(_SwGrassMap, sampler_PointClamp, uv, 0).b * 8.0);
+    float4 ground = SAMPLE_TEXTURE2D_LOD(_SwGroundA, sampler_LinearClamp, uv, 0);
+    float life = SwLife(xz);
+
+    // tufts: blades near the same point share height, colour and direction
+    float2 cp = xz / 1.15, ci = floor(cp), centre = cp, cid = ci;
+    float best = 9.0;
+    [unroll] for (int y = -1; y <= 1; y++)
+    [unroll] for (int x = -1; x <= 1; x++)
+    {
+        float2 o = ci + float2(x, y);
+        float2 q = o + SwHash2(o + 71.0);
+        float d = dot(q - cp, q - cp);
+        if (d < best) { best = d; centre = q; cid = o; }
+    }
+    float3 tuft = SwHash3(cid + 13.0);
+
+    SwBlade b;
+    b.pos = pos;
+    b.up = SwPackUp(up);
+    b.facing = lerp(r.y * 6.2831, tuft.x * 6.2831 + (r.y - 0.5) * 1.4, 0.6);
+    float3 root, tip;
+    SwGrassTint(xz, pos.y, ground.a, ground.b, life, root, tip);
+    float size = 0.0, wide = 0.0, stiff = 1.0;
+    if (kind == 2)      // wheat. Toward the edge of the field it stands lower and greener, map.g is how far it has grown
+    {
+        float ripe = smoothstep(0.10, 0.80, map.g + (tuft.x - 0.5) * 0.30);
+        size = (0.82 + 0.28 * r.z) * lerp(0.42, 1.0, ripe); wide = lerp(0.028, 0.036, ripe); stiff = 0.62;
+        root = lerp(root, float3(0.26, 0.20, 0.06), ripe); tip = lerp(tip, lerp(float3(0.66, 0.46, 0.15), float3(0.86, 0.66, 0.27), r.y), ripe);
+    }
+    else if (kind == 3) // lavender, planted in rows
+    {
+        float row = abs(frac(dot(xz, float2(0.5736, 0.8192)) / 1.55) - 0.5);
+        if (row > 0.27) return;
+        size = (0.50 + 0.24 * r.z) * (1.0 - row * 1.1); wide = 0.040; stiff = 0.70;
+        root = float3(0.13, 0.20, 0.09); tip = lerp(float3(0.30, 0.17, 0.60), float3(0.56, 0.36, 0.86), r.y);
+    }
+    else if (kind == 4) // reeds
+    {
+        size = 1.15 + 0.75 * r.z; wide = 0.044; stiff = 0.55;
+        root = float3(0.12, 0.17, 0.05); tip = lerp(float3(0.34, 0.38, 0.12), float3(0.52, 0.45, 0.18), r.y);
+    }
+    else
+    {
+        size = lerp(0.15, 0.66, map.g) * (0.50 + 0.72 * r.z * r.z + 0.10 * r.y) * (0.66 + 0.68 * tuft.y);
+        wide = 0.024 + 0.017 * r.y;
+        float shift = (tuft.z - 0.5) * 0.36 + (r.y - 0.5) * 0.24;
+        tip *= 1.0 + shift; root *= 1.0 + shift * 0.6;
+        tip = lerp(tip, tip * float3(1.18, 1.02, 0.72), saturate(tuft.y * 1.6 - 1.0));
+    }
+
+    float gust = SwGust(xz);
+    float4 trod = SwTrample(xz);
+    float stands = 1.0 - 0.58 * trod.b; // a foot leaves almost half of a blade, a blanket nothing
+    if (stands < 0.05) return;
+    float2 dir = float2(cos(b.facing + 1.5708), sin(b.facing + 1.5708));
+    float2 lean = dir * (0.20 + 0.46 * r.z) * stiff + (cp - centre) * 0.40;
+    lean += _SwWind.xy * (gust * 0.74 * stiff);
+    lean += trod.rg * 1.25;
+    lean -= up.xz * 0.35;
+    lean /= 1.0 + length(lean) * 0.42;
+
+    float thin = saturate((dist - _Range.x * 0.76) / (_Range.x * 0.24)) * 0.85 + saturate((dist - _Range.y * 0.76) / (_Range.y * 0.24)) * 1.9;
+    float tuft4 = _Sides.z < 0.99 ? saturate((dist - few * 0.76) / (few * 0.24)) : 0.0; // one stands for four
+    b.height = size * smoothstep(0.0, 1.0, keep) * stands * (0.90 + 0.14 * life) * (1.0 + 0.15 * tuft4);
+    b.width = wide * (1.0 + thin + 3.75 * tuft4);
+    b.lean = lean;
+    tip *= 1.0 + 0.30 * saturate(gust - 0.55); // the pale side shows as a gust runs through
+    b.root = PackToR11G11B10f(root);
+    b.tip = PackToR11G11B10f(tip);
+    b.info = (uint)kind | ((uint)(r.z * 255.0) << 4) | ((uint)(saturate(gust * 0.5) * 255.0) << 12) | ((uint)round(saturate(SwCloudShadow(pos)) * 255.0) << 20);
+    if (dist < _Range.x) _Out0.Append(b);
+    else if (dist < _Range.y) _Out1.Append(b);
+    else _Out2.Append(b);
+}
+
+[numthreads(64, 1, 1)] void GrassNear(uint3 id : SV_DispatchThreadID) { Grow(id.x, 1u); }
+[numthreads(64, 1, 1)] void GrassMid(uint3 id : SV_DispatchThreadID) { Grow(id.x, 2u); }
+[numthreads(64, 1, 1)] void GrassFar(uint3 id : SV_DispatchThreadID) { Grow(id.x, 4u); }
+
+// How far flowers are open: closed while the island sleeps, opening behind the wave from the singing stones.
+float Open(float2 xz, float life, float r, out float pop)
+{
+    float d = distance(xz, _SwBloom.xy);
+    float wave = saturate((_SwBloom.z - d) / 5.0 - r * 0.6) * saturate(_SwBloom.w);
+    pop = wave * (1.0 - wave) * 4.0;
+    return max(wave, saturate(life * 1.3 - r * 0.3));
+}
+
+// Atlas order: daisy poppy bluebell buttercup / lavender cornflower tulip rose / dandelion snowdrop cosmos anemone / clover heather sunflower violet
+static const uint kDrift[8] = { 0, 1, 5, 10, 3, 11, 15, 7 };
+
+[numthreads(64, 1, 1)]
+void Flowers(uint3 did : SV_DispatchThreadID)
+{
+    uint tile = did.x / 576u; // 24 x 24 per tile, 9 per square metre
+    uint k = did.x - tile * 576u;
+    float2 corner = _Tiles[_TileStart + tile].xy;
+    float2 cell = float2(k % 24u, k / 24u);
+    float2 key = round(corner * 3.0) + cell;
+    float2 xz = corner + (cell + SwHash2(key + 9.1)) / 3.0;
+    float2 uv = SwUv(xz);
+    float4 map = SAMPLE_TEXTURE2D_LOD(_SwGrassMap, sampler_LinearClamp, uv, 0);
+    float3 r = SwHash3(key + 87.7);
+    // drifts: whole patches of one kind with a few strangers in between
+    float zone = SAMPLE_TEXTURE2D_LOD(_SwNoise, sampler_LinearRepeat, xz * 0.0213 + 0.31, 0).r;
+    float patches = SAMPLE_TEXTURE2D_LOD(_SwNoise, sampler_LinearRepeat, xz * 0.061 + 0.77, 0).g;
+    float life = SwLife(xz);
+    float want = map.a * smoothstep(0.38, 0.72, patches) * lerp(0.35, 1.0, life);
+    if (r.x >= want) return;
+    int kind = (int)round(SAMPLE_TEXTURE2D_LOD(_SwGrassMap, sampler_PointClamp, uv, 0).b * 8.0);
+    if (kind == 3 || kind == 4) return;
+
+    float3 pos = float3(xz.x, SwHeight(xz), xz.y);
+    float dist = distance(pos, _Eye.xyz) * _Eye.w;
+    float keep = saturate((_Range.w * (0.55 + 0.45 * r.y) - dist) / 7.0) * saturate((distance(pos, _Eye.xyz) - 0.6) / 0.9);
+    if (keep <= 0.01 || !InView(pos, 1.0)) return;
+    float3 up = SwGroundNormal(xz);
+    if (up.y < 0.76) return;
+
+    float pop;
+    float open = Open(xz, life, r.z, pop);
+    open = max(open, 0.22 * step(0.4, r.y));
+    if (open < 0.05) return;
+
+    SwBlade b;
+    b.pos = pos;
+    b.up = SwPackUp(up);
+    float gust = SwGust(xz);
+    float4 trod = SwTrample(xz);
+    if (trod.b > 1.5) return;
+    uint type = kDrift[(uint)(frac(zone * 3.7) * 7.99)];
+    if (r.y > 0.86) type = (uint)(frac(r.z * 7.31) * 15.99);
+    b.facing = r.z * 6.2831;
+    b.lean = _SwWind.xy * gust * 0.42 + trod.rg + (r.xy - 0.5) * 0.35;
+    b.lean /= 1.0 + length(b.lean) * 0.4;
+    b.height = (lerp(0.20, 0.52, map.g) + 0.16 * r.z) * keep * (0.45 + 0.55 * open) * (1.0 - 0.6 * trod.b);
+    b.width = (0.085 + 0.055 * r.y) * keep * (0.35 + 0.65 * open + 0.35 * pop) * (1.0 + saturate((dist - 14.0) / 30.0) * 0.9);
+    float3 root, tip;
+    float4 ground = SAMPLE_TEXTURE2D_LOD(_SwGroundA, sampler_LinearClamp, uv, 0);
+    SwGrassTint(xz, pos.y, ground.a * 0.5, ground.b, life, root, tip);
+    b.root = PackToR11G11B10f(tip * 0.8);
+    b.tip = PackToR11G11B10f(lerp(float3(0.72, 0.70, 0.66), float3(1, 1, 1), max(life, open)) * (0.88 + 0.24 * r.z));
+    b.info = type | ((uint)(r.z * 255.0) << 4) | ((uint)(saturate(gust * 0.5) * 255.0) << 12) | ((uint)(saturate(open) * 255.0) << 20);
+    _OutF.Append(b);
+}

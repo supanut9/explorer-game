@@ -1,0 +1,204 @@
+{
+  "title_screen": {
+    "title": "Stillwind",
+    "subtitle": "An Explorer Game",
+    "view": "The camera travels from the sea to the village, past wheat and the windmill, through the forest, across the lake and coast, then over cherry trees towards the summit.",
+    "menu": [
+      "Continue",
+      "New Game",
+      "Settings",
+      "Credits",
+      "ไทย",
+      "Quit"
+    ],
+    "choice": [
+      "Choose your explorer",
+      "The one in red",
+      "The one in teal"
+    ],
+    "saved": "Continue is ready and selected with a save. Otherwise New Game is selected.",
+    "source": "UI/TitleScreen.cs:42-56,81-89; UI/TitleFlight.cs:27-58; UI/ExplorerChoice.cs:149-154"
+  },
+  "opening": {
+    "start": "Day 1 at 09:12. The camera approaches from the sea, moves close to the still windmill and settles behind the explorer on the pier. The shots last 5.6, 5 and 5.4 seconds.",
+    "texts": [
+      "The great wind left years ago. Six places fell asleep.",
+      "Wake them up. Start here, at the old windmill.",
+      "The windmill is on the hill to your left, behind the sail."
+    ],
+    "source": "UI/Journey.cs:9,39-48,84-108; Core/Progress.cs:20; Player/CameraFilm.cs:24,82-84,159-166",
+    "skip": "Movement, Jump, Pause or starting to hold Interact can show “Hold [Interact] to skip”. Release any old press, then hold for 0.7 seconds."
+  },
+  "first_minutes": {
+    "order": "With tips on, the first unused lesson that fits wins. Actions you already know can skip a lesson. Conversation, films and directions can delay it. The words in square brackets turn into control labels.",
+    "directions": "After 1.8 free seconds the arrow can interrupt the lessons. At the start, before a find, it says the following.",
+    "first_arrow": "[Move] walk to the windmill on the hill. The red arrow shows the way.",
+    "lessons": [
+      {
+        "when": "After 1.2 seconds if you have barely moved.",
+        "text": "[Move] walk",
+        "source": "UI/HintLine.cs:83,272-288"
+      },
+      {
+        "when": "After 3 seconds if you have barely looked around.",
+        "text": "[Look] look around",
+        "source": "UI/HintLine.cs:84,272-288"
+      },
+      {
+        "when": "After walking over 12 m and keeping a stride outdoors.",
+        "text": "Hold [Sprint] to run",
+        "source": "UI/HintLine.cs:85,272-288"
+      },
+      {
+        "when": "When stuck for over 0.7 seconds or after 45 seconds outdoors.",
+        "text": "[Jump] jump",
+        "source": "UI/HintLine.cs:86,272-288"
+      },
+      {
+        "when": "After learning Jump, near a drop or after 170 seconds with room to try.",
+        "text": "Hold [Jump] for a high jump, then press it again: your glider opens",
+        "source": "UI/HintLine.cs:87,272-288"
+      },
+      {
+        "when": "Six seconds after the first new page or after 130 seconds with a find.",
+        "text": "[Journal] open your journal. It has a new page.",
+        "source": "UI/HintLine.cs:88,272-288"
+      },
+      {
+        "when": "After 75 seconds and over 4 seconds still.",
+        "text": "[Photo] take a photo",
+        "source": "UI/HintLine.cs:89,272-288"
+      },
+      {
+        "when": "After riding or sitting for 5 seconds, except in your bed.",
+        "text": "[Interact] stop",
+        "source": "UI/HintLine.cs:90,272-288"
+      },
+      {
+        "when": "After 20 seconds, near a shy animal after a scare.",
+        "text": "Hold [Walk] to walk softly. Animals stay longer.",
+        "source": "UI/HintLine.cs:91,272-288"
+      },
+      {
+        "when": "After carrying something for 2.5 seconds.",
+        "text": "Hold [Use] and let go to throw it",
+        "source": "UI/HintLine.cs:92,272-288"
+      },
+      {
+        "when": "After 0.2 seconds rising.",
+        "text": "Let go of [Move]. The rising air takes you up in circles.",
+        "source": "UI/HintLine.cs:93,272-288"
+      },
+      {
+        "when": "On the dark mountain near camp or high near the summit.",
+        "text": "It is dark on the mountain. Sit by a fire until morning, the time passes quickly.",
+        "source": "UI/HintLine.cs:94,272-288"
+      },
+      {
+        "when": "After 1.6 seconds against a steep slope.",
+        "text": "Too steep to climb. Walk along the slope until it gets gentler.",
+        "source": "UI/HintLine.cs:95,272-288"
+      },
+      {
+        "when": "After 7 seconds aloft more than 9 m up.",
+        "text": "[Jump] closes the glider. However far you fall, it never hurts.",
+        "source": "UI/HintLine.cs:96,272-288"
+      },
+      {
+        "when": "After a long walk holding the movement key.",
+        "text": "Press [WalkOn] once and you walk on by yourself, wherever you look.",
+        "source": "UI/HintLine.cs:97,272-288"
+      },
+      {
+        "when": "After walking automatically for 1.5 seconds without running.",
+        "text": "Now tap [Sprint] to run, and tap it again to walk.",
+        "source": "UI/HintLine.cs:98,272-288"
+      }
+    ],
+    "alternatives": {
+      "controller_soft": "Push the left stick only a little to walk softly. Animals stay longer.",
+      "dolphin": "[Interact] let go",
+      "seat": "[Jump] get up"
+    },
+    "source": "UI/HintLine.cs:83-98,123-173,271-293,462,484-508,701-722"
+  },
+  "guidance": {
+    "arrow": "The red arrow follows a walkable route. It stays bright for 60 seconds at first, then 25 seconds on later directions, before fading to a quieter red. It hides near the goal and during conversations. Visit another sleeping place to change the goal.",
+    "order": "The windmill comes first. Then the nearest sleeper is favoured. The summit counts as 150 m farther away beyond 120 m. You can wake them in any order.",
+    "help": "Wait near a place for about 40 seconds for help, or 7 at the tree. After a delay the arrow can point to a lost light.",
+    "tasks": [
+      "The windmill has a lever beside its door. Hold [Interact] to pull it.",
+      "Watch and listen to the stones. Then touch them in the same order.",
+      "Press [Interact] at the big wheel. Then walk to push it round.",
+      "Climb to the top of the lighthouse. Hold [Interact] to turn the lamp wheel.",
+      "Hold [Interact] to pull the log back. Let go, and it rings the bell.",
+      "Wren's house is the one with the red letterbox. Go in and lift the scarf.",
+      "Three small lights are lost in this forest. Touch each one, and lead it to the old tree.",
+      "Two small lights are still lost in this forest. Touch each one, and lead it to the old tree.",
+      "One small light is still lost in this forest. Touch it, and lead it to the old tree."
+    ],
+    "wind": "At the village wind compass choose “Spin the arrow”. It turns towards the nearest sleeper for 9 seconds and names it. After one awakening it also follows the wind. Approach within 15 m to light earned petals. When all six petals light, a glow travels around the dial.",
+    "light": "Watch for movement or a flash at a sleeping place. A touched forest light points home if you pause. Awake places gain colour and the lighthouse beam sweeps the sea. If you stand nearby without working on it, a sleeping place stirs after about 1.2 seconds and again every 10–20 seconds. Watch within 65 m of the mill, 48 m of the stones, 60 m of the gate, 75 m of the tree or bell and 95 m of the lighthouse.",
+    "signs": "Read a sign repeatedly for up to six directions and distances rounded to 10 m. Choose “Read the notices” repeatedly for tips, news and records.",
+    "notices": [
+      "Lost: one kite. It comes when the wind blows.",
+      "Wanted: somebody to light the lighthouse. Must like stairs.",
+      "The windmill lever isn't stuck. It's shy. Pull for longer.",
+      "You may borrow the boat at the pier. It knows the way home.",
+      "The Singing Stones sing every day. Watch, listen, sing it back.",
+      "Warm Pool: shoes off, please.",
+      "Please do not take all my apples. Leave some for the deer.",
+      "The swing is repaired. Please jump off carefully."
+    ],
+    "map": "Press M. The large red ? suggests a goal. A villager speaking or a first awakening reveals sleeping pins. Select pins or petals to read clues. A visit adds instructions.",
+    "source": "Core/Ways.cs:5-12; UI/HintLine.cs:346-350,431-452,462,498-554,701-722; Landmarks/WindCompass.cs:75,110-145; Landmarks/Wisp.cs:282; Landmarks/LandmarkSite.cs:147; Landmarks/Lighthouse.cs:150-182; Interact/Curio.cs:38,80-82,220-242; UI/HudScreen.cs:79; UI/JournalPages.cs:142-189,376-384; Landmarks/CompassArrow.cs:13; Landmarks/LandmarkSite.cs:11-17,147-152; Landmarks/Windmill.cs:14; Landmarks/Sluice.cs:30; Landmarks/GiantTree.cs:41; Landmarks/SummitBell.cs:40; Landmarks/Lighthouse.cs:29"
+  },
+  "ending": {
+    "trigger": [
+      "Wake all six places. Go outside, finish conversations and stand up.",
+      "Watch for a passing shadow, a gust and startled birds. Follow them towards the rock.",
+      "Wait for the song and look straight at the rock with a clear view. Keep it near the centre of the picture."
+    ],
+    "timing": "The first sign can come after 11.5 seconds. The song hint waits at least 20 seconds and for the sign to finish. After another 2.5 seconds a view within 14° or being on her back counts. After 60 seconds she can wake unseen, after 100 even while you sit outdoors.",
+    "hint": "Something in the sky is singing. Look up at the big rock.",
+    "film": "Look from the stones towards the rock. The shell breaks and an eye opens. She stretches, sings, takes a breath and sweeps past the meadow. The camera follows her back out into the sky and shows the whole island. Her page arrives about 36.6 seconds in.",
+    "texts": [
+      "The rock in the sky takes a breath.",
+      "It was listening all along.",
+      "Six songs woke the wind. The wind woke the whale."
+    ],
+    "return_hints": [
+      "Go out into the open and wave with [Emote]. It will come down to you.",
+      "Wave with [Emote] and it will come down to you."
+    ],
+    "source": "Core/Journal.cs:38; UI/JournalPages.cs:435,497; UI/HintLine.cs:403; Landmarks/SkyWhale.cs:448,481,515; UI/JournalScreen.cs:18,159; Landmarks/SkyWhale.cs:407; Landmarks/SkyWhale.cs:12,103,176-193,233,407-505,576-669,764; Landmarks/SkyWhaleFilm.cs:59-71; Homes/WrenThings.cs:726; Audio/MusicDirector.cs:154; UI/ToastCards.cs:59-74,171-193; Landmarks/SkyWhaleOmen.cs:5,60-84; Landmarks/SkyWhaleBody.cs:298-313; Landmarks/SkyWhale.cs:360-371; People/VillagerSystem.cs:127,248-250,358; People/Villager.cs:196-201,367; Homes/YourThings.cs:647,703-713",
+    "journal": [
+      "THE ISLAND IN THE SKY",
+      "It was never a rock."
+    ]
+  },
+  "afterwards": {
+    "changes": [
+      "Her shell breaks and she swims over the island, singing and casting a moving shadow. Low passes bend grass, shake trees and scatter leaves and petals.",
+      "The sky clears for 10 minutes. Outside 06:36–18:24 the hour moves to 07:06.",
+      "Her journal page opens. You can call and ride her and finish Wren’s scarf.",
+      "Villagers come out to cheer, follow her with their eyes and have new things to say. The model island at home shows her moving and the last music box is yours."
+    ],
+    "ride": "Wave in the open, ring the Summit Bell strongly or repeat the song on the awake stones. Walk into the rising wind beside her eye. Lift the scarf at Wren’s house and watch her next pass. Stand on the ground no more than 14 m above the land. Stay aboard for over 4 seconds to set off. Walk among gulls, butterflies and flowers that glow at dusk. Jump off and glide down. Call her again whenever you like. Try the pinwheels, lantern and steel drum beside the bench. She waits about 50 seconds if you are far away, longer if you stay close or are flying up.",
+    "boarding": "Walk into the rising wind beside its eye. It carries you up.",
+    "reply": "Wave from her back or play five notes within 430 m of her, less than six seconds apart. She can answer with a song, birds and a roll.",
+    "errand": "Wren can ask you to help. The arrow and map offer the errand after the request or your first ride. You can lift the scarf as soon as she wakes. Visit the red letterbox house and choose “Lift the scarf”. Let her pass out of sight and look at the scarf for over 1.2 seconds when she returns.",
+    "request": "That scarf is done. Lift it for me? My house has the red letterbox. My back says no.",
+    "response": "It can finally be tried on.",
+    "again": "The next one. A tail gets cold too.",
+    "home": "Visit your house to see her on the model island and wind up the little whale. Listen for new village stories and reactions to the scarf.",
+    "play": "Keep exploring, meet animals, visit homes, play music, sail, ride dolphins, fly, take photos, improve records and complete all 46 journal pages. The book can fill after the ending.",
+    "source": "Landmarks/SkyWhale.cs:176-193,233-281,305,351-400,566-669; UI/HintLine.cs:373-376; People/VillagerSpeech.cs:83; People/VillagerLines.cs:48-68,439; Homes/WrenThings.cs:708,725-726; Homes/YourThings.cs:647,703-713; Core/Journal.cs:32-77; UI/ToastCards.cs:60; UI/HintLine.cs:554; Landmarks/SkyWhaleBody.cs:298-313; Landmarks/SkyWhale.cs:15; People/Villager.cs:196-201,367",
+    "errand_hint": "Something for the whale lies ready in Wren's house, the one with the red letterbox."
+  },
+  "length": {
+    "measured": "One automated test covered 2,858 m in 12 minutes 35 seconds of game time. It woke all six places, called the whale, boarded and glided down. The test ran at high speed in 65 real seconds. This measures a test route only.",
+    "source": "docs/evaluation/notes.md:34; docs/planning/stillwind-handoff.md:59,66",
+    "later_tests": "Without a window the automated story took 426 seconds on M24 and 411 seconds on M25. These tests give no typical time for a player."
+  }
+}

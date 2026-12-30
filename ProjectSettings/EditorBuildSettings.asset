@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Stillwind.unity
+    guid: c4e9c0fc30cd54b11b3bd22d844c8fea
+  - enabled: 1
     path: Assets/Scenes/Bootstrap.unity
     guid: 14c5526f0e66440f1a9cb316be0a1ed9
   - enabled: 1

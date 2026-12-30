@@ -1,0 +1,260 @@
+[
+  {
+    "name": "The Old Windmill",
+    "where": "Hill west of Stillwater Village",
+    "look": "Four sails strain against the brake. They creak and shake off dust.",
+    "steps": [
+      "Find the lever by the door.",
+      "Choose “Pull the lever” and hold through six catches until the sails start."
+    ],
+    "help": "The lever moves a little when you aim at it. Each catch shakes the sails. A quick tap keeps pulling for you. The catches take about three seconds altogether. A tap shorter than 0.35 seconds keeps the grip.",
+    "changes": [
+      "The sails shudder, turn and speed up in gusts.",
+      "Colour spreads over about 130 m in 12 seconds. The wind grows stronger, animals livelier and birdsong louder.",
+      "A petal opens in the book. Go within 15 m of the village wind compass to see its next petal light. A little model at home can play this part of the music.",
+      "The first two places lift the island haze. Two allow rain and three allow showers. The sixth lets the whale wake.",
+      "Villagers outdoors within 120 m point or cheer. With each awakening people smile more and walk faster, Pip jumps higher and Juno plays more often. A nearby fox friend can celebrate too.",
+      "When all six are awake, light runs around the village dial and dolphins can leap more often.",
+      "Dust puffs from the door and chaff drifts. Listen for each sail passing. Gusts shake leaves and petals loose.",
+      "Bram leaves the step to work at the mill and in the wheat. The windmill notice changes."
+    ],
+    "extras": "Touch the windmill on the model of the island at home to give the sails a puff of wind. Stay within 3 m of Bram for over 2.5 seconds to see flour catch the wind. Step over 6 m away before trying again.",
+    "music": "Harp and thumb piano",
+    "lines": {
+      "film": "The hill breathes out.",
+      "title": "The Old Windmill",
+      "first_to_fifth": [
+        "It is awake. 5 places are still asleep.",
+        "It is awake. 4 places are still asleep.",
+        "It is awake. 3 places are still asleep.",
+        "It is awake. 2 places are still asleep.",
+        "It is awake. One place is still asleep."
+      ],
+      "sixth": "All six are awake.",
+      "heading": "THE OLD WINDMILL",
+      "note": "I pulled one lever, and the whole hill started to breathe."
+    },
+    "source": "Core/Journal.cs:32; UI/JournalPages.cs:435,497; UI/HintLine.cs:403; Landmarks/WindmillLever.cs:110; Landmarks/LandmarkSite.cs:111; UI/HintLine.cs:346; UI/JournalScreen.cs:18,159; Landmarks/Windmill.cs:184; Landmarks/Windmill.cs:63-127; Landmarks/WindmillLever.cs:10,66,116-145; Homes/YourThings.cs:544; Landmarks/LandmarkSite.cs:111-130; Landmarks/LandmarkMath.cs:118; Landmarks/WakeZones.cs:11-14,87-104; Landmarks/WindCompass.cs:75; Life/Mind/Senses.cs:95; Audio/AmbienceDirector.cs:145; Homes/YourThings.cs:697-702; Sky/WeatherDirector.cs:68; Sky/WeatherCycle.cs:88-94; Audio/MusicDirector.cs:21,145; tools/audio/music.py:80; UI/ToastCards.cs:59-74,171-193; People/VillagerSystem.cs:345-353; People/Villager.cs:189-195,363,409; People/Tag.cs:90-97; People/Pastimes.cs:185-190; Life/WildlifeSystem.cs:158-163; Life/Species/FoxFriend.cs:239-243; Life/Species/DolphinPod.cs:134,397,455; Landmarks/WindCompass.cs:83; Landmarks/Windmill.cs:104-172; People/VillagerBook.cs:85-96,218-223; People/Pastimes.cs:52-82; Interact/Curio.cs:236"
+  },
+  {
+    "name": "The Singing Stones",
+    "where": "Meadow north of the village",
+    "look": "Five stones of different heights stand in a ring. They light up one by one as they sing.",
+    "steps": [
+      "Walk into the ring. Watch and listen.",
+      "Choose “Touch the stone” on each in turn. From tallest to shortest, number them 1 to 5 and play 1, 2, 4, 3, 5."
+    ],
+    "help": "A wrong touch brings the song back. Touching the first stone starts a fresh answer. A long pause brings a replay. After three misses or three rounds the next stone pulses and hums every 3.2 seconds. With tips on, the first mistake brings “Almost. Watch and listen again, then touch them in the same order.”",
+    "changes": [
+      "The stones sound together and a wave of flowers spreads 150 m across the meadow.",
+      "Colour spreads over about 130 m in 12 seconds. The wind grows stronger, animals livelier and birdsong louder.",
+      "A petal opens in the book. Go within 15 m of the village wind compass to see its next petal light. A little model at home can play this part of the music.",
+      "The first two places lift the island haze. Two allow rain and three allow showers. The sixth lets the whale wake.",
+      "Villagers outdoors within 120 m point or cheer. With each awakening people smile more and walk faster, Pip jumps higher and Juno plays more often. A nearby fox friend can celebrate too.",
+      "When all six are awake, light runs around the village dial and dolphins can leap more often."
+    ],
+    "extras": "Play freely, walk close to make stones sound or rest in the ring. Play the whole song again to call the awake whale. Each touch scatters petals. A full repeat makes all five flash.",
+    "music": "Glass tones and tubular wind chimes",
+    "lines": {
+      "film": "The meadow answered.",
+      "title": "The Singing Stones",
+      "first_to_fifth": [
+        "It is awake. 5 places are still asleep.",
+        "It is awake. 4 places are still asleep.",
+        "It is awake. 3 places are still asleep.",
+        "It is awake. 2 places are still asleep.",
+        "It is awake. One place is still asleep."
+      ],
+      "sixth": "All six are awake.",
+      "heading": "THE SINGING STONES",
+      "note": "I played their song back to them. The meadow answered with flowers."
+    },
+    "source": "Core/Journal.cs:33; UI/JournalPages.cs:435,497; UI/HintLine.cs:403; Landmarks/SingingStones.cs:16,76,187; Landmarks/LandmarkSite.cs:111; UI/HintLine.cs:346; UI/JournalScreen.cs:18,159; Landmarks/SingingStones.cs:481; Landmarks/SingingStones.cs:13-18,76,172-198,273-285,368-404; Landmarks/SingingStone.cs:25; Landmarks/SkyWhale.cs:104,233; Landmarks/LandmarkSite.cs:111-130; Landmarks/LandmarkMath.cs:118; Landmarks/WakeZones.cs:11-14,87-104; Landmarks/WindCompass.cs:75; Life/Mind/Senses.cs:95; Audio/AmbienceDirector.cs:145; Homes/YourThings.cs:697-702; Sky/WeatherDirector.cs:68; Sky/WeatherCycle.cs:88-94; Audio/MusicDirector.cs:21,145; tools/audio/music.py:101; UI/ToastCards.cs:59-74,171-193; People/VillagerSystem.cs:345-353; People/Villager.cs:189-195,363,409; People/Tag.cs:90-97; People/Pastimes.cs:185-190; Life/WildlifeSystem.cs:158-163; Life/Species/FoxFriend.cs:239-243; Life/Species/DolphinPod.cs:134,397,455; Landmarks/WindCompass.cs:83"
+  },
+  {
+    "name": "The Lake Gate",
+    "where": "North-east lake",
+    "look": "A lowered gate holds the lake back. A large wheel with bars stands beside it.",
+    "steps": [
+      "Choose “Push the big wheel” at a bar.",
+      "Walk forward and keep pushing through two and a half turns."
+    ],
+    "help": "The bar bends before it gives. Follow “[Move] walk to push the wheel”. A catch holds your progress if you let go. Either side works. A second press or Jump lets go.",
+    "changes": [
+      "The gate rises 3 m. Water first spits through, then fills the river over 9 seconds and runs to the sea.",
+      "Lantern Falls flows and can be recorded. The watermill turns. Fish can gather in the filled channel.",
+      "Colour spreads over about 120 m in 12 seconds. The wind grows stronger, animals livelier and birdsong louder.",
+      "A petal opens in the book. Go within 15 m of the village wind compass to see its next petal light. A little model at home can play this part of the music.",
+      "The first two places lift the island haze. Two allow rain and three allow showers. The sixth lets the whale wake.",
+      "Villagers outdoors within 120 m point or cheer. With each awakening people smile more and walk faster, Pip jumps higher and Juno plays more often. A nearby fox friend can celebrate too.",
+      "When all six are awake, light runs around the village dial and dolphins can leap more often.",
+      "The first rush shakes the riverbank. Later swells travel downstream, briefly speeding up the waterwheel. A paper boat can travel to the sea."
+    ],
+    "extras": "Follow the water to the mill and listen to the wheel.",
+    "music": "Muted strings, with violins answering the flute",
+    "lines": {
+      "film": "The water remembers the way.",
+      "title": "The Lake Gate",
+      "first_to_fifth": [
+        "It is awake. 5 places are still asleep.",
+        "It is awake. 4 places are still asleep.",
+        "It is awake. 3 places are still asleep.",
+        "It is awake. 2 places are still asleep.",
+        "It is awake. One place is still asleep."
+      ],
+      "sixth": "All six are awake.",
+      "heading": "THE LAKE GATE",
+      "note": "I pushed the big wheel until the water found its way to the sea again."
+    },
+    "source": "Core/Journal.cs:34; UI/JournalPages.cs:435,497; UI/HintLine.cs:403; Landmarks/CapstanBar.cs:206; Landmarks/LandmarkSite.cs:111; UI/HintLine.cs:346; UI/JournalScreen.cs:18,159; Landmarks/Sluice.cs:263; Landmarks/CapstanBar.cs:9,137-178,235; Landmarks/Sluice.cs:13,119-154; Landmarks/WaterWheel.cs:19-78; Interact/PlaceWatcher.cs:32; Life/Crowds/FishSchools.cs:261-266; Landmarks/LandmarkSite.cs:111-130; Landmarks/LandmarkMath.cs:118; Landmarks/WakeZones.cs:11-14,87-104; Landmarks/WindCompass.cs:75; Life/Mind/Senses.cs:95; Audio/AmbienceDirector.cs:145; Homes/YourThings.cs:697-702; Sky/WeatherDirector.cs:68; Sky/WeatherCycle.cs:88-94; Audio/MusicDirector.cs:21,145; tools/audio/music.py:122; UI/ToastCards.cs:59-74,171-193; People/VillagerSystem.cs:345-353; People/Villager.cs:189-195,363,409; People/Tag.cs:90-97; People/Pastimes.cs:185-190; Life/WildlifeSystem.cs:158-163; Life/Species/FoxFriend.cs:239-243; Life/Species/DolphinPod.cs:134,397,455; Landmarks/WindCompass.cs:83; Landmarks/CapstanBar.cs:97,159; Landmarks/Sluice.cs:149,236-243; Play/PaperBoat.cs:375-390; Landmarks/Sluice.cs:160-189"
+  },
+  {
+    "name": "The Heart Tree",
+    "where": "The West Forest",
+    "look": "A seed rests in the hollow of a huge trunk. Three small lights are missing.",
+    "steps": [
+      "Touch the circling blue-green light about 39 m east and 10 m south of the trunk.",
+      "Go about 18 m west and 43 m north. Choose “Reach into the log” for the golden light.",
+      "Start 26 m east and 52 m north. Follow the pink light through four clearings until it rests and touch it.",
+      "Take them in any order, together or separately. Lead each within 15 m of the trunk and wait for it to wind its way home."
+    ],
+    "help": "Touch the seed to make the lights answer. Stand still for over 4 seconds and a following light shows the way home. The hint counts those still lost. Each return is saved.",
+    "changes": [
+      "The seed beats. Light climbs the bark into the crown and spreads through the forest.",
+      "Petals fall and fireflies gather, especially at night.",
+      "Colour spreads over about 130 m in 12 seconds. The wind grows stronger, animals livelier and birdsong louder.",
+      "A petal opens in the book. Go within 15 m of the village wind compass to see its next petal light. A little model at home can play this part of the music.",
+      "The first two places lift the island haze. Two allow rain and three allow showers. The sixth lets the whale wake.",
+      "Villagers outdoors within 120 m point or cheer. With each awakening people smile more and walk faster, Pip jumps higher and Juno plays more often. A nearby fox friend can celebrate too.",
+      "When all six are awake, light runs around the village dial and dolphins can leap more often."
+    ],
+    "extras": "Choose “Feel the heart beat” for a shower of petals. Stay near the tree and walk away with a light. Bounce on the forest mushrooms. Once the tree has been awake for 30 seconds, spend over 10 seconds within 20 m and leave on foot. A light can follow for 45–65 seconds.",
+    "music": "Wooden flute",
+    "lines": {
+      "film": "Three lights, home at last.",
+      "title": "The Heart Tree",
+      "first_to_fifth": [
+        "It is awake. 5 places are still asleep.",
+        "It is awake. 4 places are still asleep.",
+        "It is awake. 3 places are still asleep.",
+        "It is awake. 2 places are still asleep.",
+        "It is awake. One place is still asleep."
+      ],
+      "sixth": "All six are awake.",
+      "heading": "THE HEART TREE",
+      "note": "I walked the lights home. The old tree opened its eyes, or so it felt."
+    },
+    "source": "Core/Journal.cs:35; UI/JournalPages.cs:435,497; UI/HintLine.cs:403; Landmarks/Wisp.cs:288; Landmarks/LandmarkSite.cs:111; UI/HintLine.cs:346; UI/JournalScreen.cs:18,159; Landmarks/GiantTree.cs:560; Landmarks/GiantTree.cs:250-274,365-418,478-542; Landmarks/Wisp.cs:14-16,34,154,245,282-288; Landmarks/HeartSeed.cs:14; Landmarks/LandmarkSite.cs:111-130; Landmarks/LandmarkMath.cs:118; Landmarks/WakeZones.cs:11-14,87-104; Landmarks/WindCompass.cs:75; Life/Mind/Senses.cs:95; Audio/AmbienceDirector.cs:145; Homes/YourThings.cs:697-702; Sky/WeatherDirector.cs:68; Sky/WeatherCycle.cs:88-94; Audio/MusicDirector.cs:21,145; tools/audio/music.py:134; UI/ToastCards.cs:59-74,171-193; People/VillagerSystem.cs:345-353; People/Villager.cs:189-195,363,409; People/Tag.cs:90-97; People/Pastimes.cs:185-190; Life/WildlifeSystem.cs:158-163; Life/Species/FoxFriend.cs:239-243; Life/Species/DolphinPod.cs:134,397,455; Landmarks/WindCompass.cs:83"
+  },
+  {
+    "name": "The East Lighthouse",
+    "where": "East coast",
+    "look": "The high lamp is dark. A little flame can flicker and go out.",
+    "steps": [
+      "Climb to the lamp.",
+      "Choose “Turn the lamp wheel” and hold through one and a half turns."
+    ],
+    "help": "The wheel catches every 45°. It slips back a little if released. Choose “Turn it further” to continue or tap briefly to keep it turning.",
+    "changes": [
+      "The flame catches and the lens turns. Its beam sweeps the sea, bright at first even by day and strongest at night.",
+      "Sailboats appear offshore. They answer the light with bells.",
+      "Colour spreads over about 110 m in 12 seconds. The wind grows stronger, animals livelier and birdsong louder.",
+      "A petal opens in the book. Go within 15 m of the village wind compass to see its next petal light. A little model at home can play this part of the music.",
+      "The first two places lift the island haze. Two allow rain and three allow showers. The sixth lets the whale wake.",
+      "Villagers outdoors within 120 m point or cheer. With each awakening people smile more and walk faster, Pip jumps higher and Juno plays more often. A nearby fox friend can celebrate too.",
+      "When all six are awake, light runs around the village dial and dolphins can leap more often.",
+      "Sol stands straighter, waves from a distance and stays by the telescope later. The lighthouse notice changes."
+    ],
+    "extras": "Come back at night to see their lanterns and hear the different replies. Talk to Sol outdoors after 17:30 or before 07:00. Once the news is told, choose “Name a star” for a name to keep.",
+    "music": "Low horns and bass",
+    "lines": {
+      "film": "Far out, somebody saw it.",
+      "title": "The East Lighthouse",
+      "first_to_fifth": [
+        "It is awake. 5 places are still asleep.",
+        "It is awake. 4 places are still asleep.",
+        "It is awake. 3 places are still asleep.",
+        "It is awake. 2 places are still asleep.",
+        "It is awake. One place is still asleep."
+      ],
+      "sixth": "All six are awake.",
+      "in_daylight_first_to_fifth": [
+        "It is awake. Look again at night, then it shines best. 5 places are still asleep.",
+        "It is awake. Look again at night, then it shines best. 4 places are still asleep.",
+        "It is awake. Look again at night, then it shines best. 3 places are still asleep.",
+        "It is awake. Look again at night, then it shines best. 2 places are still asleep.",
+        "It is awake. Look again at night, then it shines best. One place is still asleep."
+      ],
+      "heading": "THE EAST LIGHTHOUSE",
+      "note": "From up there the light reaches every corner of the sea."
+    },
+    "source": "Core/Journal.cs:36; UI/JournalPages.cs:435,497; UI/HintLine.cs:403; Landmarks/LampWheel.cs:115; Landmarks/LandmarkSite.cs:111; UI/HintLine.cs:346; UI/JournalScreen.cs:18,159; Landmarks/Lighthouse.cs:209; Landmarks/LampWheel.cs:9,20,94-115; Landmarks/Lighthouse.cs:117-182; Landmarks/Sailboats.cs:35-99; Landmarks/LandmarkSite.cs:111-130; Landmarks/LandmarkMath.cs:118; Landmarks/WakeZones.cs:11-14,87-104; Landmarks/WindCompass.cs:75; Life/Mind/Senses.cs:95; Audio/AmbienceDirector.cs:145; Homes/YourThings.cs:697-702; Sky/WeatherDirector.cs:68; Sky/WeatherCycle.cs:88-94; Audio/MusicDirector.cs:21,145; tools/audio/music.py:143; UI/ToastCards.cs:59-74,171-193; People/VillagerSystem.cs:345-353; People/Villager.cs:189-195,363,409; People/Tag.cs:90-97; People/Pastimes.cs:185-190; Life/WildlifeSystem.cs:158-163; Life/Species/FoxFriend.cs:239-243; Life/Species/DolphinPod.cs:134,397,455; Landmarks/WindCompass.cs:83; People/Villager.cs:45,408; People/VillagerBook.cs:85-96,227-231,250; People/Pastimes.cs:100-136; Interact/Curio.cs:235"
+  },
+  {
+    "name": "The Summit Bell",
+    "where": "Northern mountaintop",
+    "look": "A log hangs beside a bronze bell in the summit mist.",
+    "steps": [
+      "Choose “Pull the log back” and hold until “Let go of [Interact] now!”",
+      "Release to strike hard. With a short tap, press again at “Press [Interact] now!”"
+    ],
+    "help": "A weak strike still sounds. Even with tips off you see “Pull the log back further, then let go.” Try again.",
+    "changes": [
+      "Rings spread out and the summit mist lifts. The sky clears over about 12 seconds and stays clear for 150 seconds unless another change takes over.",
+      "Rising winds appear along cliffs. The northern lights can appear at night.",
+      "Gusts blow snow from the roof and set the bell humming.",
+      "Colour spreads over about 170 m in 12 seconds. The wind grows stronger, animals livelier and birdsong louder.",
+      "A petal opens in the book. Go within 15 m of the village wind compass to see its next petal light. A little model at home can play this part of the music.",
+      "The first two places lift the island haze. Two allow rain and three allow showers. The sixth lets the whale wake.",
+      "Villagers outdoors within 120 m point or cheer. With each awakening people smile more and walk faster, Pip jumps higher and Juno plays more often. A nearby fox friend can celebrate too.",
+      "When all six are awake, light runs around the village dial and dolphins can leap more often."
+    ],
+    "extras": "Ring it again. A strong strike calls the awake whale. Another strong strike clears unsettled weather for 150 seconds.",
+    "music": "Frame drum, a gourd full of seeds and distant voices",
+    "lines": {
+      "film": "One note, and the sky cleared.",
+      "title": "The Summit Bell",
+      "first_to_fifth": [
+        "It is awake. 5 places are still asleep.",
+        "It is awake. 4 places are still asleep.",
+        "It is awake. 3 places are still asleep.",
+        "It is awake. 2 places are still asleep.",
+        "It is awake. One place is still asleep."
+      ],
+      "sixth": "All six are awake.",
+      "heading": "THE SUMMIT BELL",
+      "note": "One note, and the sky was clear."
+    },
+    "source": "Core/Journal.cs:37; UI/JournalPages.cs:435,497; UI/HintLine.cs:403; Landmarks/SummitBell.cs:179; Landmarks/LandmarkSite.cs:111; UI/HintLine.cs:346; UI/JournalScreen.cs:18,159; Landmarks/SummitBell.cs:283; Landmarks/BellStriker.cs:23,193; Landmarks/SummitBell.cs:15,157-217,234-245; Sky/WeatherDirector.cs:49,103; Landmarks/Updrafts.cs:104; Landmarks/SkyWhale.cs:103,233; Landmarks/LandmarkSite.cs:111-130; Landmarks/LandmarkMath.cs:118; Landmarks/WakeZones.cs:11-14,87-104; Landmarks/WindCompass.cs:75; Life/Mind/Senses.cs:95; Audio/AmbienceDirector.cs:145; Homes/YourThings.cs:697-702; Sky/WeatherDirector.cs:68; Sky/WeatherCycle.cs:88-94; Audio/MusicDirector.cs:21,145; tools/audio/music.py:182; UI/ToastCards.cs:59-74,171-193; People/VillagerSystem.cs:345-353; People/Villager.cs:189-195,363,409; People/Tag.cs:90-97; People/Pastimes.cs:185-190; Life/WildlifeSystem.cs:158-163; Life/Species/FoxFriend.cs:239-243; Life/Species/DolphinPod.cs:134,397,455; Landmarks/WindCompass.cs:83; Sky/WeatherDirector.cs:26,52"
+  },
+  {
+    "name": "The Island in the Sky",
+    "where": "Over the island, east and a little north of its centre.",
+    "look": "A huge rock floats above the island with grass on its back.",
+    "steps": [
+      "Wake all six places. Go outside, finish conversations and stand up.",
+      "Watch for a passing shadow, a gust and startled birds. Follow them towards the rock.",
+      "Wait for the song and look straight at the rock with a clear view. Keep it near the centre of the picture."
+    ],
+    "help": "The first sign can come after 11.5 seconds. The song hint waits at least 20 seconds and for the sign to finish. After another 2.5 seconds, look within 14° of the rock or stand on her back. After 60 seconds she can wake unseen, after 100 even while you sit outdoors.",
+    "changes": [
+      "Her shell breaks and she swims over the island, singing and casting a moving shadow. Low passes bend grass, shake trees and scatter leaves and petals.",
+      "The sky clears for 10 minutes. Outside 06:36–18:24 the hour moves to 07:06.",
+      "Her journal page opens. You can call and ride her and finish Wren’s scarf.",
+      "Villagers come out to cheer, follow her with their eyes and have new things to say. The model island at home shows her moving and the last music box is yours."
+    ],
+    "extras": "Wave in the open, ring the Summit Bell strongly or repeat the song on the awake stones. Walk into the rising wind beside her eye. Lift the scarf at Wren’s house and watch her next pass. Play the steel drum, try the bench and watch the flowers light up at dusk. Jump off and glide home.",
+    "music": "A wake-up chord, the finale and her singing",
+    "lines": {
+      "hint": "Something in the sky is singing. Look up at the big rock.",
+      "film": [
+        "The rock in the sky takes a breath.",
+        "It was listening all along.",
+        "Six songs woke the wind. The wind woke the whale."
+      ],
+      "heading": "THE ISLAND IN THE SKY",
+      "note": "It was never a rock."
+    },
+    "source": "Core/Journal.cs:38; UI/JournalPages.cs:435,497; UI/HintLine.cs:403; Landmarks/SkyWhale.cs:448,481,515; UI/JournalScreen.cs:18,159; Landmarks/SkyWhale.cs:407; Landmarks/SkyWhale.cs:12,103,176-193,233,407-505,576-669,764; Landmarks/SkyWhaleFilm.cs:59-71; Homes/WrenThings.cs:726; Audio/MusicDirector.cs:154; UI/ToastCards.cs:59-74,171-193; Landmarks/SkyWhaleOmen.cs:5,60-84; Landmarks/SkyWhaleBody.cs:298-313; Landmarks/SkyWhale.cs:360-371; People/VillagerSystem.cs:127,248-250,358; People/Villager.cs:196-201,367; Homes/YourThings.cs:647,703-713"
+  }
+]

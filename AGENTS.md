@@ -29,14 +29,15 @@ Codex reads `AGENTS.md` before doing work, so this file is the repository policy
 - `content_designer`: asset-level content lists, variants, and content-pass planning.
 
 ## Project Structure
-This Unity `6000.4.0f1` project uses URP. Runtime code lives in `Assets/Game`, split by feature: `Core`, `Player`, `World`, `Interaction`, `Animals`, `UI`, and `Editor`. Tests live under `Assets/Game/Tests` in `EditMode` and `PlayMode`. Scenes belong in `Assets/Scenes`, and shared config assets belong in `Assets/Resources/Configs`.
+This Unity `6000.7.1f1` project uses URP. It holds two games. The first one's runtime code lives in `Assets/Game`, split by feature: `Core`, `Player`, `World`, `Interaction`, `Animals`, `UI`, and `Editor`. The second one, Stillwind, lives in `Assets/Game/Stillwind`, with its editor code in `Assets/Game/Editor/Stillwind`, its art in `Assets/Art` and `Assets/Audio`, and its generators in `tools`. Start with `docs/planning/stillwind-handoff.md` for Stillwind work. Tests live under `Assets/Game/Tests` in `EditMode` and `PlayMode`. Scenes belong in `Assets/Scenes`, and shared config assets belong in `Assets/Resources/Configs`.
 
 ## Build and Development
 Use the Unity Editor for day-to-day work:
-- `Tools/Explorer Game/Generate Project Scaffolding` creates the starter scenes, config assets, and build settings.
+- `Tools/Explorer Game/Generate Project Scaffolding` creates the first game's starter scenes, config assets, and build settings. Do not run it while working on Stillwind: it saves the first game's scenes again and drops `Stillwind.unity` from the build settings.
 - `Tools/Explorer Game/Validate Config Assets` checks the generated character and world catalogs.
 - `Tools/Explorer Game/Validate Generated Scenes` checks the generated bootstrap, world, and interaction scene wiring.
-- Unity Test Runner runs `EditMode` and `PlayMode` tests from `Assets/Game/Tests`.
+- Unity Test Runner runs `EditMode` and `PlayMode` tests from `Assets/Game/Tests`, and Stillwind's from `StillwindEditMode` and `StillwindPlayMode` in the same folder.
+- `tools/dev/README.md` explains how to drive Unity for Stillwind without opening a window.
 
 ## Command Rules
 - Safe repo inspection commands such as `git status`, `git diff`, `git branch`, and `git log` are expected parts of normal work.

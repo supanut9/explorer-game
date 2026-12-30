@@ -1,0 +1,215 @@
+{
+  "pieces": [
+    {
+      "name": "Title",
+      "when": "Felt piano over soft sustained sound while the camera tours the island. Hear it again with record crackle on Juno’s gramophone.",
+      "source": "Audio/MusicDirector.cs:21,264-270; tools/audio/music.py:226; Homes/JunoThings.cs:9-10,94"
+    },
+    {
+      "name": "Island song",
+      "when": "A gentle breathing sound and felt piano begin the song. The six places add parts in the order you wake them. The parts take turns, then leave 40–90 seconds for island sounds. A new awakening can bring them back early.",
+      "source": "tools/audio/music.py:60; Audio/MusicDirector.cs:25-39,145-151,242-243,273-297"
+    },
+    {
+      "name": "Close to home",
+      "when": "A new part stands out for 30 seconds of music. Go from 130 m to 30 m from its place to hear it more clearly.",
+      "source": "Audio/MusicDirector.cs:145-151,438-463"
+    },
+    {
+      "name": "In the air",
+      "when": "Gliding and riding the whale bring the parts together. Stay aloft over 2 seconds and the song can return once a rest has lasted 15 seconds.",
+      "source": "Audio/AudioEngine.cs:109; Audio/MusicDirector.cs:242,284,416-419,457"
+    },
+    {
+      "name": "Night",
+      "when": "A soft low sound and a music box come forward as daylight fades. Other parts grow quieter.",
+      "source": "tools/audio/music.py:256; Audio/AudioEngine.cs:110; Audio/MusicDirector.cs:40,458-465"
+    },
+    {
+      "name": "Making room",
+      "when": "The music softens during speech, films, menus and playing an instrument. It fades aside for a tune playing in a room.",
+      "source": "Audio/MusicDirector.cs:420-423; Audio/AudioEngine.cs:101-111"
+    },
+    {
+      "name": "Finale",
+      "when": "The whale wakes to a chord. Her film has its own music. The full island song returns as it ends.",
+      "source": "Landmarks/SkyWhale.cs:448-454; Audio/MusicDirector.cs:154-160,247-250,388-409"
+    }
+  ],
+  "instruments_that_join": [
+    {
+      "name": "The Old Windmill",
+      "music": "Harp and thumb piano",
+      "source": "Audio/MusicDirector.cs:21,145; tools/audio/music.py:80"
+    },
+    {
+      "name": "The Singing Stones",
+      "music": "Glass tones and tubular wind chimes",
+      "source": "Audio/MusicDirector.cs:21,145; tools/audio/music.py:101"
+    },
+    {
+      "name": "The Lake Gate",
+      "music": "Muted strings, with violins answering the flute",
+      "source": "Audio/MusicDirector.cs:21,145; tools/audio/music.py:122"
+    },
+    {
+      "name": "The Heart Tree",
+      "music": "Wooden flute",
+      "source": "Audio/MusicDirector.cs:21,145; tools/audio/music.py:134"
+    },
+    {
+      "name": "The East Lighthouse",
+      "music": "Low horns and bass",
+      "source": "Audio/MusicDirector.cs:21,145; tools/audio/music.py:143"
+    },
+    {
+      "name": "The Summit Bell",
+      "music": "Frame drum, a gourd full of seeds and distant voices",
+      "source": "Audio/MusicDirector.cs:21,145; tools/audio/music.py:182"
+    }
+  ],
+  "play_yourself": [
+    {
+      "name": "Steel drum",
+      "where": "Stillwater Village square, Cherry Terrace, World's Edge and the whale’s back",
+      "how": "Choose the instrument. Play keys 1 to 8 or look at a note and click. On a controller move the stick, use the shoulders for lower or higher, or use the note in view. Play three notes for the journal. Jump or interact to leave.",
+      "source": "Assets/Art/World/dressing.json:1; Assets/Game/Editor/Stillwind/PropKinds.cs:13-16; Landmarks/SkyWhaleBody.cs:298; Interact/Instrument.cs:8,40,130,180-231"
+    },
+    {
+      "name": "Marimba",
+      "where": "Stillwater Village square and The West Forest beside a group of crystals",
+      "how": "Choose the instrument. Play keys 1 to 8 or look at a note and click. On a controller move the stick, use the shoulders for lower or higher, or use the note in view. Play three notes for the journal. Jump or interact to leave.",
+      "source": "Assets/Art/World/dressing.json:1; Assets/Game/Editor/Stillwind/PropKinds.cs:13-16; People/Pastimes.cs:193; Interact/Instrument.cs:8,40,130,180-231"
+    },
+    {
+      "name": "Little piano",
+      "where": "Juno’s house",
+      "how": "Choose the instrument. Play keys 1 to 8 or look at a note and click. On a controller move the stick, use the shoulders for lower or higher, or use the note in view. Play three notes for the journal. Jump or interact to leave.",
+      "source": "Homes/HomeFurnish.cs:83; Interact/Instrument.cs:8,40,130,180-231"
+    },
+    {
+      "name": "The Singing Stones",
+      "where": "Meadow north of the village",
+      "how": "Touch the stones. After waking them, play freely, pass within 2.9 m of each or rest in the ring for 8 seconds to hear their song.",
+      "source": "Landmarks/SingingStones.cs:172-198,368-400"
+    },
+    {
+      "name": "The Summit Bell",
+      "where": "Mountain summit",
+      "how": "Pull the suspended log and release. A strong strike can clear the weather and call the awake whale.",
+      "source": "Landmarks/BellStriker.cs:23,193; Landmarks/SummitBell.cs:178,216; Sky/WeatherDirector.cs:52"
+    },
+    {
+      "name": "Small bells",
+      "where": "Harbour, forest shrine, falls and mountain woods and north slope",
+      "how": "Choose “Ring the bell”. Listen for the wind moving it too.",
+      "source": "Assets/Art/World/dressing.json:1; Assets/Game/Editor/Stillwind/PropKinds.cs:13-16; Interact/Bell.cs:23,85-105"
+    },
+    {
+      "name": "Buoy bells",
+      "where": "Harbour and beach",
+      "how": "Swim close and ring a buoy. Listen as the water rocks it.",
+      "source": "Assets/Art/World/dressing.json:1; Assets/Game/Editor/Stillwind/PropKinds.cs:13-16; Interact/Bell.cs:23-27,77-100"
+    },
+    {
+      "name": "Wind chimes",
+      "where": "Harbour, camp, Cherry Terrace, World's Edge and The Warm Pool",
+      "how": "Choose “Ring the wind chimes” to brush the tubes. Wait for a gust to play them again.",
+      "source": "Assets/Art/World/dressing.json:1; Assets/Game/Editor/Stillwind/PropKinds.cs:13-16; Interact/WindChime.cs:24,59-106"
+    },
+    {
+      "name": "Crystals",
+      "where": "The West Forest, The Moss Ruins, falls and mountain",
+      "how": "Tap again for the next chime. Other crystals within 26 m answer, nearest first.",
+      "source": "Assets/Art/World/dressing.json:1; Assets/Game/Editor/Stillwind/PropKinds.cs:13-16; Interact/Curio.cs:44,85,178; Interact/CurioParts.cs:26-40"
+    },
+    {
+      "name": "Star quilt",
+      "where": "Beach and mountain camp",
+      "how": "Lie down at night. Hold the left mouse button or Use and join at least three stars. Higher stars give different steel drum notes. Look away and centre the picture again for 0.6 seconds to replay it.",
+      "source": "Assets/Art/World/dressing.json:1; Assets/Game/Editor/Stillwind/PropKinds.cs:13-16; Play/StarPictures.cs:183-186,246-274,290-321"
+    },
+    {
+      "name": "Kite",
+      "where": "Windmill hill and beach",
+      "how": "Choose “Fly the kite”. Keep steering one way for full loops. Each loop sounds a higher bell, with a higher set after six.",
+      "source": "Assets/Art/World/dressing.json:1; Assets/Game/Editor/Stillwind/PropKinds.cs:13-16; Play/SwallowKite.cs:27,164,252-266"
+    },
+    {
+      "name": "Gramophone",
+      "where": "Juno’s house",
+      "how": "Choose “Wind up the gramophone”. The spring lasts 80 seconds. Choose “Lift the needle” to stop.",
+      "source": "Homes/JunoThings.cs:9,23,74-96"
+    },
+    {
+      "name": "Metronome",
+      "where": "Juno’s house",
+      "how": "Choose “Start the metronome” to keep the island beat. Use again to stop.",
+      "source": "Homes/JunoThings.cs:131-155"
+    },
+    {
+      "name": "Lute",
+      "where": "Juno’s wall",
+      "how": "Choose “Strum the lute” several times to hear both strokes.",
+      "source": "Homes/JunoThings.cs:174-203"
+    },
+    {
+      "name": "Five ladles",
+      "where": "Bram’s kitchen",
+      "how": "Choose “Run a hand along the ladles”. Each has its own pitch.",
+      "source": "Homes/BramThings.cs:271-332"
+    },
+    {
+      "name": "Music boxes",
+      "where": "Your house",
+      "how": "Wind up any earned miniature. Each plays its own part for 15 seconds, starting twice as fast and an octave higher. The little whale plays the breathing part. Starting another stops the first.",
+      "source": "Homes/YourThings.cs:697-713,735-763"
+    },
+    {
+      "name": "Model island",
+      "where": "Your house",
+      "how": "Run a finger around the awake tiny stones or ring the tiny summit bell. Listen for a delayed answer. Stroke the tiny whale after the ending.",
+      "source": "Homes/YourThings.cs:375,422,441,530-548"
+    },
+    {
+      "name": "Clock",
+      "where": "Wren’s house",
+      "how": "Turn the hands past the hour for a strike. Let noon or midnight come naturally for three.",
+      "source": "Homes/WrenThings.cs:109,165-185"
+    },
+    {
+      "name": "Marble run",
+      "where": "Pip’s house",
+      "how": "Choose “Let the marble run” and hear the toy bell along its track.",
+      "source": "Homes/PipThings.cs:100,247"
+    }
+  ],
+  "sounds": [
+    {
+      "name": "Juno’s duet",
+      "when": "Play within 10 m of Juno. Keep notes under 2.4 seconds apart. Juno answers and follows your pace.",
+      "source": "People/Pastimes.cs:153-199; People/VillagerSystem.cs:219"
+    },
+    {
+      "name": "The whale joins in",
+      "when": "While she is awake and within 430 m, play five notes less than 6 seconds apart and pause for 1.2 seconds. Give her time between answers.",
+      "source": "Landmarks/SkyWhale.cs:259-281,306"
+    },
+    {
+      "name": "Bells at sea",
+      "when": "When the lighthouse beam crosses a sailboat, listen for a reply. Each boat waits at least 38 seconds between greetings.",
+      "source": "Landmarks/Sailboats.cs:63-71"
+    },
+    {
+      "name": "Frogs",
+      "when": "Stand by the lake in rain or after dark for a livelier chorus. A plunge hushes it.",
+      "source": "Life/Species/Frog.cs:19,75-91"
+    },
+    {
+      "name": "Small sounds",
+      "when": "Pop different sizes of bubble in the square, build on the beach for marimba sounds or listen for a chime as you paint.",
+      "source": "Assets/Art/World/dressing.json:1; Play/SoapBubbles.cs:95; Play/SandCastle.cs:191; Play/PaintingEasel.cs:273"
+    }
+  ],
+  "source": "Audio/MusicDirector.cs:19-41,145-155,414-465; tools/audio/music.py:57-193; Assets/Art/World/dressing.json:1"
+}

@@ -1,0 +1,16 @@
+run UiSetup.Late 0,1,2,3,4 false - true 10
+at 14.2 -199.9 61 10 Clear 2
+run Bot.Interact
+wait 2.5
+run Bot.PutDown 5 -206 250
+wait 1.5
+cam t_bread_0 60 3 1.4 0.75 44 900 675
+cam t_bread_1 -60 3 1.4 0.75 44 900 675
+at -138 -140 60 10 Clear 12
+cam animals_friend_0 60 5 1.5 0.7 50 1280 880
+cam animals_friend_1 -60 5 1.5 0.7 50 1280 880
+cam animals_friend_2 120 5 1.5 0.7 50 1280 880
+wait 4
+cam animals_friend_3 60 5 1.5 0.7 50 1280 880
+cam animals_friend_4 -60 5 1.5 0.7 50 1280 880
+cam animals_friend_5 0 5 1.5 0.7 50 1280 880

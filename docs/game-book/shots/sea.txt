@@ -1,0 +1,4 @@
+run UiSetup.Late 0,1,2,3,4 false - true 10
+at 150 -226 100 10 Clear 3
+abs edge_sea 146 -204 3 176 -236 2 58 1280 864
+abs edge_sea2 128 -212 5 190 -230 2 55 1280 864

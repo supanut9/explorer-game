@@ -1,0 +1,21 @@
+# Text has the same line ends on every computer.
+* text=auto eol=lf
+
+# Large files are kept in Git LFS. Install it before cloning: brew install git-lfs, then git lfs install.
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.pdf filter=lfs diff=lfs merge=lfs -text
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.ogg filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.fbx filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.ttf filter=lfs diff=lfs merge=lfs -text
+*.otf filter=lfs diff=lfs merge=lfs -text
+*.bytes filter=lfs diff=lfs merge=lfs -text
+# What Unity works out from the plan of the island
+Assets/Art/World/Baked/*.asset filter=lfs diff=lfs merge=lfs -text
+
+# Windows reads this letter
+"tools/release/READ ME FIRST.txt" text eol=crlf

@@ -78,3 +78,15 @@ crashlytics-build.properties
 /ProjectSettings/SceneTemplateSettings.json
 
 # End of https://www.toptal.com/developers/gitignore/api/unity
+
+# generated art previews and local tool environments
+/tools/art/previews/
+/tools/**/.venv/
+/tools/**/__pycache__/
+/Captures/
+
+# left behind by the test runner when a run is stopped
+/Assets/InitTestScene*
+
+# Python
+__pycache__/

@@ -1,0 +1,71 @@
+# ---- trees, food and lights
+run UiSetup.Late 0,1,2,3,4 false - true 10
+at 18 -149 0 10 Clear 1
+run BookShots.Beside 1 18 -149
+wait 1.5
+run Bot.Interact
+wait 0.7
+cam t_apple_tree_0 70 5 1.8 1.9 56 900 675
+cam t_apple_tree_1 -70 5 1.8 1.9 56 900 675
+run BookShots.Beside 2 -150 194
+wait 1.5
+run Bot.Interact
+wait 0.8
+cam t_cherry_tree_0 70 5 1.8 1.9 56 900 675
+cam t_cherry_tree_1 -70 5 1.8 1.9 56 900 675
+run BookShots.Beside 3 40 262
+wait 1.5
+run Bot.Interact
+wait 0.6
+cam t_pine_0 70 5 1.8 1.9 56 900 675
+cam t_pine_1 -70 5 1.8 1.9 56 900 675
+run BookShots.Beside 0 -60 -20
+wait 1.5
+run Bot.Interact
+wait 0.7
+cam t_other_trees_0 70 5.5 2 2.2 56 900 675
+cam t_other_trees_1 -70 5.5 2 2.2 56 900 675
+run BookShots.Beside 4 135 -205
+wait 1.5
+run Bot.Interact
+wait 0.7
+cam t_palm2_0 70 5.5 2 2.4 56 900 675
+cam t_palm2_1 -70 5.5 2 2.4 56 900 675
+run BookShots.Beside -1 -190 20 1.0
+wait 2
+cam t_little_red_toadstool_0 60 2.6 0.8 0.35 44 900 675
+cam t_little_red_toadstool_1 -60 2.6 0.8 0.35 44 900 675
+at 117.2 38.6 200 10 Clear 2
+run Bot.Interact
+wait 1.2
+cam t_flat_stone_0 50 2.6 1.3 0.9 40 900 675
+cam t_flat_stone_1 -50 2.6 1.3 0.9 40 900 675
+at 14.2 -199.9 61 10 Clear 2
+run Bot.Interact
+wait 2
+cam t_bread_0 40 2.6 1.3 1.0 42 900 675
+cam t_bread_1 -40 2.6 1.3 1.0 42 900 675
+at -151.8 194.8 345 10 Clear 2
+run Bot.Interact
+wait 1.5
+cam t_steel_drum_0 50 3 1.5 0.8 44 900 675
+cam t_steel_drum_1 -50 3 1.5 0.8 44 900 675
+at 84.6 279.3 285 20.4 Clear 2
+run Bot.Interact
+wait 3
+cam t_brazier_0 50 3.2 1.4 0.8 46 900 675
+cam t_brazier_1 -50 3.2 1.4 0.8 46 900 675
+at -9.8 -217.4 135 21.2 Clear 2
+run Bot.Interact
+wait 14
+abs a_moth_0 -8.2 -217.0 2.9 -9.1 -218.1 2.9 40 900 675
+abs a_moth_1 -10.4 -216.6 2.4 -9.1 -218.1 2.8 44 900 675
+wait 1.5
+abs a_moth_2 -8.2 -217.0 2.9 -9.1 -218.1 2.9 40 900 675
+abs a_moth_3 -8.6 -216.4 3.2 -9.1 -218.1 2.8 40 900 675
+at -16.6 -284.8 215 10 Clear 3
+abs t_buoy_0 -13.6 -282.6 1.5 -18 -286 0.9 50 900 675
+abs t_buoy_1 -21.5 -282 1.5 -18 -286 0.9 50 900 675
+run Bot.Interact
+wait 0.5
+abs t_buoy_2 -13.6 -282.6 1.5 -18 -286 0.9 50 900 675

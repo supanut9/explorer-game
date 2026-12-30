@@ -1,0 +1,130 @@
+[
+  {
+    "name": "All sound",
+    "options": [
+      "0–100"
+    ],
+    "default": "90",
+    "what": "Changes all sound together.",
+    "good_for": "Set the overall volume first.",
+    "source": "UI/SettingsPage.cs:42, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70"
+  },
+  {
+    "name": "Music",
+    "options": [
+      "0–100"
+    ],
+    "default": "80",
+    "what": "Changes the background music.",
+    "good_for": "Lower it to hear the island.",
+    "source": "UI/SettingsPage.cs:43, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70"
+  },
+  {
+    "name": "Sound effects",
+    "options": [
+      "0–100"
+    ],
+    "default": "90",
+    "what": "Changes sounds of actions and objects.",
+    "good_for": "Hear small sounds when you touch something.",
+    "source": "UI/SettingsPage.cs:44, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70"
+  },
+  {
+    "name": "Wind, water and birds",
+    "options": [
+      "0–100"
+    ],
+    "default": "85",
+    "what": "Changes the sounds around you.",
+    "good_for": "Bring out the waves and birds.",
+    "source": "UI/SettingsPage.cs:45, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70"
+  },
+  {
+    "name": "Language · ภาษา",
+    "options": [
+      "English",
+      "ไทย"
+    ],
+    "default": "English unless the system language is Thai, then ไทย",
+    "what": "Changes the words on screen.",
+    "good_for": "Read in your preferred language.",
+    "source": "UI/SettingsPage.cs:48, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70"
+  },
+  {
+    "name": "Camera speed",
+    "options": [
+      "0.10–3.0"
+    ],
+    "default": "1.0",
+    "what": "Changes how quickly the view turns.",
+    "good_for": "Lower it for careful aiming.",
+    "source": "UI/SettingsPage.cs:49, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70"
+  },
+  {
+    "name": "Reverse up and down",
+    "options": [
+      false,
+      true
+    ],
+    "default": false,
+    "what": "Reverses vertical look.",
+    "good_for": "Use if you prefer to pull back to look up.",
+    "source": "UI/SettingsPage.cs:50, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70, UI/UiRows.cs:179"
+  },
+  {
+    "name": "Less camera movement",
+    "options": [
+      false,
+      true
+    ],
+    "default": false,
+    "what": "Keeps the view from widening on runs and flights and slows its return behind you.",
+    "good_for": "Make fast travel easier on the eyes.",
+    "source": "UI/SettingsPage.cs:51, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70, UI/Comfort.cs:29, UI/UiRows.cs:179"
+  },
+  {
+    "name": "Show tips",
+    "options": [
+      false,
+      true
+    ],
+    "default": "True",
+    "what": "Shows control reminders and clues.",
+    "good_for": "Leave on while learning.",
+    "source": "UI/SettingsPage.cs:52, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70, UI/UiRows.cs:179"
+  },
+  {
+    "name": "Bigger text",
+    "options": [
+      false,
+      true
+    ],
+    "default": false,
+    "what": "Enlarges the writing.",
+    "good_for": "Read from farther away.",
+    "source": "UI/SettingsPage.cs:53, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70, UI/Comfort.cs:20, UI/UiRows.cs:179"
+  },
+  {
+    "name": "Picture quality",
+    "options": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "default": "Medium",
+    "what": "Changes detail, including grass and clouds. The game can lower it if play is slow until you choose a level.",
+    "good_for": "Try Low for a small computer or High for more detail.",
+    "source": "UI/SettingsPage.cs:56, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70, World/Sharpness.cs:102"
+  },
+  {
+    "name": "Screen",
+    "options": [
+      "Full screen",
+      "Window"
+    ],
+    "default": "Full screen",
+    "what": "Starts with the current display mode. The game is built for full screen. Choose a smaller window to see the desktop.",
+    "good_for": "Use Window to keep other windows in reach.",
+    "source": "UI/SettingsPage.cs:58, Core/Settings.cs:9, UI/SaveSystem.cs:265, UI/SettingsPage.cs:70, ../Editor/Stillwind/Builder.cs:130, UI/SettingsPage.cs:110"
+  }
+]

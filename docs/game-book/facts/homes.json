@@ -1,0 +1,343 @@
+[
+  {
+    "whose": "Wren",
+    "where": "North, at (10, −174)",
+    "outside": "Low red roof and a red letterbox.",
+    "inside": "A rocker by the hearth, a tall clock and wool.",
+    "touch": [
+      {
+        "thing": "Front door",
+        "prompt": [
+          "Knock",
+          "Open the door"
+        ],
+        "what happens": "One tap gives three knocks. Wait about a second for the door to open, then walk in. Open it from inside to leave."
+      },
+      {
+        "thing": "Rocking chair",
+        "prompt": "Sit in the rocking chair",
+        "what happens": "When free, sit and lean forward and back to rock."
+      },
+      {
+        "thing": "Tall clock",
+        "prompt": "Turn the hands",
+        "what happens": "Hold to speed up the passing hours."
+      },
+      {
+        "thing": "Cup",
+        "prompt": [
+          "Take the tea",
+          "Take the cup",
+          "Sip the tea",
+          "Put the cup down",
+          "Let go of [Use] to throw"
+        ],
+        "what happens": "Take the cup to the hot kettle. Sip when full or put the empty cup down."
+      },
+      {
+        "thing": "Hearth",
+        "prompt": [
+          "Pour some tea",
+          "Quiet the kettle",
+          "Put a log on the fire"
+        ],
+        "what happens": "Add a log and let the kettle heat. Bring the cup to pour tea or quiet the kettle without it."
+      },
+      {
+        "thing": "Ball of wool",
+        "prompt": [
+          "Wind up the wool",
+          "Roll the ball of wool"
+        ],
+        "what happens": "Roll it across the floor. Let it stop and wind the trail back up."
+      },
+      {
+        "thing": "Scarf",
+        "prompt": "Lift the scarf",
+        "what happens": "Lift it after the whale wakes and she wears it. Go outside and keep her scarf in clear view for over 1.2 seconds for the journal."
+      },
+      {
+        "thing": "Whale book",
+        "prompt": [
+          "Read about the whale",
+          "Turn the page",
+          "Put the book back"
+        ],
+        "what happens": "Read the illustrated pages in order and put the book back."
+      }
+    ],
+    "special": "Take tea to the rocking chair and tap Use to sip.",
+    "when": "Knock any time. Home from about 19:54–06:18",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181"
+  },
+  {
+    "whose": "Pip",
+    "where": "Northeast, at (33, −186)",
+    "outside": "Teal roofs over a porch and side wing.",
+    "inside": "A toy room with a bed, a marble track and paper whales.",
+    "touch": [
+      {
+        "thing": "Front door",
+        "prompt": [
+          "Knock",
+          "Open the door"
+        ],
+        "what happens": "One tap gives three knocks. Wait about a second for the door to open, then walk in. Open it from inside to leave."
+      },
+      {
+        "thing": "Paper whales",
+        "prompt": "Blow on the paper whales",
+        "what happens": "Blow to set them moving."
+      },
+      {
+        "thing": "Marble run",
+        "prompt": [
+          "Ride along",
+          "Let the marble run"
+        ],
+        "what happens": "Release the marble. Use again while it rolls to follow it with the camera."
+      },
+      {
+        "thing": "Springy bed",
+        "prompt": "Hop on the bed",
+        "what happens": "Hop and press Jump as you land to go higher."
+      },
+      {
+        "thing": "Top",
+        "prompt": [
+          "Give it another turn",
+          "Spin the top"
+        ],
+        "what happens": "Spin it and tap again while it turns to speed it up."
+      },
+      {
+        "thing": "Slate",
+        "prompt": "Look at the slate",
+        "what happens": "Read your score. There is room for 40 marks."
+      }
+    ],
+    "special": "Each time you catch Pip the score goes up.",
+    "when": "Knock any time. Home from about 19:36–06:06",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:328, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/PipThings.cs:18, Homes/PipThings.cs:100, Homes/PipThings.cs:295, Homes/PipThings.cs:407, Homes/PipThings.cs:477"
+  },
+  {
+    "whose": "Bram",
+    "where": "West, at (−46, −210)",
+    "outside": "Round with a straw roof and a broom beside the door.",
+    "inside": "A bakery with an oven, dough, sacks and hanging ladles.",
+    "touch": [
+      {
+        "thing": "Front door",
+        "prompt": [
+          "Knock",
+          "Open the door"
+        ],
+        "what happens": "One tap gives three knocks. Wait about a second for the door to open, then walk in. Open it from inside to leave."
+      },
+      {
+        "thing": "Oven",
+        "prompt": [
+          "Open the oven",
+          "Take your loaf",
+          "Take a loaf",
+          "Close the oven"
+        ],
+        "what happens": "Open it, take bread or collect your own loaf after 16 seconds of baking. Close the empty oven."
+      },
+      {
+        "thing": "Dough",
+        "prompt": [
+          "Put it in the oven",
+          "Knead the dough"
+        ],
+        "what happens": "Knead five times and put the dough into the free oven."
+      },
+      {
+        "thing": "Ladles",
+        "prompt": "Run a hand along the ladles",
+        "what happens": "Brush the row to set them swinging and ringing."
+      },
+      {
+        "thing": "Flour sack",
+        "prompt": "Pat the flour sack",
+        "what happens": "Pat the sack for a puff of flour."
+      }
+    ],
+    "special": "You can carry the bread outside.",
+    "when": "Knock any time. Home from about 19:18–05:42",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:612, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/BramThings.cs:27, Homes/BramThings.cs:210, Homes/BramThings.cs:284, Homes/BramThings.cs:354"
+  },
+  {
+    "whose": "Yours",
+    "where": "Northwest, at (−38, −186)",
+    "outside": "Low red roof.",
+    "inside": "A quilted bed, a model island, music boxes and six picture frames.",
+    "touch": [
+      {
+        "thing": "Front door",
+        "prompt": [
+          "Knock",
+          "Open the door"
+        ],
+        "what happens": "One tap gives three knocks. Wait about a second for the door to open, then walk in. Open it from inside to leave."
+      },
+      {
+        "thing": "Bed",
+        "prompt": [
+          "Lie down",
+          "Sleep until evening",
+          "Sleep until morning"
+        ],
+        "what happens": "Lie down and interact again. From 05:30 to before 16:30 you wake at 18:12. Otherwise you wake at 06:54 in clear weather."
+      },
+      {
+        "thing": "Model island",
+        "prompt": [
+          "Look at the island",
+          "Blow on the tiny windmill",
+          "Touch the sleeping windmill",
+          "Run a finger round the tiny stones",
+          "Touch the sleeping stones",
+          "Dip a finger into the tiny lake",
+          "Touch the sleeping gate",
+          "Shake the tiny Heart Tree",
+          "Touch the sleeping tree",
+          "Flick the tiny lighthouse",
+          "Touch the sleeping lighthouse",
+          "Ring the tiny summit bell",
+          "Touch the sleeping bell",
+          "Tap on your own roof",
+          "Stroke the tiny whale"
+        ],
+        "what happens": "Look at a place and touch it. Awake landmarks answer from far away. Find the tiny whale once she wakes."
+      },
+      {
+        "thing": "Music boxes",
+        "prompt": [
+          "Wind up the little windmill",
+          "Wind up the little stones",
+          "Wind up the little lake gate",
+          "Wind up the little Heart Tree",
+          "Wind up the little lighthouse",
+          "Wind up the little bell",
+          "Wind up the little whale",
+          "Stop the music box"
+        ],
+        "what happens": "Wake the matching landmark or whale to get its tune. Wind it up and tap again to stop."
+      },
+      {
+        "thing": "Picture frame",
+        "prompt": [
+          "Look at the empty frame",
+          "Straighten the picture",
+          "Another picture"
+        ],
+        "what happens": "Take photos first. Straighten one picture or switch between several."
+      },
+      {
+        "thing": "Barometer",
+        "prompt": "Tap the barometer",
+        "what happens": "Tap to cycle through clouds, rain and clear sky. Wait 1.6 seconds for the choice to take effect. After the bell wakes, the sky stays clear for the first northern lights after 19:54 or before 04:36."
+      }
+    ],
+    "special": "Tap your own roof on the model for an answering knock. The barometer can change the real weather.",
+    "when": "Knock any time. No host.",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/YourThings.cs:19, Homes/YourThings.cs:160, Homes/YourThings.cs:708, Homes/YourThings.cs:817, Homes/YourThings.cs:985, Homes/YourThings.cs:999, Sky/WeatherDirector.cs:111, Homes/YourThings.cs:73"
+  },
+  {
+    "whose": "Juno",
+    "where": "Northwest, at (−14, −176)",
+    "outside": "Red roof and a balcony over the door.",
+    "inside": "A piano and stool, a record player and a lute on the wall.",
+    "touch": [
+      {
+        "thing": "Front door",
+        "prompt": [
+          "Knock",
+          "Open the door"
+        ],
+        "what happens": "One tap gives three knocks. Wait about a second for the door to open, then walk in. Open it from inside to leave."
+      },
+      {
+        "thing": "Gramophone",
+        "prompt": [
+          "Lift the needle",
+          "Wind up the gramophone"
+        ],
+        "what happens": "Wind it to play the island tune. Lift the needle to stop."
+      },
+      {
+        "thing": "Metronome",
+        "prompt": [
+          "Stop the metronome",
+          "Start the metronome"
+        ],
+        "what happens": "Start a steady beat or stop it."
+      },
+      {
+        "thing": "Wall lute",
+        "prompt": "Strum the lute",
+        "what happens": "Brush the strings for a chord."
+      },
+      {
+        "thing": "Little piano",
+        "prompt": "Play the little piano",
+        "what happens": "Sit down. Play with 1 to 8 or look at a key and click. On a pad use the stick or play the key in view."
+      }
+    ],
+    "special": "Set the metronome going before you play.",
+    "when": "Knock any time. Home from about 20:30–07:00",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/JunoThings.cs:23, Homes/JunoThings.cs:131, Homes/JunoThings.cs:174, Interact/Instrument.cs:40"
+  },
+  {
+    "whose": "Ines",
+    "where": "East, at (46, −211)",
+    "outside": "Red roof and balcony above the door.",
+    "inside": "A painting studio with coloured glass, stacked pictures and wet paint.",
+    "touch": [
+      {
+        "thing": "Front door",
+        "prompt": [
+          "Knock",
+          "Open the door"
+        ],
+        "what happens": "One tap gives three knocks. Wait about a second for the door to open, then walk in. Open it from inside to leave."
+      },
+      {
+        "thing": "Coloured glass",
+        "prompt": "Touch the glass",
+        "what happens": "Touch it and watch the light move."
+      },
+      {
+        "thing": "Canvases",
+        "prompt": [
+          "Look through the canvases",
+          "The next picture",
+          "Lean them back"
+        ],
+        "what happens": "Turn through the stack and lean the pictures back."
+      },
+      {
+        "thing": "Paint puddles",
+        "prompt": [],
+        "what happens": "Walk through a puddle without pressing a button. Your feet leave coloured prints."
+      },
+      {
+        "thing": "Big picture",
+        "prompt": [
+          "Paint the sky",
+          "Paint the water",
+          "Paint the boat",
+          "Paint the sails",
+          "Paint whoever is in it",
+          "Paint the scarf",
+          "Look at the picture"
+        ],
+        "what happens": "Fill the bare corner in six steps. Come back to see the finished picture."
+      }
+    ],
+    "special": "Tell Ines at camp after you finish the picture.",
+    "when": "Knock any time. No evening host.",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/InesThings.cs:23, Homes/InesThings.cs:114, Homes/InesThings.cs:176, Homes/InesThings.cs:301, Homes/InesThings.cs:256"
+  }
+]

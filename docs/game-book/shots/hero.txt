@@ -1,0 +1,31 @@
+# ---- the large ones
+run UiSetup.Late 0,1,2,3,4 false - true 10
+wait 2
+at 6 -262 0 9.3 Clear 3
+abs cover_0 6 -270 3.4 3 -200 20 62 1500 2121
+abs cover_1 6 -268 2.6 4 -200 26 70 1500 2121
+at -60 -178 60 17.4 Clear 3
+cam cover_2 175 5 2.4 2.6 64 1500 2121
+at 34 214 200 9.3 Clear 3
+cam cover_3 178 5 2.2 1.6 64 1500 2121
+at 60 214 190 9.3 Clear 3
+cam cover_4 178 5 2.2 1.6 64 1500 2121
+at -199 34 -70 10.5 Clear 3
+side contents_0 -215 40 6 17 2 66 1050 1400 30
+at -148 190 160 10 Clear 3
+cam contents_1 175 5 2 1.8 60 1050 1400
+at 140 -200 110 10 Clear 3
+abs contents_2 214 -240 6 250 -214 22 50 1050 1400
+at 0 -60 180 10 Clear 3
+abs walks_0 20 70 26 -30 -200 10 58 1900 879
+abs walks_1 -30 -120 22 20 60 10 58 1900 879
+abs walks_2 40 -110 16 -60 10 6 58 1900 879
+at 60 222 90 10.5 Clear 3
+abs pl_floating_rocks 96 128 46 142 150 60 34 1100 688
+run Bot.Put 142 92 150 200
+wait 2
+cam rock_0 150 7 2.4 1 55 1300 812
+cam rock_1 40 7 2.4 1 55 1300 812
+# ---- on the star quilt, and the bay from the hill
+at 150 -222 -80 18.3 Clear 3
+cam back_0 175 5 1.8 1.4 52 1900 974

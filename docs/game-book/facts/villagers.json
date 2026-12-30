@@ -1,0 +1,440 @@
+[
+  {
+    "name": "Wren",
+    "calling": "Village elder",
+    "home": "House with the red letterbox north of the square",
+    "look": "Small and old, grey bun, round glasses, green shawl over a plum dress",
+    "day": [
+      {
+        "from": "06:18",
+        "to": "11:30",
+        "place": "North bench",
+        "doing": "sit"
+      },
+      {
+        "from": "11:30",
+        "to": "16:00",
+        "place": "Village well",
+        "doing": "visit the well"
+      },
+      {
+        "from": "16:00",
+        "to": "19:54",
+        "place": "South bench",
+        "doing": "sit"
+      },
+      {
+        "from": "19:54",
+        "to": "06:18",
+        "place": "North of the square",
+        "doing": "go home and rest"
+      }
+    ],
+    "loves": "Warm bread, apples and rain under a roof. Wren notices when Juno taps along.",
+    "ways": [
+      "Face Wren as you approach for a greeting. Wave within 12 m for a wave back. A bump can draw a remark.",
+      "Choose “Talk to Wren” and “Go on” for news, clues and stories. Meet first and let them finish speaking for special offers.",
+      "Hold an apple or bread and choose “Share it with Wren” for thanks, once per kind each day.",
+      "Sit within 2.2 m of Wren on either bench. Wait about two seconds for the story. Stay until it ends to finish it for this journey.",
+      "Knock and enter even when they are out. They may mention your visit later that day. After they come home, visit their chair for a welcome, a wave and more talk.",
+      "Show a coconut, a flat stone or a snowball. Try talking in rain or a storm, within 150 seconds of playing music, within 80 seconds of swimming, or the day you pet the dog. Snow on your boots lasts 400 seconds or until you swim.",
+      "Come back after waking a place for new stories. Talk at different hours for new replies.",
+      "At home, wave to the seated host for a wave back.",
+      "After meeting, wait inside as Wren comes home for a different greeting. Try sitting in the rocker as Wren arrives.",
+      "Once the whale wakes, ask Wren about the scarf. Lift it in the house and watch the whale outside."
+    ],
+    "quotes": [
+      "My bench used to be the cat's. We talked about it. I won.",
+      "I put a coin in the well once. I wished for a well.",
+      "That paving stone rocks a little. Third one from the left.",
+      "I like a long view and a short walk.",
+      "My sister planted that mint. We have quite enough now.",
+      "Pip runs past nine times a day. I nod at every other one."
+    ],
+    "secret": "The story changes if the whale is already awake.",
+    "source": "People/VillagerBook.cs:198, People/VillagerBook.cs:86, People/VillagerLines.cs:8, tools/art/blender/people.py:498, People/Villager.cs:43, People/Villager.cs:286, People/Villager.cs:433, People/VillagerSystem.cs:252, People/Pastimes.cs:15, People/VillagerBook.cs:152, People/Villager.cs:99, People/VillagerSpeech.cs:115, People/VillagerSystem.cs:275, Homes/HomeFurnish.cs:100, UI/HintLine.cs:344, People/Villager.cs:264, People/VillagerLines.cs:456, Homes/WrenThings.cs:726"
+  },
+  {
+    "name": "Tam",
+    "calling": "Fisher",
+    "home": "Harbour boathouse",
+    "look": "Ginger hair and beard, wide straw hat, striped jumper and waders",
+    "day": [
+      {
+        "from": "05:06",
+        "to": "11:48",
+        "place": "Pier",
+        "doing": "fish"
+      },
+      {
+        "from": "11:48",
+        "to": "15:00",
+        "place": "Harbour",
+        "doing": "tend the nets"
+      },
+      {
+        "from": "15:00",
+        "to": "17:48",
+        "place": "Pier",
+        "doing": "fish"
+      },
+      {
+        "from": "17:48",
+        "to": "20:18",
+        "place": "Harbour bench",
+        "doing": "sit"
+      },
+      {
+        "from": "20:18",
+        "to": "05:06",
+        "place": "Harbour boathouse",
+        "doing": "go home and rest"
+      }
+    ],
+    "loves": "Apples for supper and bread for bait. Music makes the line move. Storms spoil the cast.",
+    "ways": [
+      "Face Tam as you approach for a greeting. Wave within 12 m for a wave back. A bump can draw a remark.",
+      "Choose “Talk to Tam” and “Go on” for news, clues and stories. Meet first and let them finish speaking for special offers.",
+      "Hold an apple or bread and choose “Share it with Tam” for thanks, once per kind each day.",
+      "After meeting Tam, wait within 10 m at the pier without talking. When the float dips you have four seconds to start holding “Help pull”. The first fish leaps back into the sea.",
+      "Show a coconut, a flat stone or a snowball. Try talking in rain or a storm, within 150 seconds of playing music, within 80 seconds of swimming, or the day you pet the dog. Snow on your boots lasts 400 seconds or until you swim.",
+      "Come back after waking a place for new stories. Talk at different hours for new replies."
+    ],
+    "quotes": [
+      "The secret is a good stool.",
+      "I mend the nets. The crabs undo my work.",
+      "The gull and I have a deal. It gets my lunch.",
+      "No fish is a good reason to stay a little longer.",
+      "I saw a hundred silver fish yesterday. I counted them as one.",
+      "Pip asks how deep it is. I say deeper than Pip. That settles it."
+    ],
+    "secret": "Help again. The catches go round in a set order.",
+    "source": "People/VillagerBook.cs:204, People/VillagerBook.cs:86, People/VillagerLines.cs:72, tools/art/blender/people.py:380, People/Villager.cs:43, People/Villager.cs:286, People/Villager.cs:433, People/VillagerSystem.cs:252, People/Fishing.cs:92, People/VillagerBook.cs:152, People/Villager.cs:99, People/VillagerSpeech.cs:115, People/VillagerSystem.cs:275, Homes/HomeFurnish.cs:100, People/Fishing.cs:146"
+  },
+  {
+    "name": "Ines",
+    "calling": "Painter",
+    "home": "Tent at High Camp for the night. The studio is east of the square.",
+    "look": "Young, dark curls, coral beret and paint on the apron",
+    "day": [
+      {
+        "from": "06:48",
+        "to": "12:36",
+        "place": "Camp easel",
+        "doing": "paint"
+      },
+      {
+        "from": "12:36",
+        "to": "14:00",
+        "place": "Camp",
+        "doing": "sit on the log"
+      },
+      {
+        "from": "14:00",
+        "to": "18:00",
+        "place": "Camp easel",
+        "doing": "paint"
+      },
+      {
+        "from": "18:00",
+        "to": "21:00",
+        "place": "Camp",
+        "doing": "stay by the fire"
+      },
+      {
+        "from": "21:00",
+        "to": "06:48",
+        "place": "High Camp",
+        "doing": "go home and rest"
+      }
+    ],
+    "loves": "The colour of snow, the brown of dog hair and the crust of bread. Rain turns a painting into a watercolour.",
+    "ways": [
+      "Face Ines as you approach for a greeting. Wave within 12 m for a wave back. A bump can draw a remark.",
+      "Choose “Talk to Ines” and “Go on” for news, clues and stories. Meet first and let them finish speaking for special offers.",
+      "Hold an apple or bread and choose “Share it with Ines” for thanks, once per kind each day.",
+      "At the easel choose “Let Ines paint you”. Stay within 6 m and keep still for four seconds. Moving restarts the count. You have 30 seconds. The portrait appears on the canvas.",
+      "Knock to enter the studio. Ines can notice a visit but does not sit there at night. Finish the bare corner of the big picture and talk again.",
+      "Show a coconut, a flat stone or a snowball. Try talking in rain or a storm, within 150 seconds of playing music, within 80 seconds of swimming, or the day you pet the dog. Snow on your boots lasts 400 seconds or until you swim.",
+      "Come back after waking a place for new stories. Talk at different hours for new replies."
+    ],
+    "quotes": [
+      "I start with the shadows. They leave first.",
+      "I washed a brush in my tea again.",
+      "Look at the edges of the clouds. That's where the light sits.",
+      "That log has a very good face.",
+      "Press your thumb on the paper and you get a sheep. A sheep far away.",
+      "I painted Bram once. Bram wanted fewer chins. I made the scarf bigger."
+    ],
+    "secret": "Move during the portrait and listen to what happens to your nose.",
+    "source": "People/VillagerBook.cs:211, People/VillagerBook.cs:86, People/VillagerLines.cs:134, tools/art/blender/people.py:559, People/Villager.cs:43, People/Villager.cs:286, People/Villager.cs:433, People/VillagerSystem.cs:252, People/Portrait.cs:28, People/VillagerBook.cs:152, People/Villager.cs:99, People/VillagerSpeech.cs:115, People/VillagerSystem.cs:275, Homes/HomeFurnish.cs:100, People/Portrait.cs:33, tools/world/dress_island.py:382"
+  },
+  {
+    "name": "Bram",
+    "calling": "Miller and baker",
+    "home": "Round bakery west of the square",
+    "look": "Stout, with a bald crown, brown hair at the sides and a large moustache. A blue shirt, coral collar, floury apron and wheat behind one ear.",
+    "day": [
+      {
+        "from": "05:42",
+        "to": "06:00",
+        "place": "Windmill",
+        "doing": "wait on the step while the mill sleeps, otherwise work at the mill"
+      },
+      {
+        "from": "06:00",
+        "to": "09:48",
+        "place": "Windmill",
+        "doing": "work at the mill if the mill is awake, otherwise wait on its step"
+      },
+      {
+        "from": "09:48",
+        "to": "11:00",
+        "place": "Wheat field",
+        "doing": "visit the wheat if the mill is awake, otherwise wait on its step"
+      },
+      {
+        "from": "11:00",
+        "to": "13:00",
+        "place": "Windmill",
+        "doing": "work at the mill if the mill is awake, otherwise wait on its step"
+      },
+      {
+        "from": "13:00",
+        "to": "14:42",
+        "place": "Wheat field",
+        "doing": "visit the wheat if the mill is awake, otherwise wait on its step"
+      },
+      {
+        "from": "14:42",
+        "to": "16:00",
+        "place": "Windmill",
+        "doing": "work at the mill if the mill is awake, otherwise wait on its step"
+      },
+      {
+        "from": "16:00",
+        "to": "17:00",
+        "place": "Wheat field",
+        "doing": "visit the wheat if the mill is awake, otherwise wait on its step"
+      },
+      {
+        "from": "17:00",
+        "to": "19:18",
+        "place": "Windmill",
+        "doing": "work at the mill if the mill is awake, otherwise wait on its step"
+      },
+      {
+        "from": "19:18",
+        "to": "05:42",
+        "place": "Round bakery west of the square",
+        "doing": "go home and rest"
+      }
+    ],
+    "loves": "Apples with butter and warm bread. Music makes the dough rise. Rain helps wheat and ruins flour.",
+    "ways": [
+      "Face Bram as you approach for a greeting. Wave within 12 m for a wave back. A bump can draw a remark.",
+      "Choose “Talk to Bram” and “Go on” for news, clues and stories. Meet first and let them finish speaking for special offers.",
+      "Hold an apple or bread and choose “Share it with Bram” for thanks, once per kind each day.",
+      "While the windmill sleeps, every daytime stop is on its step. Once it turns, approach from over 6 m away and stay within 3 m for over 2.5 seconds for a puff of flour. After meeting, listen once a day on foot.",
+      "Knock and enter even when they are out. They may mention your visit later that day. After they come home, visit their chair for a welcome, a wave and more talk.",
+      "Show a coconut, a flat stone or a snowball. Try talking in rain or a storm, within 150 seconds of playing music, within 80 seconds of swimming, or the day you pet the dog. Snow on your boots lasts 400 seconds or until you swim.",
+      "Come back after waking a place for new stories. Talk at different hours for new replies.",
+      "At home, wave to the seated host for a wave back.",
+      "After meeting, wait inside as Bram comes home for a different greeting."
+    ],
+    "quotes": [
+      "Warm bread needs very little conversation.",
+      "Every sack weighs a bit more on the way home.",
+      "Rub a grain between your fingers. Hard as a tooth.",
+      "The best part of baking is the first five minutes afterwards.",
+      "Flour gets everywhere. I found some in my other flour.",
+      "Ines painted me in a bigger scarf. It hides a chin or two. Now I want one."
+    ],
+    "secret": "Look for a flour handprint on the shoulder.",
+    "source": "People/VillagerBook.cs:218, People/VillagerBook.cs:86, People/VillagerLines.cs:197, tools/art/blender/people.py:441, People/Villager.cs:43, People/Villager.cs:286, People/Villager.cs:433, People/VillagerSystem.cs:252, People/Pastimes.cs:53, People/VillagerBook.cs:152, People/Villager.cs:99, People/VillagerSpeech.cs:115, People/VillagerSystem.cs:275, Homes/HomeFurnish.cs:100, People/Villager.cs:264, People/VillagerLines.cs:456"
+  },
+  {
+    "name": "Sol",
+    "calling": "Lighthouse keeper",
+    "home": "At the lighthouse",
+    "look": "Tall, silver plait, harbour cap and long indigo coat with brass buttons",
+    "day": [
+      {
+        "from": "05:18",
+        "to": "10:18",
+        "place": "Lighthouse",
+        "doing": "watch the tower"
+      },
+      {
+        "from": "10:18",
+        "to": "14:00",
+        "place": "Telescope",
+        "doing": "look out to sea"
+      },
+      {
+        "from": "14:00",
+        "to": "17:30",
+        "place": "Lighthouse",
+        "doing": "watch the tower"
+      },
+      {
+        "from": "17:30",
+        "to": "21:36 (00:00 with the lamp lit)",
+        "place": "Telescope",
+        "doing": "look out to sea"
+      },
+      {
+        "from": "21:36 (00:00 with the lamp lit)",
+        "to": "05:18",
+        "place": "At the lighthouse",
+        "doing": "go home and rest"
+      }
+    ],
+    "loves": "An apple after the stairs. Sol listens for wrong notes over water and for the railings whistling in storms.",
+    "ways": [
+      "Face Sol as you approach for a greeting. Wave within 12 m for a wave back. A bump can draw a remark.",
+      "Choose “Talk to Sol” and “Go on” for news, clues and stories. Meet first and let them finish speaking for special offers.",
+      "Hold an apple or bread and choose “Share it with Sol” for thanks, once per kind each day.",
+      "After meeting Sol, wake the lamp. Visit from 05:18 to before 07:00 or after 17:30 until midnight. Choose “Name a star” once. Sol points up and records one of five names.",
+      "Show a coconut, a flat stone or a snowball. Try talking in rain or a storm, within 150 seconds of playing music, within 80 seconds of swimming, or the day you pet the dog. Snow on your boots lasts 400 seconds or until you swim.",
+      "Come back after waking a place for new stories. Talk at different hours for new replies."
+    ],
+    "quotes": [
+      "Three boats out there. In the dark they wink back at the light. Twice. I counted.",
+      "The horizon looks level. I check.",
+      "I polish the glass from the middle out.",
+      "There's a chip in the third step shaped like a pear.",
+      "Sometimes the farthest sail is a cloud.",
+      "Ines writes to ask what colour the sea is. I measured. It's wet."
+    ],
+    "secret": "The name depends on the quarter hour.",
+    "source": "People/VillagerBook.cs:227, People/VillagerBook.cs:86, People/VillagerLines.cs:259, tools/art/blender/people.py:623, People/Villager.cs:43, People/Villager.cs:286, People/Villager.cs:433, People/VillagerSystem.cs:252, People/Pastimes.cs:108, People/VillagerBook.cs:152, People/Villager.cs:99, People/VillagerSpeech.cs:115, People/VillagerSystem.cs:275, Homes/HomeFurnish.cs:100"
+  },
+  {
+    "name": "Juno",
+    "calling": "Musician",
+    "home": "Northwest of the square",
+    "look": "Young, dark waves and one thin plait, striped poncho, pipes and a lute",
+    "day": [
+      {
+        "from": "07:00",
+        "to": "11:00",
+        "place": "Square",
+        "doing": "play marimba"
+      },
+      {
+        "from": "11:00",
+        "to": "14:00",
+        "place": "Square",
+        "doing": "play drum"
+      },
+      {
+        "from": "14:00",
+        "to": "18:00",
+        "place": "Square",
+        "doing": "play marimba"
+      },
+      {
+        "from": "18:00",
+        "to": "20:30",
+        "place": "Square",
+        "doing": "play drum"
+      },
+      {
+        "from": "20:30",
+        "to": "07:00",
+        "place": "Northwest of the square",
+        "doing": "go home and rest"
+      }
+    ],
+    "loves": "A crunchy apple, the sound of a crust, gaps in music and rain on roofs.",
+    "ways": [
+      "Face Juno as you approach for a greeting. Wave within 12 m for a wave back. A bump can draw a remark.",
+      "Choose “Talk to Juno” and “Go on” for news, clues and stories. Meet first and let them finish speaking for special offers.",
+      "Hold an apple or bread and choose “Share it with Juno” for thanks, once per kind each day.",
+      "Play the steel drum or marimba within 10 m in the square while Juno is out. Listen for an answer two notes higher, wrapping back to the start.",
+      "Knock and enter even when they are out. They may mention your visit later that day. After they come home, visit their chair for a welcome, a wave and more talk.",
+      "Show a coconut, a flat stone or a snowball. Try talking in rain or a storm, within 150 seconds of playing music, within 80 seconds of swimming, or the day you pet the dog. Snow on your boots lasts 400 seconds or until you swim.",
+      "Come back after waking a place for new stories. Talk at different hours for new replies.",
+      "At home, wave to the seated host for a wave back.",
+      "After meeting, wait inside as Juno comes home for a different greeting."
+    ],
+    "quotes": [
+      "Silence is a good note too.",
+      "Sometimes I play just to see who taps a foot.",
+      "Wood remembers the rain. Listen to the low notes.",
+      "The cat likes the quiet bits.",
+      "Tam whistles one note all day. It's the right one, which is annoying.",
+      "I tried to write down how Pip runs. It was too fast. My hand hurts."
+    ],
+    "secret": "Play steady notes a little faster or slower. Juno adjusts the beat.",
+    "source": "People/VillagerBook.cs:234, People/VillagerBook.cs:86, People/VillagerLines.cs:318, tools/art/blender/people.py:679, People/Villager.cs:43, People/Villager.cs:286, People/Villager.cs:433, People/VillagerSystem.cs:252, People/Pastimes.cs:155, People/VillagerBook.cs:152, People/Villager.cs:99, People/VillagerSpeech.cs:115, People/VillagerSystem.cs:275, Homes/HomeFurnish.cs:100, People/Villager.cs:264, People/VillagerLines.cs:456"
+  },
+  {
+    "name": "Pip",
+    "calling": "Child who plays tag",
+    "home": "Northeast of the square",
+    "look": "Ginger tuft, dungarees, yellow boots and a paper windmill",
+    "day": [
+      {
+        "from": "06:06",
+        "to": "10:00",
+        "place": "Square",
+        "doing": "run round the square"
+      },
+      {
+        "from": "10:00",
+        "to": "10:07",
+        "place": "Village well",
+        "doing": "visit the well"
+      },
+      {
+        "from": "10:07",
+        "to": "15:00",
+        "place": "Square",
+        "doing": "run round the square"
+      },
+      {
+        "from": "15:00",
+        "to": "15:06",
+        "place": "Village well",
+        "doing": "visit the well"
+      },
+      {
+        "from": "15:06",
+        "to": "19:36",
+        "place": "Square",
+        "doing": "run round the square"
+      },
+      {
+        "from": "19:36",
+        "to": "06:06",
+        "place": "Northeast of the square",
+        "doing": "go home and rest"
+      }
+    ],
+    "loves": "Eating apples on the run, the ends of loaves, snowballs and rain by the well.",
+    "ways": [
+      "Face Pip as you approach for a greeting. Wave within 12 m for a wave back. A bump can draw a remark.",
+      "Choose “Talk to Pip” and “Go on” for news, clues and stories. Meet first and let them finish speaking for special offers.",
+      "Hold an apple or bread and choose “Share it with Pip” for thanks, once per kind each day.",
+      "Choose “Play catch with Pip” in the square before 18:54. Stay in the square. Catch Pip within 40 seconds by getting within 1.3 m after separating. Run away for up to 16 seconds, then allow 12 seconds of rest.",
+      "Knock and enter even when they are out. They may mention your visit later that day. After they come home, visit their chair for a welcome, a wave and more talk.",
+      "Show a coconut, a flat stone or a snowball. Try talking in rain or a storm, within 150 seconds of playing music, within 80 seconds of swimming, or the day you pet the dog. Snow on your boots lasts 400 seconds or until you swim.",
+      "Come back after waking a place for new stories. Talk at different hours for new replies.",
+      "At home, wave to the seated host for a wave back.",
+      "Come within 6 m during a run through the square and Pip may follow you for a few seconds.",
+      "After meeting, wait inside as Pip comes home for a different greeting."
+    ],
+    "quotes": [
+      "That wasn't a trip. I was turning.",
+      "There was something quick in the grass today. Not as quick as me.",
+      "I can get round the well before my shadow.",
+      "The cat knows a shortcut through a fence.",
+      "I only sit down to tie my shoes.",
+      "Tam says there's one fish. I've counted two. One of them was a boot."
+    ],
+    "secret": "Check the slate at home after a game.",
+    "source": "People/VillagerBook.cs:241, People/VillagerBook.cs:86, People/VillagerLines.cs:380, tools/art/blender/people.py:744, People/Villager.cs:43, People/Villager.cs:286, People/Villager.cs:433, People/VillagerSystem.cs:252, People/Tag.cs:19, People/VillagerBook.cs:152, People/Villager.cs:99, People/VillagerSpeech.cs:115, People/VillagerSystem.cs:275, Homes/HomeFurnish.cs:100, People/Tag.cs:113, People/Tag.cs:167, Homes/PipThings.cs:477, People/Tag.cs:51, People/Villager.cs:264, People/VillagerLines.cs:456"
+  }
+]

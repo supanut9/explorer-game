@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Fox",
+    "where": "Forest gate and the path to the Heart Tree",
+    "when": "On the first visits, then on your travels",
+    "does": "Runs twice before it learns to trust you. As a friend it follows, rests and points out things nearby.",
+    "friend": "Keep it in view as it runs. Later wait within 24 m, stay low and quiet and hold whole bread or an apple. Let it sniff, then pet it or share food. Noise sets trust back. As friends, come within 1.9 m for “Pet the fox” or “Share it with the fox”.",
+    "journal": "A Shy Fox",
+    "source": "Life/WildlifeSystem.cs:234, Life/Species/Fox.cs:109, Life/Species/Fox.cs:188, Life/Species/FoxFriend.cs:246, Life/Mind/Petting.cs:98"
+  },
+  {
+    "name": "Deer",
+    "where": "West Forest and trees north of the lake",
+    "when": "Graze by day and often rest at night",
+    "does": "The herd flees together. Watch the fawn play in dry weather.",
+    "friend": "Stand still within 27 m for over six seconds, or over 2.5 with food or low down. Let one take an untouched apple or bread. Watch within 9 m for two seconds. Running can scatter the herd. Running animals can also startle the herd.",
+    "journal": "Forest Deer",
+    "source": "Life/WildlifeSystem.cs:237, Life/Species/Deer.cs:135, Life/Species/Deer.cs:205"
+  },
+  {
+    "name": "Rabbit",
+    "where": "Wheat, picnic grass, campsite, cherry trees, stones, swing and lake dock",
+    "when": "Easier in dry daylight",
+    "does": "Ears rise above the grass before the rabbits dash for cover.",
+    "friend": "Walk softly. Keep one in view within 12 m for 1.2 seconds. The dog can scare it too.",
+    "journal": "Meadow Rabbits",
+    "source": "Life/WildlifeSystem.cs:267, Life/Species/Rabbit.cs:78"
+  },
+  {
+    "name": "Sheep",
+    "where": "Fenced pasture below the windmill",
+    "when": "Grazing by day, gathered at night or in rain",
+    "does": "Look for the dark sheep and a lamb skipping near its mother.",
+    "friend": "Hold an apple or bread within 20 m to draw sheep closer. Approach quietly within 2 m and choose “Pet the sheep” or “Pet the lamb”.",
+    "journal": "The Hill Sheep",
+    "source": "Life/WildlifeSystem.cs:248, Life/Species/Sheep.cs:124, Life/Species/Sheep.cs:151, Life/Species/Sheep.cs:178"
+  },
+  {
+    "name": "Cat",
+    "where": "Village square and nearby resting spots",
+    "when": "Even when asleep",
+    "does": "Stretches, washes and rubs against quiet visitors.",
+    "friend": "Stay still nearby for over 2.5 seconds or sit. Pet it while awake or stroke it asleep. Rushing can scare it. Within 1.7 m choose “Pet the cat” or “Stroke the sleeping cat”.",
+    "journal": "The Harbour Cat",
+    "source": "Life/WildlifeSystem.cs:260, Life/Species/Cat.cs:24, Life/Species/Cat.cs:66"
+  },
+  {
+    "name": "Dog",
+    "where": "Village square, then on walks with you",
+    "when": "While near the village or keeping you company",
+    "does": "Wags, follows, chases rabbits and can bring food back.",
+    "friend": "Choose “Pet the dog” within 1.9 m to spend longer together. With the dog within 24 m, throw bread or an apple several metres for fetch. A loud surprise may scare it.",
+    "journal": "",
+    "source": "Life/WildlifeSystem.cs:261, Life/Species/Dog.cs:63, Life/Species/Dog.cs:211, Life/Mind/Mouth.cs:28, Life/Mind/Petting.cs:98"
+  },
+  {
+    "name": "Duck",
+    "where": "Lake and its dock",
+    "when": "Look on the water by day and along the shore at night.",
+    "does": "Young swim in line. The family follows food.",
+    "friend": "Stay within 4.2 m of the adult. Choose “Share some crumbs” or hold whole bread or an apple for “Feed the ducks”. Stay near as they eat. Running can scare them.",
+    "journal": "Lake Ducks",
+    "source": "Life/WildlifeSystem.cs:279, Life/Species/Duck.cs:72, Life/Species/Duck.cs:138, Life/Species/Duck.cs:107"
+  },
+  {
+    "name": "Gull",
+    "where": "Pier, beach and lighthouse, also around the whale",
+    "when": "Quieter at night or in heavy rain",
+    "does": "Circles, calls and settles to sleep.",
+    "friend": "Watch at a distance and leave room for takeoff.",
+    "journal": "",
+    "source": "Life/WildlifeSystem.cs:290, Life/Species/Gull.cs:141, Landmarks/SkyWhaleGulls.cs:8"
+  },
+  {
+    "name": "Songbird",
+    "where": "Square, picnic grass, ruins, forest, camp and lake paths",
+    "when": "Sings most in dry daylight",
+    "does": "Two flocks peck on the ground and rise into trees.",
+    "friend": "Stand back. Noise close to a perch can send it flying.",
+    "journal": "",
+    "source": "Life/WildlifeSystem.cs:295, Life/Species/Songbird.cs:36, Life/Species/Songbird.cs:121"
+  },
+  {
+    "name": "Distant birds",
+    "where": "High above the island and near the whale",
+    "when": "While the flocks pass",
+    "does": "Circle between landmarks.",
+    "friend": "Look up to watch. No feeding or petting.",
+    "journal": "",
+    "source": "Life/WildlifeSystem.cs:392, Life/Crowds/FarBirds.cs:10, Landmarks/SkyWhaleBirds.cs:8"
+  },
+  {
+    "name": "Owl",
+    "where": "Forest gate",
+    "when": "Watches after dark. By day, noise within 11 m can briefly wake it.",
+    "does": "Turns its head and flies between perches.",
+    "friend": "Watch the awake owl within 15 m for two seconds. Getting too close can send it flying.",
+    "journal": "The Night Owl",
+    "source": "Life/WildlifeSystem.cs:311, Life/Species/Owl.cs:65"
+  },
+  {
+    "name": "Frog",
+    "where": "Lake lilies",
+    "when": "Most vocal in the evening and rain",
+    "does": "One call starts a chorus. A startled frog dives.",
+    "friend": "Listen or keep one in view within 5.5 m for 1.5 seconds. Approach quietly.",
+    "journal": "Lily Frogs",
+    "source": "Life/WildlifeSystem.cs:313, Life/Species/Frog.cs:19, Life/Species/Frog.cs:100"
+  },
+  {
+    "name": "Crab",
+    "where": "Beach sand and crab traps",
+    "when": "More likely above sand in dry daylight",
+    "does": "Raises claws, runs sideways and buries itself. Shake a trap twice or more for a chance to see one escape.",
+    "friend": "Keep one above ground in sight within 5 m for 1.6 seconds. Running close sends it away.",
+    "journal": "Beach Crabs",
+    "source": "Life/WildlifeSystem.cs:317, Life/Species/Crab.cs:60, Interact/CurioParts.cs:527"
+  },
+  {
+    "name": "Sea turtle",
+    "where": "Bay beyond the pier",
+    "when": "While swimming offshore",
+    "does": "May turn and swim beside you.",
+    "friend": "Swim slowly within 13 m. Keep it in sight for two seconds. A rush makes it retreat.",
+    "journal": "Sea Turtle",
+    "source": "Life/WildlifeSystem.cs:321, Life/Species/Turtle.cs:51"
+  },
+  {
+    "name": "Dolphin",
+    "where": "Open sea with at least 3.4 m of depth and room around you",
+    "when": "Swim or row out and wait. The first wait is about 8–12.5 seconds, shorter far out. After the pod leaves it rests for 75 seconds.",
+    "does": "A pod surfaces, dives and circles. One offers a fin to swimmers.",
+    "friend": "Watch within 11 m for 0.7 seconds. Swim within 2.7 m of the offered fin and choose “Hold on to the fin”.",
+    "journal": "Dolphins",
+    "source": "Life/WildlifeSystem.cs:324, Life/Species/Dolphin.cs:121, Life/Species/DolphinPod.cs:115, Interact/DolphinRide.cs:20, Life/Species/DolphinPod.cs:86"
+  },
+  {
+    "name": "Manta ray",
+    "where": "Bay southeast of the pier",
+    "when": "While near deep water",
+    "does": "Banks and sometimes loops in deep water.",
+    "friend": "Swim in the bay. A ray may pass close by.",
+    "journal": "",
+    "source": "Life/WildlifeSystem.cs:395, Life/Crowds/Mantas.cs:43"
+  },
+  {
+    "name": "Butterfly",
+    "where": "Flowers by the stones, fields, camp and village. A separate group lives on the whale.",
+    "when": "Dry daylight",
+    "does": "Flits between flowers. On land one can settle on your hand or hair.",
+    "friend": "Stand still outdoors over five seconds within 18 m of one. Keep hands free and avoid talking. Watch it rest for over 1.8 seconds. A rush scatters them.",
+    "journal": "Butterflies",
+    "source": "Life/WildlifeSystem.cs:385, Life/Crowds/Butterflies.cs:309, Life/Crowds/Butterflies.cs:337, Landmarks/SkyWhaleButterflies.cs:6"
+  },
+  {
+    "name": "Dragonfly",
+    "where": "Lake and watermill",
+    "when": "Dry daylight",
+    "does": "Skims the water and pauses.",
+    "friend": "Stand back to watch. It will not perch on you.",
+    "journal": "",
+    "source": "Life/WildlifeSystem.cs:389, Life/Crowds/Butterflies.cs:118, Life/Crowds/Butterflies.cs:312"
+  },
+  {
+    "name": "Firefly",
+    "where": "Near the forest or lake, low over the ground",
+    "when": "Dry nights",
+    "does": "Little lights blink in the air.",
+    "friend": "Stay in a strong glow for over four seconds. At night the glowing patch within 26 m of the awake Heart Tree also counts.",
+    "journal": "Fireflies",
+    "source": "Life/WildlifeSystem.cs:230, Sky/AirParticles.cs:72, Sky/AirParticles.cs:122, Landmarks/GiantTree.cs:481"
+  },
+  {
+    "name": "Orange and cream fish",
+    "where": "Pier, beach and river pool",
+    "when": "When a school comes into view",
+    "does": "The school turns together. Watch for a leap.",
+    "friend": "Feed the fish at the pier or throw bread or an apple into the water. Sudden noise scatters them. Keep six or more close in view for over two seconds.",
+    "journal": "Silver Fish",
+    "source": "Life/WildlifeSystem.cs:375, Life/WildlifeSystem.cs:498, Life/Crowds/FishSchools.cs:154, Interact/Food.cs:212, tools/art/blender/animals.py:1256"
+  },
+  {
+    "name": "Silver fish with a teal back",
+    "where": "Pier and lake",
+    "when": "When a school comes into view",
+    "does": "The school turns together. Watch for a leap.",
+    "friend": "Feed the fish at the pier or throw bread or an apple into the water. Sudden noise scatters them. Keep six or more close in view for over two seconds.",
+    "journal": "Silver Fish",
+    "source": "Life/WildlifeSystem.cs:375, Life/WildlifeSystem.cs:498, Life/Crowds/FishSchools.cs:154, Interact/Food.cs:212, tools/art/blender/animals.py:1281"
+  },
+  {
+    "name": "Cream fish with coral and dark patches",
+    "where": "Bay and lake dock",
+    "when": "When a school comes into view",
+    "does": "The school turns together. Watch for a leap.",
+    "friend": "Feed the fish at the pier or throw bread or an apple into the water. Sudden noise scatters them. Keep six or more close in view for over two seconds.",
+    "journal": "Silver Fish",
+    "source": "Life/WildlifeSystem.cs:375, Life/WildlifeSystem.cs:498, Life/Crowds/FishSchools.cs:154, Interact/Food.cs:212, tools/art/blender/animals.py:1312"
+  },
+  {
+    "name": "Bee",
+    "where": "Hives near the windmill and in the meadow",
+    "when": "Whenever you listen at a hive",
+    "does": "Bees circle and hum. Each visit brings one more out until all are flying.",
+    "friend": "Choose “Listen”. A hard knock brings out the whole angry swarm.",
+    "journal": "",
+    "source": "Interact/Curio.cs:194, Interact/CurioParts.cs:253, Interact/CurioParts.cs:653, tools/world/dress_island.py:310"
+  },
+  {
+    "name": "Moth",
+    "where": "Up to three nearby lit lamps",
+    "when": "Before 05:24 or after 19:48",
+    "does": "Small clouds gather around the flames.",
+    "friend": "Light a lantern and stay within 24 m. Put it out and the moths move on.",
+    "journal": "",
+    "source": "Interact/LampLighter.cs:103, Core/Wind.cs:67"
+  }
+]

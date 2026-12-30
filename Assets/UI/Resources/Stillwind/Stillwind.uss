@@ -1,0 +1,1426 @@
+/* Stillwind: one hand-made travel journal.
+   Everything that never changes lives here; the code only moves, turns and fades. The panel is never smaller than 1600 x 1000. */
+
+:root {
+    --paper: #F3E9D3;
+    --card: #FBF6EA;
+    --window: #EFE6D2;
+    --ink: #4A3728;
+    --ink-soft: #57463A;
+    --pencil: #665444;
+    --cream: #FFF8E8;
+    --coral: #C9583B;
+    --marker: #F4D98F;
+    --dusk: #1D1410;
+}
+
+.unity-label {
+    margin: 0;
+    padding: 0;
+    color: var(--ink);
+    font-size: 22px;
+}
+
+/* ---- shared pieces ---- */
+
+.screen,
+.fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.middle {
+    align-items: center;
+    justify-content: center;
+}
+
+.aside {
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.shadow {
+    position: absolute;
+    -unity-slice-left: 30;
+    -unity-slice-top: 30;
+    -unity-slice-right: 30;
+    -unity-slice-bottom: 30;
+}
+
+.veil {
+    background-color: var(--dusk);
+}
+
+.still {
+    background-size: 100% 100%;
+}
+
+.ready {
+    position: absolute;
+    left: 50%;
+    bottom: 120px;
+    width: 640px;
+    margin-left: -320px;
+}
+
+.ready-line {
+    font-size: 24px;
+    color: var(--cream);
+    -unity-text-align: middle-center;
+}
+
+.ready-thread {
+    height: 2px;
+    margin-top: 14px;
+    background-color: var(--cream);
+    opacity: 0.55;
+}
+
+.card,
+.sheet {
+    background-size: 460px 460px;
+    background-repeat: repeat;
+    background-color: var(--card);
+}
+
+.sheet {
+    background-color: var(--paper);
+}
+
+.tape {
+    position: absolute;
+    width: 104px;
+    height: 30px;
+    background-color: rgba(222, 184, 112, 0.62);
+}
+
+.key {
+    min-width: 30px;
+    height: 31px;
+    padding: 0 8px;
+    margin: 0 3px;
+    font-size: 20px;
+    color: var(--ink);
+    background-color: #FFFBF0;
+    border-width: 2px;
+    border-bottom-width: 4px;
+    border-color: var(--ink);
+    border-radius: 7px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.key-line {
+    flex-direction: row;
+    align-items: center;
+}
+
+/* a dark strip behind light words that stand on the open world: 4.5 to 1 even on snow */
+.strip {
+    background-color: rgba(24, 16, 12, 0.86);
+    border-radius: 12px;
+}
+
+.key-strip {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    max-width: 97%;
+    padding: 5px 0 5px 14px;
+}
+
+.key-pair {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* a key that is a button too, together with its words. The line keeps the measures it has without them. */
+.key-spot {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin: -5px 0 -5px -4px;
+    padding: 5px 0 5px 4px;
+    border-radius: 9px;
+}
+
+.key-said {
+    margin-right: 9px;
+    padding-right: 9px;
+}
+
+.key-spot.lit { background-color: rgba(255, 248, 232, 0.13); }
+.key-spot.lit > .key { background-color: var(--marker); }
+.key-spot.down > .key { translate: 0 2px; }
+
+.footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 20px;
+    justify-content: center;
+}
+
+/* below the journal the line begins where the book does: its first keys never move, whatever follows them */
+.footer.at-book {
+    left: 50%;
+    margin-left: -684px;
+    justify-content: flex-start;
+}
+
+.hint-text {
+    margin: 0 18px 0 6px;
+    font-size: 22px;
+    color: var(--cream);
+    text-shadow: 0 1px 4px rgba(29, 20, 16, 0.9);
+    white-space: nowrap;
+}
+
+/* a key in the middle of a sentence: "Let go of [W], and" */
+.hint-text.key-next { margin-right: 5px; }
+.hint-text.key-ends { margin-left: -1px; }
+.key-said > .hint-text { margin-right: 0; }
+
+/* ---- while exploring ---- */
+
+.prompt {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    transform-origin: 0 0;
+}
+
+.prompt-thread {
+    position: absolute;
+    left: -12px;
+    top: -5px;
+    width: 24px;
+    height: 36px;
+}
+
+.prompt-tag {
+    position: absolute;
+    left: 0;
+    top: 22px;
+    height: 52px;
+    padding: 4px 22px 0 18px;
+    translate: -50% 0;
+    flex-direction: row;
+    align-items: center;
+}
+
+.prompt-key {
+    margin-right: 12px;
+    align-items: center;
+    justify-content: center;
+}
+
+.prompt-hold {
+    margin-right: 11px;
+}
+
+.prompt-ring {
+    position: absolute;
+    left: -7px;
+    right: -7px;
+    top: -9px;
+    bottom: -9px;
+}
+
+.prompt-text {
+    font-size: 23px;
+    white-space: nowrap;
+}
+
+.bubble {
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 13px 22px 16px 22px;
+}
+
+.bubble-tail {
+    position: absolute;
+    left: -13px;
+    bottom: -18px;
+    width: 26px;
+    height: 20px;
+}
+
+.bubble-name {
+    margin-bottom: 2px;
+    font-size: 18px;
+    letter-spacing: 1.5px;
+    color: #98371F;
+}
+
+.bubble-text {
+    font-size: 23px;
+    white-space: pre;
+}
+
+.bubble-room {
+    color: rgba(0, 0, 0, 0);
+}
+
+.bubble-live {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    background-color: #120C08;
+}
+
+.bar-bottom {
+    top: auto;
+    bottom: 0;
+}
+
+.caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 28px;
+    align-items: center;
+}
+
+.caption-text {
+    padding: 4px 24px 6px 24px;
+    font-size: 30px;
+    color: var(--cream);
+    -unity-text-align: middle-center;
+}
+
+.hint {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 34px;
+    justify-content: center;
+}
+
+.needle {
+    position: absolute;
+    left: 50%;
+    bottom: 86px;
+    width: 74px;
+    height: 74px;
+    margin-left: -37px;
+}
+
+.toast {
+    position: absolute;
+    right: 44px;
+    top: 62px;
+    width: 420px;
+    min-height: 138px;
+    padding: 20px 24px 18px 18px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.toast-sheet {
+    background-size: 460px 460px;
+    background-repeat: repeat;
+    background-color: var(--card);
+    border-radius: 3px;
+}
+
+.toast-tape {
+    position: absolute;
+    left: 158px;
+    top: -14px;
+    width: 104px;
+    height: 28px;
+    background-color: rgba(222, 184, 112, 0.62);
+    rotate: -2deg;
+}
+
+.toast-stamp {
+    width: 104px;
+    height: 104px;
+    margin-right: 16px;
+    flex-shrink: 0;
+}
+
+.toast-words {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+}
+
+.toast-kicker {
+    font-size: 17px;
+    letter-spacing: 1.5px;
+    color: #54391F;
+}
+
+.toast-title {
+    margin-top: 2px;
+    font-size: 29px;
+    white-space: normal;
+}
+
+.toast-note {
+    margin-top: 5px;
+    font-size: 19px;
+    color: var(--ink-soft);
+    white-space: normal;
+}
+
+.big-news {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 118px;
+    align-items: center;
+}
+
+.big-halo {
+    position: absolute;
+    background-size: 100% 100%;
+}
+
+.big-flower {
+    width: 92px;
+    height: 92px;
+}
+
+.big-letters {
+    margin-top: 14px;
+    flex-direction: row;
+}
+
+.big-letter {
+    margin-right: 14px;
+    font-size: 56px;
+    color: var(--cream);
+    text-shadow: 0 2px 9px rgba(18, 28, 48, 0.85);
+}
+
+.big-gap {
+    width: 26px;
+}
+
+.big-line {
+    margin-top: 12px;
+    padding: 4px 24px 6px 24px;
+    font-size: 27px;
+    color: var(--cream);
+}
+
+.big-extra {
+    margin-top: 8px;
+    padding: 4px 20px 6px 20px;
+    font-size: 23px;
+    color: #F9E7BC;
+}
+
+/* ---- title ---- */
+
+.tag {
+    position: absolute;
+    transform-origin: 50% 0;
+}
+
+.tag-text {
+    font-size: 27px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.tag > .tag-text {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 53px;
+}
+
+.title-shade {
+    position: absolute;
+    left: 50%;
+    top: 84px;
+    width: 1240px;
+    height: 460px;
+    margin-left: -634px;
+    background-size: 100% 100%;
+}
+
+.title-name {
+    position: absolute;
+    left: 50%;
+    top: 162px;
+    width: 884px;
+    height: 303px;
+    margin-left: -450px;
+}
+
+/* under the end of the name: in the middle stands what each path of the flight shows, the mill, the lighthouse, the great tree */
+.title-line {
+    position: absolute;
+    right: 50%;
+    margin-right: -412px;
+    top: 484px;
+    font-size: 28px;
+    letter-spacing: 9px;
+    color: var(--cream);
+    text-shadow: 0 1px 5px rgba(29, 20, 16, 0.95);
+    -unity-text-align: middle-center;
+}
+
+.title-rope {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 606px;
+    height: 90px;
+}
+
+.choice-shade {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 270px;
+    background-size: 100% 100%;
+}
+
+.choice-head {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 74px;
+    align-items: center;
+}
+
+.choice-title {
+    font-size: 48px;
+    color: var(--cream);
+    text-shadow: 0 2px 7px rgba(29, 20, 16, 0.75);
+}
+
+.choice-note {
+    margin-top: 10px;
+    padding: 3px 18px 5px 18px;
+    font-size: 24px;
+    color: var(--cream);
+}
+
+.choice-keys {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 16px;
+    justify-content: center;
+}
+
+.spot {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 290px;
+    height: 640px;
+    margin-left: -145px;
+    margin-top: -290px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.spot-tag {
+    height: 62px;
+    padding: 0 32px;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ---- lines to choose from ---- */
+
+.row {
+    position: relative;
+    height: 45px;
+    padding: 0 16px;
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.row-marker {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.row-text {
+    flex-grow: 1;
+    font-size: 24px;
+    white-space: nowrap;
+}
+
+.row-track {
+    width: 236px;
+    height: 36px;
+}
+
+.row-value {
+    width: 50px;
+    font-size: 22px;
+    color: var(--ink-soft);
+    -unity-text-align: middle-right;
+}
+
+.row-choice {
+    flex-direction: row;
+    align-items: center;
+}
+
+.row-arrow {
+    width: 28px;
+    height: 32px;
+}
+
+.row-word {
+    min-width: 134px;
+    font-size: 25px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.row-box {
+    width: 44px;
+    height: 36px;
+}
+
+/* ---- settings ---- */
+
+.settings {
+    width: 660px;
+    padding: 34px 40px 26px 40px;
+    margin-bottom: 26px;
+}
+
+.settings .row {
+    height: 42px;
+}
+
+/* the sheet, and on the title page the slip with the keys beside it */
+.settings-side {
+    flex-direction: row;
+    align-items: center;
+}
+.settings-side > .slip { margin: 0 0 26px 56px; }
+
+.settings-tape {
+    left: 278px;
+    top: -15px;
+    rotate: 1.5deg;
+}
+
+.settings-title {
+    margin-left: 16px;
+    font-size: 44px;
+}
+
+.settings-group {
+    margin: 9px 0 1px 16px;
+    font-size: 21px;
+    color: #6F4E2E;
+}
+
+.settings-remark {
+    margin: 4px 16px 0 16px;
+    font-size: 20px;
+    color: var(--pencil);
+}
+
+.settings-done {
+    align-self: center;
+    margin-top: 10px;
+    padding: 0 30px;
+}
+
+.credits-text {
+    margin: 0 16px 4px 16px;
+    font-size: 21px;
+    white-space: normal;
+}
+
+/* ---- pause ---- */
+
+.pause {
+    width: 474px;
+    margin-left: 96px;
+    padding: 40px 56px 34px 40px;
+}
+
+.pause-paper {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 28px;
+    background-size: 460px 460px;
+    background-repeat: repeat;
+    background-color: var(--paper);
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+}
+
+.pause-torn {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: -12px;
+    width: 42px;
+}
+
+.pause-title {
+    margin-left: 14px;
+    margin-bottom: 8px;
+    font-size: 44px;
+}
+
+.pause-line {
+    margin-left: 14px;
+    font-size: 23px;
+    color: var(--ink-soft);
+}
+
+.pause-gap {
+    height: 22px;
+}
+
+.pause-row {
+    height: 60px;
+    padding: 0 14px;
+}
+
+.pause-sketch {
+    width: 42px;
+    height: 42px;
+    margin-right: 14px;
+}
+
+.pause-small {
+    margin-top: 18px;
+    margin-left: 14px;
+    font-size: 19px;
+    color: var(--pencil);
+}
+
+.slip-side {
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.slip {
+    width: 474px;
+    margin-right: 84px;
+    padding: 32px 26px 28px 22px;
+}
+
+.slip-tape {
+    left: 182px;
+    top: -15px;
+    rotate: -2.5deg;
+}
+
+.slip-title {
+    margin-left: 20px;
+    margin-bottom: 8px;
+    font-size: 36px;
+}
+
+.slip-line {
+    flex-direction: row;
+    align-items: center;
+    height: 42px;
+}
+
+.slip-group {
+    margin: 7px 0 0 20px;
+    font-size: 21px;
+    color: #6F4E2E;
+}
+
+.slip-key {
+    width: 128px;
+    margin-right: 8px;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.slip-text {
+    font-size: 22px;
+}
+
+/* ---- the journal ---- */
+
+.book {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 1340px;
+    height: 868px;
+    margin-left: -752px;
+    margin-top: -446px;
+}
+
+.book-cover {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-size: 256px 256px;
+    background-repeat: repeat;
+    background-color: #6B4530;
+    border-radius: 16px;
+}
+
+.book-ribbon {
+    position: absolute;
+    left: 688px;
+    top: 844px;
+    width: 24px;
+    height: 35px;
+}
+
+.tab-sketch {
+    position: absolute;
+    left: 42px;
+    top: 19px;
+    width: 42px;
+    height: 42px;
+}
+
+.tab-name {
+    position: absolute;
+    left: 92px;
+    right: 4px;
+    top: 0;
+    bottom: 4px;
+    font-size: 22px;
+    color: #2A1C12;
+    -unity-text-align: middle-left;
+    white-space: nowrap;
+}
+
+.page {
+    position: absolute;
+    top: 18px;
+    width: 652px;
+    height: 832px;
+    background-size: 460px 460px;
+    background-repeat: repeat;
+    background-color: var(--paper);
+}
+
+.page-left {
+    left: 18px;
+    transform-origin: 100% 50%;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.page-right {
+    left: 670px;
+    transform-origin: 0 50%;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.page-fold,
+.page-shade {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-size: 100% 100%;
+}
+
+.page-shade {
+    background-color: #3C2414;
+}
+
+.page-head {
+    position: absolute;
+    left: 46px;
+    top: 34px;
+    font-size: 42px;
+}
+
+.page-side {
+    position: absolute;
+    right: 48px;
+    top: 52px;
+    font-size: 22px;
+    color: #5F4D3E;
+}
+
+.page-under {
+    position: absolute;
+    left: 48px;
+    top: 90px;
+    font-size: 22px;
+    color: #5F4D3E;
+}
+
+.page-remark {
+    position: absolute;
+    left: 50px;
+    top: 52px;
+    font-size: 24px;
+    color: #5F4D3E;
+    rotate: -1.2deg;
+}
+
+.map {
+    position: absolute;
+    left: 46px;
+    top: 104px;
+    width: 560px;
+    height: 560px;
+    rotate: -0.8deg;
+}
+
+.map-paint {
+    background-size: 100% 100%;
+    background-color: #EADBB8;
+}
+
+.map-compass {
+    position: absolute;
+    right: 24px;
+    top: 38px;
+    width: 62px;
+    height: 62px;
+}
+
+.map-north {
+    position: absolute;
+    right: 24px;
+    top: 13px;
+    width: 62px;
+    font-size: 21px;
+    color: #6E5540;
+    -unity-text-align: middle-center;
+}
+
+.map-arrow {
+    position: absolute;
+    left: -20px;
+    top: -20px;
+    width: 40px;
+    height: 40px;
+}
+
+.map-tape-a {
+    left: 8px;
+    top: 113px;
+    rotate: -38deg;
+}
+
+.map-tape-b {
+    right: 6px;
+    top: 107px;
+    rotate: 36deg;
+}
+
+.map-text {
+    position: absolute;
+    left: 50px;
+    right: 44px;
+    top: 690px;
+    font-size: 28px;
+}
+
+.map-small {
+    position: absolute;
+    left: 50px;
+    right: 48px;
+    top: 730px;
+    font-size: 21px;
+    color: var(--ink-soft);
+    white-space: normal;
+}
+
+.pin {
+    position: absolute;
+    border-radius: 40px;
+}
+
+.pin.lit {
+    background-color: var(--marker);
+}
+
+.pin-question {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    font-size: 34px;
+    color: #4F3C2B;
+    -unity-text-align: middle-center;
+}
+
+/* where to go next */
+.pin-next > .pin-question {
+    font-size: 48px;
+    color: #A33A20;
+}
+
+.flower {
+    position: absolute;
+}
+
+.petal {
+    position: absolute;
+}
+
+.petal-sketch {
+    position: absolute;
+    left: 9px;
+    top: 9px;
+    right: 9px;
+    bottom: 9px;
+}
+
+.petal-question {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    font-size: 44px;
+    color: #7D6A58;
+    -unity-text-align: middle-center;
+}
+
+.petal-name {
+    position: absolute;
+    width: 220px;
+    height: 30px;
+    font-size: 20px;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.flower-text {
+    position: absolute;
+    left: 48px;
+    right: 44px;
+    top: 696px;
+    font-size: 28px;
+}
+
+.flower-small {
+    position: absolute;
+    left: 48px;
+    right: 44px;
+    top: 736px;
+    font-size: 21px;
+    color: var(--ink-soft);
+    white-space: normal;
+}
+
+.entry {
+    position: absolute;
+    width: 254px;
+    height: 334px;
+}
+
+.entry-paper {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 242px;
+    height: 226px;
+}
+
+.entry-window {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    width: 214px;
+    height: 160px;
+    background-color: var(--window);
+}
+
+.entry-sketch {
+    position: absolute;
+    left: 32px;
+    top: 5px;
+    width: 150px;
+    height: 150px;
+}
+
+.entry-title {
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    top: 184px;
+    font-size: 22px;
+    -unity-text-align: upper-center;
+    white-space: nowrap;
+}
+
+.entry-question {
+    position: absolute;
+    left: 0;
+    top: 58px;
+    width: 242px;
+    font-size: 84px;
+    color: #857460;
+    -unity-text-align: upper-center;
+}
+
+.entry-note {
+    position: absolute;
+    left: 4px;
+    top: 238px;
+    width: 246px;
+    font-size: 19px;
+    color: var(--ink-soft);
+    white-space: normal;
+}
+
+.entry-hint {
+    font-size: 20px;
+    color: var(--pencil);
+}
+
+.entry-outline {
+    position: absolute;
+    left: -11px;
+    top: -14px;
+    width: 264px;
+    height: 254px;
+}
+
+.entry-new {
+    position: absolute;
+    left: -12px;
+    top: 5px;
+    font-size: 21px;
+    padding: 0 9px;
+    border-radius: 4px;
+    background-color: #A8412A;
+    color: #FFF3DC;
+    rotate: -9deg;
+}
+
+.last-text {
+    position: absolute;
+    left: 50px;
+    right: 50px;
+    top: 124px;
+    font-size: 27px;
+    white-space: pre-wrap;
+}
+
+.last-sketch {
+    position: absolute;
+    left: 176px;
+    bottom: 64px;
+    width: 300px;
+    height: 300px;
+}
+
+/* ---- a picture held close ---- */
+
+.view {
+    width: 560px;
+    height: 640px;
+    margin-bottom: 20px;
+}
+
+.view-window {
+    position: absolute;
+    left: 34px;
+    top: 34px;
+    width: 492px;
+    height: 369px;
+    background-color: var(--window);
+}
+
+.view-photo {
+    background-size: 100% 100%;
+}
+
+.view-sketch {
+    position: absolute;
+    left: 81px;
+    top: 18px;
+    width: 330px;
+    height: 330px;
+}
+
+.view-question {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 70px;
+    font-size: 170px;
+    color: #A3927E;
+    -unity-text-align: upper-center;
+}
+
+.view-title {
+    position: absolute;
+    left: 36px;
+    right: 36px;
+    top: 424px;
+    font-size: 38px;
+}
+
+.view-text {
+    position: absolute;
+    left: 36px;
+    right: 36px;
+    top: 482px;
+    font-size: 28px;
+    color: var(--ink-soft);
+    white-space: normal;
+}
+
+.view-hint {
+    color: var(--pencil);
+}
+
+/* ---- the camera ---- */
+
+.photo-card {
+    width: 404px;
+    margin-left: 44px;
+    margin-bottom: 30px;
+    padding: 22px 18px 20px 18px;
+}
+
+.photo-paper {
+    border-radius: 3px;
+}
+
+.photo-title {
+    margin-left: 12px;
+    margin-bottom: 8px;
+    font-size: 34px;
+}
+
+.dial {
+    height: 41px;
+    padding: 0 10px 0 12px;
+}
+
+.dial > .row-text {
+    font-size: 20px;
+}
+
+.dial > .row-track {
+    width: 150px;
+}
+
+.dial > .row-value {
+    width: 72px;
+    font-size: 19px;
+}
+
+.dial > .row-choice > .row-word {
+    min-width: 126px;
+    font-size: 21px;
+}
+
+.asleep {
+    opacity: 0.4;
+}
+
+.photo-subject {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 92px;
+    align-items: center;
+}
+
+.photo-subject-text {
+    padding: 2px 20px 5px 20px;
+    font-size: 28px;
+    color: var(--cream);
+    -unity-text-align: middle-center;
+}
+
+.photo-keys {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 42px;
+    justify-content: center;
+}
+
+.photo-hint {
+    margin: 0 16px 0 5px;
+    font-size: 21px;
+    color: var(--cream);
+    white-space: nowrap;
+}
+
+.key-said > .photo-hint { margin-right: -2px; }
+
+.photo-flash {
+    background-color: #FFFDF4;
+}
+
+.print {
+    position: absolute;
+    right: 46px;
+    bottom: 74px;
+    width: 286px;
+    height: 330px;
+}
+
+.print-window {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    width: 256px;
+    height: 192px;
+    background-color: #2E2620;
+}
+
+.print-pale {
+    background-color: #EDE4D0;
+}
+
+.print-title {
+    position: absolute;
+    left: 16px;
+    right: 12px;
+    top: 214px;
+    font-size: 22px;
+    white-space: nowrap;
+}
+
+.print-note {
+    position: absolute;
+    left: 16px;
+    right: 12px;
+    top: 243px;
+    font-size: 17px;
+    color: var(--ink-soft);
+}
+
+.print-where {
+    position: absolute;
+    left: 16px;
+    right: 14px;
+    top: 266px;
+    font-size: 15px;
+    color: var(--ink);
+    white-space: normal;
+}
+
+/* ---- larger words, for whoever ticks the box ---- */
+
+.large .hint-text { font-size: 31px; }
+.large .ready-line { font-size: 29px; }
+.large .key { height: 41px; font-size: 25px; }
+.large .prompt-text { font-size: 31px; }
+.large .prompt-tag { height: 64px; }
+.large .caption-text { font-size: 40px; }
+.large .choice-note { font-size: 28px; }
+.large .photo-subject-text { font-size: 33px; }
+.large .tab-name { font-size: 24px; }
+.large .big-extra { font-size: 28px; }
+.large .settings-remark { font-size: 23px; }
+.large .bubble-text { font-size: 31px; }
+.large .bubble-name { font-size: 24px; }
+.large .row-word { font-size: 28px; }
+.large .dial > .row-choice > .row-word { font-size: 22px; }
+.large .settings-group { font-size: 25px; }
+.large .petal-name { font-size: 24px; }
+.large .entry-title { font-size: 24px; top: 165px; }
+.large .print-title { font-size: 25px; }
+.large .print-where { font-size: 17px; }
+.large .toast { width: 540px; }
+.large .toast-title { font-size: 37px; }
+.large .toast-note { font-size: 27px; }
+.large .toast-kicker { font-size: 22px; }
+.large .big-line { font-size: 31px; }
+.large .row-text { font-size: 29px; }
+.large .row-value { font-size: 26px; }
+.large .dial > .row-text { font-size: 22px; }
+.large .dial > .row-value { font-size: 20px; }
+.large .credits-text { font-size: 23px; }
+.large .pause-line { font-size: 26px; }
+.large .pause-small { font-size: 22px; white-space: normal; }
+.large .map-text { top: 676px; font-size: 32px; }
+.large .map-small { top: 722px; font-size: 28px; }
+.large .slip { width: 574px; }
+.large .slip-tape { left: 232px; }
+.large .slip-line { height: 45px; }
+.large .slip .key { height: 37px; font-size: 24px; }
+.large .slip-group { margin-top: 4px; font-size: 25px; }
+.large .slip-key { width: 158px; }
+.large .slip-text { font-size: 27px; }
+/* on the double pages the pictures give a little of their height to the words below them */
+.large .entry-paper { height: 208px; }
+.large .entry-window { height: 142px; }
+.large .entry-window > .view-photo { background-size: cover; background-position: center; }
+.large .entry-sketch { left: 40px; top: 4px; width: 134px; height: 134px; }
+.large .entry-question { top: 47px; }
+.large .entry-outline { height: 236px; }
+.large .entry-hint,
+.large .entry-note { left: 0; top: 220px; width: 276px; font-size: 24px; }
+.large .page-side { font-size: 25px; }
+.large .page-under { top: 95px; font-size: 27px; }
+.large .page-remark { font-size: 28px; }
+.large .last-text { font-size: 30px; }
+.large .last-sketch { left: 206px; bottom: 44px; width: 240px; height: 240px; }
+.large .flower-text { top: 684px; font-size: 32px; }
+.large .flower-small { top: 732px; font-size: 26px; }
+/* a picture held close, and words that can be read from an armchair */
+.large .view { width: 708px; height: 800px; }
+.large .view-window { width: 640px; height: 480px; }
+.large .view-sketch { left: 105px; top: 25px; width: 430px; height: 430px; }
+.large .view-question { top: 100px; font-size: 210px; }
+.large .view-title { top: 526px; font-size: 48px; }
+.large .view-text { top: 604px; font-size: 38px; }
+.large .photo-hint { font-size: 24px; }
+
+/* ---- Thai: the marks belong to the letters below them, so nothing is spread out, and the small sizes are a little larger ---- */
+
+.key-thai { font-size: 18px; padding-bottom: 5px; }
+.large .key-thai { font-size: 23px; padding-bottom: 6px; }
+.large .book-ribbon { height: 24px; }
+.thai .title-line { letter-spacing: 0; font-size: 31px; }
+.thai .bubble-name { letter-spacing: 0; font-size: 19px; }
+.thai .toast-kicker { letter-spacing: 0; font-size: 18px; }
+.large.thai .petal-name { font-size: 23px; }
+.large.thai .map-small,
+.large.thai .flower-small { font-size: 25px; }
+/* four lines of it, and still some air before the next card */
+.large.thai .entry-hint,
+.large.thai .entry-note { top: 217px; font-size: 23px; }
+.large.thai .bubble-name { font-size: 25px; }
+.large.thai .toast-kicker { font-size: 23px; }
+.caption-text.in-thai { font-size: 27px; padding-bottom: 8px; }
+.large .caption-text.in-thai { font-size: 36px; }
+.large .caption { bottom: 46px; }
+.thai .big-letter { margin-right: 5px; }
+.thai .big-gap { width: 18px; }

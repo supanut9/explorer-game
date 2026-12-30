@@ -29,6 +29,7 @@
 - Placeholder-first is the default.
 - Replace art by swapping prefabs or catalog entries, not by rewriting systems.
 - Preserve stable names for scenes, assets, and content IDs when possible.
+- Keep pictures, sounds, models and baked world data in Git LFS. `.gitattributes` lists the kinds of files. Add a new large kind there before the first commit that contains it.
 
 ## Project Settings
 - Treat `ProjectSettings/*` changes as tracked repository configuration, not editor noise.
