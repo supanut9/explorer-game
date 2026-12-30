@@ -1,0 +1,77 @@
+// Waves on the water around the player. The square follows in whole cells, so moving it never blurs or shakes a wave.
+#pragma kernel Move
+#pragma kernel Dress
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Common.hlsl"
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/GlobalSamplers.hlsl"
+#include "Assets/Art/Shaders/SwGlobals.hlsl"
+#define N 256
+#define DROPS 32
+Texture2D<float4> _Before;    // x height, y height one step earlier, z foam, w 1 water / 0 land
+RWTexture2D<float4> _After;
+RWTexture2D<float4> _Slopes;  // xy slope, z height, w foam
+float4 _Drops[DROPS];         // xy where, z radius, w how hard
+int4 _Shift;                  // xy cells the square has moved since the last step, z how many drops, w number of this step
+float4 _Field;                // xy lowest corner in the world, z size of a cell, w rain
+float4 _Land;                 // x water level, y how far the ground may rise above it and still be under water, z tension: (speed * step / cell)^2, w unused
+
+float4 Old(int2 q) { return any(q < 0) || any(q >= N) ? float4(0.0, 0.0, 0.0, 1.0) : _Before[(uint2)q]; }
+
+[numthreads(8, 8, 1)]
+void Move(uint3 id : SV_DispatchThreadID)
+{
+    int2 p = (int2)id.xy, q = p + _Shift.xy;
+    float2 xz = _Field.xy + ((float2)p + 0.5) * _Field.z;
+    float4 c = Old(q);
+    float4 a = Old(q + int2(1, 0)), b = Old(q - int2(1, 0)), d = Old(q + int2(0, 1)), e = Old(q - int2(0, 1));
+    // a shore throws waves back: land answers with the height of the water beside it
+    float pull = (a.x - c.x) * a.w + (b.x - c.x) * b.w + (d.x - c.x) * d.w + (e.x - c.x) * e.w;
+    float speed = c.x - c.y;
+    // water is a little thick: ripples of a hand's width are gone at once, the wide ones run on
+    float thick = (a.x - a.y - speed) * a.w + (b.x - b.y - speed) * b.w + (d.x - d.y - speed) * d.w + (e.x - e.y - speed) * e.w;
+    float h = c.x + speed * 0.988 + pull * _Land.z + thick * 0.022;
+    h *= 0.9976 - 0.010 * smoothstep(0.02, 0.09, abs(c.x));  // the higher a wave, the sooner it tires
+    float before = c.x;
+
+    for (int i = 0; i < _Shift.z; i++)
+    {
+        float2 off = (xz - _Drops[i].xy) / max(_Drops[i].z, _Field.z);
+        float r = dot(off, off);
+        if (r < 4.0)
+        {
+            float push = (1.0 - r * 1.2) * exp(-r * 1.8) * _Drops[i].w * 0.080; // a dent with a small rim, no water gets lost
+            h -= push;
+            before -= push;
+        }
+    }
+    if (_Field.w > 0.01)
+    {
+        float2 cell = floor(xz / 0.9);
+        float3 r = SwHash3(cell + float2(_Shift.w % 977, _Shift.w % 613) * 1.37);
+        float2 off = (xz - (cell + 0.25 + 0.5 * r.xy) * 0.9) / 0.19;
+        if (r.z < _Field.w * 0.010)                       // the odd heavy drop, the many small ones are SwRainRings
+        {
+            float push = exp(-dot(off, off)) * 0.014;
+            h -= push;
+            before -= push;
+        }
+    }
+
+    // waves die out softly before they reach the end of the square
+    float2 rim = min((float2)p, N - 1.0 - (float2)p);
+    float calm = lerp(0.86, 1.0, smoothstep(0.0, 26.0, min(rim.x, rim.y)));
+    float wet = SwHeight(xz) < _Land.x + _Land.y ? 1.0 : 0.0;
+    h = clamp(h * calm * wet, -0.22, 0.22);
+    before = clamp(before * calm * wet, -0.22, 0.22);
+    float foam = max(c.z * 0.983 - 0.0012, saturate(abs(h - before) * 60.0 - 0.30) * 0.85) * wet;
+    _After[id.xy] = float4(h, before, foam, wet);
+}
+
+[numthreads(8, 8, 1)]
+void Dress(uint3 id : SV_DispatchThreadID)
+{
+    int2 p = (int2)id.xy;
+    float4 c = Old(p), a = Old(p + int2(1, 0)), b = Old(p - int2(1, 0)), d = Old(p + int2(0, 1)), e = Old(p - int2(0, 1));
+    float2 slope = float2(lerp(c.x, a.x, a.w) - lerp(c.x, b.x, b.w), lerp(c.x, d.x, d.w) - lerp(c.x, e.x, e.w)) / (2.0 * _Field.z);
+    slope *= c.w * 4.2 / (1.0 + 8.0 * length(slope));     // small rings are lifted so the eye finds them, big ones stay soft
+    _Slopes[id.xy] = float4(slope, c.x, c.z);
+}
