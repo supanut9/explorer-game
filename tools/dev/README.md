@@ -26,7 +26,7 @@ Also useful: `state` says what the Editor is doing. `play 60` opens the scene, s
 | `WAIT=400 tools/dev/unity.sh WorldBuilder.Scene` | builds the scene again from the plan. Always do this after the line above |
 | `tools/dev/unity.sh Shots.Set Logs/dev/pictures/a 01_arrival,03_plaza` | takes pictures of fixed views |
 | `WAIT=1800 tools/dev/unity.sh Builder.Mac Builds/Mac/Stillwind.app` | makes the Mac app |
-| `WAIT=1800 tools/dev/unity.sh Builder.Windows Builds/Windows/Stillwind.exe` | makes the Windows app |
+| `WAIT=1800 tools/dev/unity.sh Builder.Windows Builds/Windows/Stillwind.exe` | makes the Windows app. Every build fills the list `m_RuntimeSettings` in `Assets/Settings/UniversalRenderPipelineGlobalSettings.asset`: leave that change out of commits |
 
 ## Robots that play
 ```
