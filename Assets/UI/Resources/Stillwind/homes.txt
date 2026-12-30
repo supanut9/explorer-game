@@ -1,0 +1,265 @@
+home_wren window_1 -1.367 1.768 2.43 180 1.3 1.02
+home_wren window_2 2.95 1.766 -0.067 -90 0.95 1.06
+home_wren window_3 1.846 1.752 -2.43 0 0.85 1
+home_wren window_4 -1.732 1.764 -2.43 0 0.85 1
+home_wren door 1.375 0.34 2.6 180 0.95 2
+home_wren room 0 0.34 0 0 2.82 2.3 2.36
+home_wren kettle_spout -1.798 1.163 0.25 90
+home_wren hearth -2.54 0.46 -0.05 90
+home_wren lamp_1 -2.34 1.723 0.57 0
+home_wren rocker_seat -0.73 0.808 -0.398 -78.9
+home_wren cup -1.163 0.875 -1.17 36.9
+home_wren lamp_2 -1.12 2.128 -1.17 0
+home_wren books 0.588 1.008 -2.14 0
+home_wren scarf 1.68 0.986 -1.85 0
+home_wren clock 2.436 1.94 -1.916 -45
+home_wren lamp_3 2.62 1.217 -0.38 0
+home_pip window_1 -2.732 1.772 1.03 180 1 1
+home_pip window_2 -3.65 1.88 -1.092 90 0.95 1.1
+home_pip window_3 -2.477 1.833 -3.25 0 0.9 1
+home_pip door -0.975 0.36 1.2 180 0.95 2
+home_pip room -1.8 0.36 -1.11 0 1.72 2.01 2.54
+home_pip run_wheel_at -0.19 1.303 -1.09 0
+home_pip run_bell_at -0.19 1.099 -0.795 0
+home_pip run_000 -0.19 2.11 -0.55 0
+home_pip run_001 -0.19 2.107 -0.61 0
+home_pip run_002 -0.19 2.105 -0.67 0
+home_pip run_003 -0.19 2.103 -0.73 0
+home_pip run_004 -0.19 2.1 -0.789 0
+home_pip run_005 -0.19 2.098 -0.849 0
+home_pip run_006 -0.19 2.095 -0.909 0
+home_pip run_007 -0.19 2.093 -0.969 0
+home_pip run_008 -0.19 2.09 -1.029 0
+home_pip run_009 -0.191 2.088 -1.089 0
+home_pip run_010 -0.195 2.085 -1.149 0
+home_pip run_011 -0.202 2.083 -1.208 0
+home_pip run_012 -0.211 2.08 -1.267 0
+home_pip run_013 -0.223 2.078 -1.326 0
+home_pip run_014 -0.234 2.075 -1.385 0
+home_pip run_015 -0.246 2.073 -1.444 0
+home_pip run_016 -0.257 2.071 -1.502 0
+home_pip run_017 -0.266 2.068 -1.562 0
+home_pip run_018 -0.272 2.066 -1.621 0
+home_pip run_019 -0.275 2.063 -1.681 0
+home_pip run_020 -0.274 2.061 -1.741 0
+home_pip run_021 -0.27 2.058 -1.801 0
+home_pip run_022 -0.263 2.056 -1.86 0
+home_pip run_023 -0.253 2.053 -1.919 0
+home_pip run_024 -0.242 2.051 -1.978 0
+home_pip run_025 -0.23 2.048 -2.037 0
+home_pip run_026 -0.218 2.046 -2.095 0
+home_pip run_027 -0.208 2.043 -2.154 0
+home_pip run_028 -0.199 2.041 -2.214 0
+home_pip run_029 -0.193 2.039 -2.273 0
+home_pip run_030 -0.19 2.036 -2.333 0
+home_pip run_031 -0.19 2.034 -2.393 0
+home_pip run_032 -0.19 2.031 -2.453 0
+home_pip run_033 -0.19 2.029 -2.513 0
+home_pip run_034 -0.19 2.026 -2.572 0
+home_pip run_035 -0.19 2.024 -2.632 0
+home_pip run_036 -0.19 2.021 -2.692 0
+home_pip run_037 -0.19 2.019 -2.752 0
+home_pip run_038 -0.194 2.016 -2.812 0
+home_pip run_039 -0.212 2.014 -2.869 0
+home_pip run_040 -0.243 2.011 -2.92 0
+home_pip run_041 -0.286 2.009 -2.961 0
+home_pip run_042 -0.338 2.006 -2.991 0
+home_pip run_043 -0.395 2.003 -3.007 0
+home_pip run_044 -0.455 2.001 -3.01 0
+home_pip run_045 -0.515 1.999 -3.01 0
+home_pip run_046 -0.575 1.996 -3.01 0
+home_pip run_047 -0.634 1.994 -3.01 0
+home_pip run_048 -0.694 1.992 -3.01 0
+home_pip run_049 -0.754 1.989 -3.01 0
+home_pip run_050 -0.814 1.987 -3.01 0
+home_pip run_051 -0.874 1.984 -3.01 0
+home_pip run_052 -0.934 1.982 -3.01 0
+home_pip run_053 -0.994 1.98 -3.01 0
+home_pip run_054 -1.054 1.977 -3.01 0
+home_pip run_055 -1.114 1.975 -3.01 0
+home_pip run_056 -1.173 1.973 -3.01 0
+home_pip run_057 -1.233 1.97 -3.01 0
+home_pip run_058 -1.293 1.966 -3.01 0
+home_pip run_059 -1.351 1.95 -3.01 0
+home_pip run_060 -1.41 1.938 -3.01 0
+home_pip run_061 -1.468 1.937 -3 0
+home_pip run_062 -1.518 1.936 -2.967 0
+home_pip run_063 -1.548 1.934 -2.916 0
+home_pip run_064 -1.554 1.933 -2.857 0
+home_pip run_065 -1.533 1.931 -2.801 0
+home_pip run_066 -1.49 1.929 -2.76 0
+home_pip run_067 -1.433 1.927 -2.744 0
+home_pip run_068 -1.375 1.925 -2.754 0
+home_pip run_069 -1.328 1.923 -2.791 0
+home_pip run_070 -1.305 1.92 -2.846 0
+home_pip run_071 -1.312 1.917 -2.905 0
+home_pip run_072 -1.347 1.913 -2.952 0
+home_pip run_073 -1.403 1.91 -2.973 0
+home_pip run_074 -1.46 1.906 -2.961 0
+home_pip run_075 -1.501 1.901 -2.918 0
+home_pip run_076 -1.507 1.897 -2.86 0
+home_pip run_077 -1.476 1.891 -2.811 0
+home_pip run_078 -1.419 1.885 -2.797 0
+home_pip run_079 -1.371 1.878 -2.829 0
+home_pip run_080 -1.37 1.869 -2.885 0
+home_pip run_081 -1.419 1.857 -2.908 0
+home_pip run_082 -1.435 1.829 -2.868 0
+home_pip run_083 -1.42 1.773 -2.869 0
+home_pip run_084 -1.418 1.713 -2.87 0
+home_pip run_085 -1.387 1.664 -2.87 0
+home_pip run_086 -1.329 1.649 -2.872 0
+home_pip run_087 -1.272 1.646 -2.889 0
+home_pip run_088 -1.22 1.644 -2.918 0
+home_pip run_089 -1.17 1.641 -2.951 0
+home_pip run_090 -1.119 1.639 -2.982 0
+home_pip run_091 -1.064 1.636 -3.005 0
+home_pip run_092 -1.004 1.633 -3.01 0
+home_pip run_093 -0.945 1.63 -3.01 0
+home_pip run_094 -0.885 1.628 -3.01 0
+home_pip run_095 -0.826 1.621 -3.003 0
+home_pip run_096 -0.773 1.612 -2.978 0
+home_pip run_097 -0.732 1.604 -2.935 0
+home_pip run_098 -0.709 1.595 -2.88 0
+home_pip run_099 -0.707 1.587 -2.821 0
+home_pip run_100 -0.726 1.578 -2.765 0
+home_pip run_101 -0.763 1.57 -2.72 0
+home_pip run_102 -0.814 1.561 -2.69 0
+home_pip run_103 -0.873 1.553 -2.68 0
+home_pip run_104 -0.93 1.544 -2.692 0
+home_pip run_105 -0.981 1.536 -2.723 0
+home_pip run_106 -1.016 1.527 -2.77 0
+home_pip run_107 -1.034 1.519 -2.827 0
+home_pip run_108 -1.029 1.51 -2.885 0
+home_pip run_109 -1.005 1.502 -2.939 0
+home_pip run_110 -0.963 1.493 -2.981 0
+home_pip run_111 -0.909 1.485 -3.005 0
+home_pip run_112 -0.85 1.478 -3.01 0
+home_pip run_113 -0.79 1.476 -3.01 0
+home_pip run_114 -0.73 1.473 -3.01 0
+home_pip run_115 -0.67 1.471 -3.01 0
+home_pip run_116 -0.611 1.468 -3.01 0
+home_pip run_117 -0.551 1.466 -3.01 0
+home_pip run_118 -0.491 1.464 -3.01 0
+home_pip run_119 -0.431 1.461 -3.01 0
+home_pip run_120 -0.371 1.459 -3.002 0
+home_pip run_121 -0.316 1.456 -2.981 0
+home_pip run_122 -0.267 1.454 -2.946 0
+home_pip run_123 -0.229 1.452 -2.9 0
+home_pip run_124 -0.203 1.449 -2.846 0
+home_pip run_125 -0.191 1.447 -2.788 0
+home_pip run_126 -0.19 1.444 -2.728 0
+home_pip run_127 -0.19 1.442 -2.668 0
+home_pip run_128 -0.19 1.439 -2.608 0
+home_pip run_129 -0.19 1.437 -2.548 0
+home_pip run_130 -0.19 1.435 -2.489 0
+home_pip run_131 -0.19 1.432 -2.429 0
+home_pip run_132 -0.19 1.43 -2.369 0
+home_pip run_133 -0.19 1.427 -2.309 0
+home_pip run_134 -0.19 1.425 -2.249 0
+home_pip run_135 -0.19 1.422 -2.189 0
+home_pip run_136 -0.19 1.42 -2.129 0
+home_pip run_137 -0.19 1.417 -2.069 0
+home_pip run_138 -0.19 1.415 -2.01 0
+home_pip run_139 -0.19 1.413 -1.95 0
+home_pip run_140 -0.19 1.41 -1.89 0
+home_pip run_141 -0.19 1.408 -1.83 0
+home_pip run_142 -0.19 1.405 -1.77 0
+home_pip run_143 -0.19 1.403 -1.71 0
+home_pip run_144 -0.19 1.401 -1.65 0
+home_pip run_145 -0.19 1.398 -1.59 0
+home_pip run_146 -0.19 1.396 -1.53 0
+home_pip run_147 -0.19 1.393 -1.47 0
+home_pip run_148 -0.19 1.391 -1.411 0
+home_pip run_149 -0.19 1.388 -1.351 0
+home_pip run_150 -0.19 1.386 -1.291 0
+home_pip run_151 -0.19 1.383 -1.231 0
+home_pip run_152 -0.19 1.377 -1.171 0
+home_pip run_153 -0.19 1.348 -1.12 0
+home_pip run_154 -0.19 1.298 -1.088 0
+home_pip run_155 -0.19 1.239 -1.075 0
+home_pip run_156 -0.19 1.18 -1.069 0
+home_pip run_157 -0.19 1.13 -1.038 0
+home_pip run_158 -0.19 1.11 -0.982 0
+home_pip run_159 -0.19 1.105 -0.923 0
+home_pip run_160 -0.19 1.102 -0.863 0
+home_pip run_161 -0.19 1.099 -0.803 0
+home_pip run_162 -0.19 1.096 -0.743 0
+home_pip run_163 -0.19 1.093 -0.683 0
+home_pip run_164 -0.19 1.086 -0.624 0
+home_pip run_165 -0.19 1.06 -0.57 0
+home_pip run_166 -0.19 1.016 -0.53 0
+home_pip run_start -0.19 2.11 -0.55 0
+home_pip rest -2.655 0.836 -1.72 90
+home_pip slate -3.513 1.345 0.125 90 0.75 0.5
+home_pip top -3.02 0.757 -0.7 90
+home_pip lamp_1 -2.18 0.978 -2.914 0
+home_pip lamp_2 -1.72 2.526 -0.589 0
+home_yours window_1 -1.367 1.768 2.43 180 1.3 1.02
+home_yours window_2 2.95 1.766 -0.067 -90 0.95 1.06
+home_yours window_3 1.846 1.752 -2.43 0 0.85 1
+home_yours window_4 -1.732 1.764 -2.43 0 0.85 1
+home_yours door 1.375 0.34 2.6 180 0.95 2
+home_yours room 0 0.34 0 0 2.82 2.3 2.36
+home_yours relief 0.12 1.04 -0.16 180 0.8 180
+home_yours keep_windmill 0.915 1.504 -2.153 0
+home_yours keep_stones 0.635 1.504 -2.153 0
+home_yours keep_sluice 0.355 1.504 -2.153 0
+home_yours keep_tree 0.075 1.504 -2.153 0
+home_yours keep_lighthouse -0.205 1.504 -2.153 0
+home_yours keep_bell -0.485 1.504 -2.153 0
+home_yours keep_whale -0.765 1.504 -2.153 0
+home_yours frame_1 -2.81 2.09 0.015 90 0.42 0.28
+home_yours frame_2 -2.81 1.625 -0.05 90 0.54 0.36
+home_yours frame_3 -2.81 2.055 0.78 90 0.72 0.48
+home_yours frame_4 -2.81 1.495 0.75 90 0.54 0.36
+home_yours frame_5 -2.81 2.08 1.61 90 0.54 0.36
+home_yours frame_6 -2.81 1.64 1.515 90 0.42 0.28
+home_yours bed_lie -2.285 0.84 -1.25 0
+home_yours barometer 0.42 1.84 2.26 180
+home_yours lamp_1 2.19 1.2 -2.12 0
+home_yours lamp_2 -1.02 2.398 -1.68 0
+home_juno window_1 1.308 1.713 1.98 180 0.46 0.78
+home_juno window_2 -1.304 1.708 1.98 180 0.46 0.78
+home_juno window_3 1.98 1.785 0.006 -90 0.86 0.95
+home_juno window_4 -0.806 1.821 -1.98 0 0.86 0.95
+home_juno window_5 -1.98 1.825 -0.023 90 0.86 0.95
+home_juno door 0 0.34 2.15 180 0.95 2
+home_juno room 0 0.34 0 0 1.85 1.85 2.54
+home_juno piano 0.72 1 -1.283 0
+home_juno metronome 0.367 1.584 -1.573 5.7
+home_juno lamp_1 1.16 1.559 -1.628 0
+home_juno piano_stool 0.72 0.837 -0.86 180
+home_juno gramophone_crank -1.601 1.049 -1.109 -45
+home_juno gramophone_horn -1.261 1.6 -1.397 37
+home_juno gramophone -1.405 1.172 -1.369 45
+home_juno lute 1.686 1.78 -1.12 -90
+home_juno lamp_2 -1.6 1.71 -0.72 0
+home_juno rest -1.41 0.782 -0.02 90
+home_juno lamp_3 -0.14 2.535 -0.1 0
+home_ines window_1 1.308 1.713 1.98 180 0.46 0.78
+home_ines window_2 -1.304 1.708 1.98 180 0.46 0.78
+home_ines window_3 1.98 1.785 0.006 -90 0.86 0.95
+home_ines window_4 -0.806 1.821 -1.98 0 0.86 0.95
+home_ines window_5 -1.98 1.825 -0.023 90 0.86 0.95
+home_ines door 0 0.34 2.15 180 0.95 2
+home_ines room 0 0.34 0 0 1.85 1.85 2.54
+home_ines easel 1.176 1.319 -1.113 -9.2 0.42 0.3
+home_ines easel_middle 0.804 1.561 -1.205 -9.2 1.2 0.8
+home_ines suncatcher -0.806 1.966 -1.745 0
+home_ines canvases -1.628 0.98 0.07 89.3
+home_ines puddle_1 0.26 0.345 -0.42 0 0.215 0.91 0.412 0.29
+home_ines puddle_2 -1.1 0.345 -0.55 0 0.185 0.137 0.502 0.498
+home_ines lamp_1 -1.324 0.68 1.26 0
+home_ines lamp_2 -0.2 2.608 0.1 0
+home_bram window_1 1.805 1.475 0.907 -116.7 0.72 0.78
+home_bram window_2 0.642 1.476 -1.915 -18.5 0.72 0.78
+home_bram window_3 -1.827 1.511 0.861 115.2 0.72 0.78
+home_bram door 0 0.3 2.149 180 0.95 2
+home_bram room 0 0.3 0 0 1.94 1.94 2.2
+home_bram oven -0.877 1.26 -0.946 33
+home_bram loaf_own -0.711 1.101 -0.475 33
+home_bram lamp_1 1.55 1.15 -0.891 0
+home_bram dough 1.361 1.041 -0.67 -67
+home_bram rest 1.42 0.77 0.37 -108.1
+home_bram ladles -1.763 1.9 -0.423 76.5
+home_bram lamp_2 0 2.588 0 0
