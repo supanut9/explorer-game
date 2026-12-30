@@ -1,0 +1,20 @@
+{
+    "name": "Game.Stillwind.Editor",
+    "rootNamespace": "Stillwind.EditorTools",
+    "references": [
+        "Game.Stillwind",
+        "Unity.InputSystem",
+        "Unity.Mathematics",
+        "Unity.Burst",
+        "Unity.Collections",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Editor",
+        "Unity.RenderPipelines.Universal.Editor",
+        "Unity.Pipeline",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}
