@@ -15,3 +15,6 @@
 *.bytes filter=lfs diff=lfs merge=lfs -text
 # What Unity works out from the plan of the island
 Assets/Art/World/Baked/*.asset filter=lfs diff=lfs merge=lfs -text
+
+# Windows reads this letter
+"tools/release/READ ME FIRST.txt" text eol=crlf
