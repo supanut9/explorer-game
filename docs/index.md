@@ -9,6 +9,7 @@ Start here when contributing to this repository.
 - [docs/repo-standards.md](repo-standards.md)
 - [docs/ai-workflow.md](ai-workflow.md)
 - [docs/decision-rules.md](decision-rules.md)
+- [docs/game-book/Stillwind-Game-Book.pdf](game-book/Stillwind-Game-Book.pdf) - the illustrated book for players; how it is made: [game-book/README.md](game-book/README.md)
 - [docs/how-to-change-things.md](how-to-change-things.md) - how to change a sentence, move a house, use a bought model
 - [tools/dev/README.md](../tools/dev/README.md) - how an AI or a script works in Unity without a window
 

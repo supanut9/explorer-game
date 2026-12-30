@@ -87,3 +87,6 @@ crashlytics-build.properties
 
 # left behind by the test runner when a run is stopped
 /Assets/InitTestScene*
+
+# Python
+__pycache__/

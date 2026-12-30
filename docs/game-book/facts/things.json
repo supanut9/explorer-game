@@ -1,0 +1,1397 @@
+[
+  {
+    "group": "Rest",
+    "name": "Bench",
+    "prompt": [
+      "Sit",
+      "Hold: let time pass",
+      "Let time pass"
+    ],
+    "what": "Sit in a free spot. After 1.5 seconds hold Interact to speed up time. Tap Interact, jump or move to stand.",
+    "where": "Stillwater Village, harbour, windmill hill, meadow, lake and river, lighthouse, Cherry Terrace, World's Edge, summit, mountain. Also on the whale’s back.",
+    "count": 23,
+    "journal": "",
+    "source": "Interact/Seat.cs:34, Interact/Seat.cs:209, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Seat.cs:201, Landmarks/SkyWhaleBody.cs:310, Landmarks/SkyWhaleBody.cs:298, Landmarks/SkyWhaleBody.cs:336"
+  },
+  {
+    "group": "Rest",
+    "name": "Log seat",
+    "prompt": [
+      "Sit",
+      "Hold: let time pass",
+      "Let time pass"
+    ],
+    "what": "Sit in a free spot. After 1.5 seconds hold Interact to speed up time. Tap Interact, jump or move to stand.",
+    "where": "pasture, meadow, High Camp, coast, The West Forest, The Tiny Island, mountain",
+    "count": 16,
+    "journal": "",
+    "source": "Interact/Seat.cs:34, Interact/Seat.cs:209, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Interact/Seat.cs:201"
+  },
+  {
+    "group": "Rest",
+    "name": "Stool",
+    "prompt": [
+      "Sit",
+      "Hold: let time pass",
+      "Let time pass"
+    ],
+    "what": "Sit in a free spot. After 1.5 seconds hold Interact to speed up time. Tap Interact, jump or move to stand.",
+    "where": "Stillwater Village, harbour, High Camp, lake and river, The Warm Pool, meadow, paths, Cherry Terrace, coast",
+    "count": 15,
+    "journal": "",
+    "source": "Interact/Seat.cs:34, Interact/Seat.cs:209, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Seat.cs:201"
+  },
+  {
+    "group": "Rest",
+    "name": "Picnic blanket",
+    "prompt": [
+      "Sit",
+      "Hold: let time pass",
+      "Let time pass"
+    ],
+    "what": "Sit in a free spot. After 1.5 seconds hold Interact to speed up time. Tap Interact, jump or move to stand.",
+    "where": "meadow, Cherry Terrace, lake and river",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/Seat.cs:34, Interact/Seat.cs:209, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Interact/Seat.cs:201"
+  },
+  {
+    "group": "Rest",
+    "name": "Pier edge",
+    "prompt": [
+      "Sit",
+      "Hold: let time pass",
+      "Let time pass"
+    ],
+    "what": "Sit in a free spot. After 1.5 seconds hold Interact to speed up time. Tap Interact, jump or move to stand.",
+    "where": "Harbour",
+    "count": 2,
+    "journal": "",
+    "source": "Interact/Seat.cs:34, Interact/Seat.cs:209, ../Editor/Stillwind/WorldBuilder.cs:211, Interact/Seat.cs:201, tools/world/dress_island.py:277"
+  },
+  {
+    "group": "Rest",
+    "name": "Hammock",
+    "prompt": "Lie in the hammock",
+    "what": "Lie back. Stay over 3.5 seconds at night with little rain and less than three quarters cloud for the stars.",
+    "where": "High Camp, coast, The Tiny Island",
+    "count": 4,
+    "journal": "So Many Stars",
+    "source": "Interact/LieSpot.cs:20, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Interact/LieSpot.cs:82"
+  },
+  {
+    "group": "Rest",
+    "name": "Warm pool",
+    "prompt": "Warm your feet",
+    "what": "Sit on the rim and dip your feet.",
+    "where": "The Warm Pool",
+    "count": 1,
+    "journal": "The Warm Pool",
+    "source": "Interact/HotSpring.cs:19, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Fire and light",
+    "name": "Campfire",
+    "prompt": [
+      "Light the fire",
+      "Put the fire out"
+    ],
+    "what": "Hold for 1.1 seconds to light or 0.9 seconds to put out. Stay within 7 m of a burning fire before 05:24 or after 19:48 for the journal.",
+    "where": "High Camp, coast, The Tiny Island",
+    "count": 4,
+    "journal": "Fireside",
+    "source": "Interact/Campfire.cs:25, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Interact/Campfire.cs:187, Core/Wind.cs:67"
+  },
+  {
+    "group": "Fire and light",
+    "name": "Lantern post",
+    "prompt": [
+      "Light the lantern",
+      "Put out the lantern"
+    ],
+    "what": "Light it before 08:00, after 16:00 or in heavy rain. Put it out anytime. Light three by hand less than 25 seconds apart to start a chain between lamps within 18 m.",
+    "where": "Stillwater Village, harbour, High Camp, lake and river, The Tiny Island, mountain",
+    "count": 26,
+    "journal": "",
+    "source": "Interact/Lantern.cs:31, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Lantern.cs:33, Interact/LampLighter.cs:23, Interact/LampLighter.cs:60"
+  },
+  {
+    "group": "Fire and light",
+    "name": "Stone lantern",
+    "prompt": [
+      "Light the lantern",
+      "Put out the lantern"
+    ],
+    "what": "Light it before 08:00, after 16:00 or in heavy rain. Put it out anytime. Light three by hand less than 25 seconds apart to start a chain between lamps within 18 m.",
+    "where": "windmill hill, meadow, paths, lake and river, lighthouse, The West Forest, Cherry Terrace, World's Edge, The Warm Pool, summit, mountain, floating rocks, coast. Also on the whale’s back.",
+    "count": 82,
+    "journal": "",
+    "source": "Interact/Lantern.cs:31, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Interact/Lantern.cs:33, Interact/LampLighter.cs:23, Interact/LampLighter.cs:60, Landmarks/SkyWhaleBody.cs:298, Landmarks/SkyWhaleBody.cs:336"
+  },
+  {
+    "group": "Fire and light",
+    "name": "Brazier",
+    "prompt": [
+      "Light the fire",
+      "Put out the fire"
+    ],
+    "what": "Light the fire at any hour or put it out again.",
+    "where": "The Moss Ruins, mountain",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/Lantern.cs:31, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Fire and light",
+    "name": "Paper lantern",
+    "prompt": "Light a paper lantern",
+    "what": "Light one and watch it float away. If the sky fills up, wait for some to burn out.",
+    "where": "Harbour and lake dock",
+    "count": 2,
+    "journal": "",
+    "source": "Play/SkyLanterns.cs:23, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Food",
+    "name": "Fruit basket",
+    "prompt": "Take an apple",
+    "what": "Take an apple into a free hand. Eat it or carry it to a friend.",
+    "where": "Stillwater Village, High Camp, paths, The West Forest, lake and river",
+    "count": 9,
+    "journal": "",
+    "source": "Interact/FoodBasket.cs:18, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/FoodBasket.cs:29, Interact/FoodBasket.cs:36"
+  },
+  {
+    "group": "Food",
+    "name": "Apple",
+    "prompt": [
+      "Pick up the apple",
+      "Eat the apple",
+      "Let go of [Use] to throw"
+    ],
+    "what": "Interact to eat it or share it whole with a villager or animal. Hold Use and release to throw.",
+    "where": "Baskets, orchard, stalls and apple trees",
+    "count": null,
+    "journal": "",
+    "source": "Interact/Food.cs:14, Interact/Food.cs:45, Interact/HandItem.cs:152, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Food",
+    "name": "Bread",
+    "prompt": [
+      "Pick up the bread",
+      "Eat the bread",
+      "Let go of [Use] to throw"
+    ],
+    "what": "Interact to eat it or share it whole with a villager or animal. Hold Use and release to throw.",
+    "where": "Market stalls and bakery",
+    "count": null,
+    "journal": "",
+    "source": "Interact/Food.cs:14, Interact/Food.cs:45, Interact/HandItem.cs:152, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Food",
+    "name": "Coconut",
+    "prompt": [
+      "Pick up the coconut",
+      "Drink the coconut",
+      "Let go of [Use] to throw"
+    ],
+    "what": "Interact to drink it. Hold Use and release to throw.",
+    "where": "Palm trees",
+    "count": null,
+    "journal": "",
+    "source": "Interact/Food.cs:14, Interact/Food.cs:45, Interact/HandItem.cs:152, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Water",
+    "name": "Well",
+    "prompt": "Turn the handle",
+    "what": "Lower the bucket and bring it up for a drink. Move to crank faster.",
+    "where": "Stillwater Village",
+    "count": 1,
+    "journal": "",
+    "source": "Interact/WellCrank.cs:23, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Water",
+    "name": "Fish food",
+    "prompt": "Feed the fish",
+    "what": "Scatter crumbs and look down at the school. Keep more than five fish close in view for two seconds.",
+    "where": "harbour",
+    "count": 1,
+    "journal": "Silver Fish",
+    "source": "Interact/FishFood.cs:27, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Water",
+    "name": "Flat stone",
+    "prompt": [
+      "Pick up the flat stone",
+      "Hold [Interact] to throw it over the water",
+      "Let go of [Interact] to throw",
+      "Let go of [Use] to throw"
+    ],
+    "what": "Face the water. Hold to build speed and release at a low angle. Try for three skips.",
+    "where": "Lake and sea shores",
+    "count": null,
+    "journal": "Stone Skipping",
+    "source": "Interact/StoneSkipper.cs:25, Interact/SkipStone.cs:21, Interact/SkipStone.cs:141, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Water",
+    "name": "Paper boat",
+    "prompt": [
+      "Fold a paper boat",
+      "Pick up the boat",
+      "Carry the boat to the water",
+      "Set it on the water",
+      "Let go of [Use] to throw"
+    ],
+    "what": "Fold one and carry it to the bank. Set it afloat or throw it. Wake the lake gate for a river trip to the sea.",
+    "where": "Lake gate and watermill",
+    "count": 2,
+    "journal": "",
+    "source": "Play/BoatBox.cs:14, Play/PaperBoat.cs:29, Play/PaperBoat.cs:388, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Water",
+    "name": "Moored sailboat",
+    "prompt": "Push the boat",
+    "what": "Give the hull a push and watch it rock against its mooring.",
+    "where": "harbour",
+    "count": 1,
+    "journal": "",
+    "source": "Interact/Moored.cs:20, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Air and wind",
+    "name": "Wind compass",
+    "prompt": "Spin the arrow",
+    "what": "Spin it to find the nearest sleeping landmark. Each one you wake lights a petal.",
+    "where": "Stillwater Village",
+    "count": 1,
+    "journal": "",
+    "source": "Landmarks/CompassArrow.cs:13, Landmarks/WindCompass.cs:117, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Air and wind",
+    "name": "Pinwheel",
+    "prompt": "Spin it",
+    "what": "Give the blades a faster spin.",
+    "where": "Stillwater Village, windmill hill, meadow, coast, Cherry Terrace, World's Edge, The Tiny Island, mountain, The West Forest. Also on the whale’s back.",
+    "count": 23,
+    "journal": "",
+    "source": "Interact/Pinwheel.cs:15, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Landmarks/SkyWhaleBody.cs:298, Landmarks/SkyWhaleBody.cs:336"
+  },
+  {
+    "group": "Air and wind",
+    "name": "Kite on a string",
+    "prompt": [
+      "Toss the kite up",
+      "Pull the string"
+    ],
+    "what": "Toss it up and pull again while it flies.",
+    "where": "windmill hill, meadow, coast",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/KiteLine.cs:26, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Air and wind",
+    "name": "Swallow kite",
+    "prompt": [
+      "Fly the kite",
+      "[Move] left and right: steer, back: pull"
+    ],
+    "what": "Steer left and right and pull back on the string. Try loops or skim the grass. Pull again after a fall.",
+    "where": "Windmill and beach",
+    "count": 2,
+    "journal": "",
+    "source": "Play/SwallowKite.cs:27, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Air and wind",
+    "name": "Dandelions",
+    "prompt": "Blow the seeds away",
+    "what": "Blow the seeds into the wind. Let the heads fill up again.",
+    "where": "Meadow north of the square and west of the lake",
+    "count": 2,
+    "journal": "",
+    "source": "Play/Dandelions.cs:36, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Play",
+    "name": "Soap bowl and hoop",
+    "prompt": [
+      "Make soap bubbles",
+      "Take the bubble hoop",
+      "Hold [Interact] to blow a big bubble",
+      "Hold [Interact] longer: bigger",
+      "Let go of [Use] to throw"
+    ],
+    "what": "Take the hoop and tap Interact for a burst of bubbles. Hold while standing for one large bubble and release before it bursts. Hold Use and release to toss the hoop.",
+    "where": "Village square",
+    "count": 1,
+    "journal": "",
+    "source": "Play/SoapBowl.cs:16, Play/BubbleHoop.cs:18, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Play/BubbleHoop.cs:128, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Music",
+    "name": "Small bell",
+    "prompt": "Ring the bell",
+    "what": "Ring it and listen as the sound fades.",
+    "where": "harbour, The West Forest, lake and river, mountain",
+    "count": 5,
+    "journal": "",
+    "source": "Interact/Bell.cs:23, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Music",
+    "name": "Buoy",
+    "prompt": "Ring the bell",
+    "what": "Ring it and listen as the sound fades.",
+    "where": "harbour, coast",
+    "count": 4,
+    "journal": "",
+    "source": "Interact/Bell.cs:23, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Music",
+    "name": "Wind chimes",
+    "prompt": "Ring the wind chimes",
+    "what": "Set the hanging pieces swinging and listen.",
+    "where": "harbour, High Camp, Cherry Terrace, World's Edge, The Warm Pool",
+    "count": 7,
+    "journal": "",
+    "source": "Interact/WindChime.cs:24, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Music",
+    "name": "Steel drum",
+    "prompt": "Play the steel drum",
+    "what": "Play keys 1 to 8 or aim and click. On a pad move the left stick, use LB and RB for lower and higher notes or LT for the note in view. Play three notes for the journal.",
+    "where": "Stillwater Village, Cherry Terrace, World's Edge. Also on the whale’s back.",
+    "count": 4,
+    "journal": "Joining In",
+    "source": "Interact/Instrument.cs:40, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Instrument.cs:130, Interact/Instrument.cs:231, Landmarks/SkyWhaleBody.cs:298, Landmarks/SkyWhaleBody.cs:336"
+  },
+  {
+    "group": "Music",
+    "name": "Marimba",
+    "prompt": "Play the marimba",
+    "what": "Play keys 1 to 8 or aim and click. On a pad move the left stick, use LB and RB for lower and higher notes or LT for the note in view. Play three notes for the journal.",
+    "where": "Stillwater Village, The West Forest",
+    "count": 2,
+    "journal": "Joining In",
+    "source": "Interact/Instrument.cs:40, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Instrument.cs:130, Interact/Instrument.cs:231"
+  },
+  {
+    "group": "Play",
+    "name": "Sand castle",
+    "prompt": [
+      "Build a sand castle",
+      "Add one more bucket",
+      "Add a wall",
+      "Add the big tower",
+      "Plant the flag",
+      "Add a shell"
+    ],
+    "what": "Hold for each piece until all nine are built. Walking through the walls, rain and the sea can wear it away. Rebuild the missing parts.",
+    "where": "Long Beach",
+    "count": 1,
+    "journal": "",
+    "source": "Play/SandCastle.cs:34, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Play/SandCastle.cs:193"
+  },
+  {
+    "group": "Play",
+    "name": "Painting easel",
+    "prompt": [
+      "Paint what you see",
+      "Go on painting",
+      "Paint another one"
+    ],
+    "what": "Face a view and stand still as the picture fills in. Resume if interrupted or begin a new picture.",
+    "where": "World's Edge and Cherry Terrace",
+    "count": 2,
+    "journal": "",
+    "source": "Play/PaintingEasel.cs:44, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Play",
+    "name": "Star drawing spot",
+    "prompt": [
+      "Lie down and look up",
+      "Draw in the stars",
+      "[Use] joins stars, left stick looks around",
+      "Hold the left mouse button and draw from star to star"
+    ],
+    "what": "Lie under a dark sky and hold Use to join at least three stars. Go back one star to undo a line, then release to finish. Look at the shape again for its name and notes.",
+    "where": "Beach and High Camp",
+    "count": 2,
+    "journal": "",
+    "source": "Play/StarPictures.cs:44, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, Play/StarPictures.cs:186, Play/StarPictures.cs:319, Play/StarPictures.cs:243, Play/StarPictures.cs:261"
+  },
+  {
+    "group": "Play",
+    "name": "Snowball",
+    "prompt": [
+      "Make a snowball",
+      "Roll it bigger",
+      "Roll the snowball",
+      "Let go of [Use] to throw",
+      "Let it go!"
+    ],
+    "what": "Wait empty-handed on soft snow for over 0.6 seconds, or 2.2 after the discovery. Throw the ball or roll it on snow until it is 1.6 m across. Release it downhill or roll a smaller ball into a larger resting one to make a snowman.",
+    "where": "Snowy mountain",
+    "count": null,
+    "journal": "A Very Large Snowball",
+    "source": "Interact/SnowPatch.cs:16, Interact/SnowInHand.cs:13, Interact/Snowball.cs:261, Interact/SnowPatch.cs:18, Interact/Snowball.cs:330, Interact/HandItem.cs:181, Interact/Snowball.cs:138"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Bucket",
+    "prompt": "Kick the bucket",
+    "what": "Kick it again for more remarks.",
+    "where": "harbour, pasture, lake and river, lighthouse, The Warm Pool, High Camp, meadow, paths, The West Forest, Cherry Terrace",
+    "count": 12,
+    "journal": "",
+    "source": "Interact/Pushable.cs:43, Interact/Barrow.cs:28, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Pumpkin",
+    "prompt": "Roll it",
+    "what": "Give it a push. It rolls down slopes.",
+    "where": "paths",
+    "count": 9,
+    "journal": "",
+    "source": "Interact/Pushable.cs:43, Interact/Barrow.cs:28, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Barrel",
+    "prompt": "Push the barrel",
+    "what": "Give it a push. It rolls down slopes.",
+    "where": "Stillwater Village, harbour, windmill hill, pasture, High Camp, lake and river, lighthouse",
+    "count": 12,
+    "journal": "",
+    "source": "Interact/Pushable.cs:43, Interact/Barrow.cs:28, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Crate",
+    "prompt": "Push the crate",
+    "what": "Give it a shove or walk against it to move it.",
+    "where": "Stillwater Village, harbour, windmill hill, High Camp, lighthouse, The West Forest",
+    "count": 12,
+    "journal": "",
+    "source": "Interact/Pushable.cs:43, Interact/Barrow.cs:28, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Sack",
+    "prompt": "Push the sack",
+    "what": "Give it a shove or walk against it to move it.",
+    "where": "Stillwater Village, windmill hill, lake and river, The West Forest",
+    "count": 7,
+    "journal": "",
+    "source": "Interact/Pushable.cs:43, Interact/Barrow.cs:28, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Cart",
+    "prompt": "Pull the cart",
+    "what": "Take the handles and move to steer. Press Interact or Jump to let go.",
+    "where": "Stillwater Village, windmill hill, lake and river, paths",
+    "count": 5,
+    "journal": "",
+    "source": "Interact/Pushable.cs:43, Interact/Barrow.cs:28, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Barrow.cs:141, Interact/Mount.cs:38"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Wheelbarrow",
+    "prompt": "Push the wheelbarrow",
+    "what": "Take the handles and move to steer. Press Interact or Jump to let go.",
+    "where": "Stillwater Village, windmill hill, The West Forest",
+    "count": 4,
+    "journal": "",
+    "source": "Interact/Pushable.cs:43, Interact/Barrow.cs:28, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Barrow.cs:141, Interact/Mount.cs:38"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Apple tree",
+    "prompt": "Shake the tree",
+    "what": "Apples fall when you shake the trunk. Take the fruit or come back when it grows again.",
+    "where": "Orchard",
+    "count": 21,
+    "journal": "",
+    "source": "World/Scatter.cs:56, Interact/ShakeTree.cs:44, Interact/ShakeTree.cs:93, ../Editor/Stillwind/WorldBuilder.cs:118, World/Scatter.cs:94"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Palm",
+    "prompt": "Shake the tree",
+    "what": "Coconuts fall when you shake the trunk. Take the fruit or come back when it grows again.",
+    "where": "Coast",
+    "count": 94,
+    "journal": "",
+    "source": "World/Scatter.cs:56, Interact/ShakeTree.cs:44, Interact/ShakeTree.cs:93, ../Editor/Stillwind/WorldBuilder.cs:118, World/Scatter.cs:94"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Cherry tree",
+    "prompt": "Shake the tree",
+    "what": "Petals fall when you shake the trunk.",
+    "where": "Cherry Terrace",
+    "count": 75,
+    "journal": "",
+    "source": "World/Scatter.cs:56, Interact/ShakeTree.cs:44, Interact/ShakeTree.cs:93, ../Editor/Stillwind/WorldBuilder.cs:118, World/Scatter.cs:94"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Pine",
+    "prompt": "Shake the tree",
+    "what": "Shake the trunk to bring down snow in snowy places or leaves elsewhere.",
+    "where": "Mountain woods",
+    "count": 475,
+    "journal": "",
+    "source": "World/Scatter.cs:56, Interact/ShakeTree.cs:44, Interact/ShakeTree.cs:93, ../Editor/Stillwind/WorldBuilder.cs:118, World/Scatter.cs:94"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Other trees",
+    "prompt": "Shake the tree",
+    "what": "Leaves fall when you shake the trunk.",
+    "where": "Woods and paths",
+    "count": 665,
+    "journal": "",
+    "source": "World/Scatter.cs:56, Interact/ShakeTree.cs:44, Interact/ShakeTree.cs:93, ../Editor/Stillwind/WorldBuilder.cs:118, World/Scatter.cs:94"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Scarecrow",
+    "prompt": "Shake hands",
+    "what": "Shake its straw hand and watch the hat.",
+    "where": "windmill hill, Stillwater Village, paths",
+    "count": 5,
+    "journal": "",
+    "source": "Interact/Curio.cs:27, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Village life",
+    "name": "Mailbox",
+    "prompt": "Look inside",
+    "what": "Peek inside for letters and postcards.",
+    "where": "Stillwater Village, lighthouse, coast",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/Curio.cs:29, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Beehive",
+    "prompt": "Listen",
+    "what": "Listen again to bring out another bee. A hard knock brings the swarm.",
+    "where": "windmill hill, meadow",
+    "count": 6,
+    "journal": "",
+    "source": "Interact/Curio.cs:31, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Flowers in pots",
+    "prompt": "Smell the flowers",
+    "what": "Smell them for a remark or an occasional sneeze.",
+    "where": "Stillwater Village",
+    "count": 14,
+    "journal": "",
+    "source": "Interact/Curio.cs:33, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Play",
+    "name": "Haystack",
+    "prompt": "Jump in the hay",
+    "what": "Jump onto the straw and watch it scatter.",
+    "where": "windmill hill, pasture, paths",
+    "count": 10,
+    "journal": "",
+    "source": "Interact/Curio.cs:35, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Village life",
+    "name": "Signpost",
+    "prompt": "Read the sign",
+    "what": "Read again to cycle through up to six nearby places with distances and directions.",
+    "where": "Stillwater Village, meadow, paths, High Camp, lake and river, coast",
+    "count": 8,
+    "journal": "",
+    "source": "Interact/Curio.cs:37, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Curio.cs:220"
+  },
+  {
+    "group": "Village life",
+    "name": "Notice board",
+    "prompt": "Read the notices",
+    "what": "Check again for another local tip.",
+    "where": "Stillwater Village",
+    "count": 1,
+    "journal": "",
+    "source": "Interact/Curio.cs:38, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Water",
+    "name": "Bird bath",
+    "prompt": "Splash",
+    "what": "Splash the water and look at the stone bird. Leave and return after a minute to see if it turned.",
+    "where": "Stillwater Village",
+    "count": 1,
+    "journal": "",
+    "source": "Interact/Curio.cs:39, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/CurioParts.cs:217"
+  },
+  {
+    "group": "Play",
+    "name": "Stone pile",
+    "prompt": "Add a stone",
+    "what": "Add one stone at a time. After four the pile may fall. Try to reach seven.",
+    "where": "World's Edge, summit, mountain",
+    "count": 10,
+    "journal": "",
+    "source": "Interact/Curio.cs:41, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Broom",
+    "prompt": "Sweep a bit",
+    "what": "Sweep up a little dust.",
+    "where": "Stillwater Village, meadow, paths",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/Curio.cs:42, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Music",
+    "name": "Crystal",
+    "prompt": "Tap the crystal",
+    "what": "Tap again for the next note and listen for an echo.",
+    "where": "The West Forest, The Moss Ruins, lake and river, mountain",
+    "count": 16,
+    "journal": "",
+    "source": "Interact/Curio.cs:44, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Mushroom to poke",
+    "prompt": "Poke it",
+    "what": "Poke the cap and watch it wobble.",
+    "where": "The West Forest",
+    "count": 4,
+    "journal": "",
+    "source": "Interact/Curio.cs:45, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Water",
+    "name": "Crab trap",
+    "prompt": "Shake the crab trap",
+    "what": "Shake it more than once. A crab may escape and bury itself.",
+    "where": "harbour, coast, lighthouse",
+    "count": 6,
+    "journal": "",
+    "source": "Interact/Curio.cs:47, Interact/Curio.cs:176, Interact/CurioParts.cs:527, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Water",
+    "name": "Fishing nets",
+    "prompt": "Touch the nets",
+    "what": "Touch the hanging nets for a rustle and a remark.",
+    "where": "harbour, coast, lighthouse",
+    "count": 4,
+    "journal": "",
+    "source": "Interact/Curio.cs:49, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Water",
+    "name": "Fishing rod",
+    "prompt": "Check the fishing line",
+    "what": "Check the line for a creak and a comment. Help Tam at the pier to pull in a catch.",
+    "where": "harbour, lake and river",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/Curio.cs:51, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Play",
+    "name": "Paint on a canvas",
+    "prompt": "Add a dab of paint",
+    "what": "Add a spot of colour. Try it while the painter watches.",
+    "where": "High Camp, Cherry Terrace, lake and river",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/Curio.cs:53, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Village life",
+    "name": "Washing line",
+    "prompt": "Feel the washing",
+    "what": "Touch it to make the clothes flap.",
+    "where": "Stillwater Village, High Camp",
+    "count": 2,
+    "journal": "",
+    "source": "Interact/Curio.cs:56, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Food",
+    "name": "Market stall",
+    "prompt": "Take a snack",
+    "what": "With a free hand take bread or an apple. Eat it or give it away and try again for the other snack.",
+    "where": "Stillwater Village",
+    "count": 2,
+    "journal": "",
+    "source": "Interact/Curio.cs:58, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Air and wind",
+    "name": "Spare glider",
+    "prompt": "Touch the glider",
+    "what": "Touch the cloth and hear it flap. Your own glider stays on your back.",
+    "where": "High Camp, The West Forest, mountain",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/Curio.cs:60, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Driftwood",
+    "prompt": "Knock on it",
+    "what": "Knock on the wood and listen.",
+    "where": "harbour, coast",
+    "count": 5,
+    "journal": "",
+    "source": "Interact/Curio.cs:62, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Village life",
+    "name": "Round table",
+    "prompt": "Knock on wood",
+    "what": "Knock for a sound and a passing thought.",
+    "where": "Stillwater Village, paths",
+    "count": 2,
+    "journal": "",
+    "source": "Interact/Curio.cs:64, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215"
+  },
+  {
+    "group": "Rest",
+    "name": "Tent",
+    "prompt": "Look into the tent",
+    "what": "Peek inside for a comment.",
+    "where": "High Camp, The West Forest, coast",
+    "count": 4,
+    "journal": "",
+    "source": "Interact/Curio.cs:65, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Play",
+    "name": "Snowman",
+    "prompt": "Say hello",
+    "what": "Greet one of the three snow figures on the mountain for a short remark.",
+    "where": "mountain",
+    "count": 3,
+    "journal": "",
+    "source": "Interact/Curio.cs:67, Interact/Curio.cs:176, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211, tools/world/dress_island.py:770"
+  },
+  {
+    "group": "Village life",
+    "name": "Fence gate",
+    "prompt": "Open the gate",
+    "what": "Push through before it swings shut.",
+    "where": "pasture, meadow",
+    "count": 2,
+    "journal": "",
+    "source": "Interact/Door.cs:28, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Homes",
+    "name": "Front door",
+    "prompt": [
+      "Knock",
+      "Open the door"
+    ],
+    "what": "Knock once and wait for three taps. Walk in as the door opens. A thrown object hitting the door can count as a knock too.",
+    "where": "Stillwater Village",
+    "count": 6,
+    "journal": "",
+    "source": "Interact/Door.cs:28, ../Editor/Stillwind/PropKinds.cs:12, tools/world/dress_island.py:215, Interact/Door.cs:207"
+  },
+  {
+    "group": "Finds",
+    "name": "Chest",
+    "prompt": [
+      "Open the chest",
+      "Close the chest"
+    ],
+    "what": "Lift the lid and wait for the keepsake. Close it again. Each chest remembers the first find.",
+    "where": "coast, The Moss Ruins, floating rocks, The Tiny Island, The West Forest",
+    "count": 6,
+    "journal": "Someone's Treasure",
+    "source": "Interact/Chest.cs:32, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Finds",
+    "name": "Telescope",
+    "prompt": [
+      "Look through",
+      "[Forward] see closer"
+    ],
+    "what": "Turn the view and move forward to zoom in. Move back to see more.",
+    "where": "High Camp, lighthouse, World's Edge, mountain",
+    "count": 4,
+    "journal": "",
+    "source": "Interact/Telescope.cs:46, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Rides",
+    "name": "Rowboat",
+    "prompt": "Row the boat",
+    "what": "Move to row and hold Sprint to go faster. Four strokes earn the page.",
+    "where": "harbour, lake and river, coast",
+    "count": 3,
+    "journal": "Row, Row",
+    "source": "Interact/Rowboat.cs:36, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Rides",
+    "name": "Swing",
+    "prompt": [
+      "Swing",
+      "[Move] swing forward and back",
+      "[Jump] jump off!"
+    ],
+    "what": "Move forward and back in time to build height. Jump on the way up to fly off.",
+    "where": "windmill hill, Cherry Terrace",
+    "count": 2,
+    "journal": "The Hill Swing",
+    "source": "Interact/SwingSeat.cs:21, ../Editor/Stillwind/PropKinds.cs:12, ../Editor/Stillwind/WorldBuilder.cs:211"
+  },
+  {
+    "group": "Rides",
+    "name": "Dolphin fin",
+    "prompt": "Hold on to the fin",
+    "what": "Wait in deep open sea and swim beside the offered fin. Steer, sprint or jump. Interact to let go.",
+    "where": "Open sea",
+    "count": null,
+    "journal": "Dolphins",
+    "source": "Interact/DolphinRide.cs:20, Interact/DolphinRide.cs:90"
+  },
+  {
+    "group": "Rides",
+    "name": "Whale",
+    "prompt": [],
+    "what": "Wake all six places and look up. Wave from open ground once she swims, then walk into the rising wind beside her eye. On her back you can sit, light a lantern or wave for an answer.",
+    "where": "Open sky",
+    "count": null,
+    "journal": "Above the Clouds",
+    "source": "Landmarks/SkyWhale.cs:576, Landmarks/SkyWhale.cs:615, Landmarks/SkyWhaleBody.cs:310, Landmarks/SkyWhale.cs:569, Landmarks/SkyWhale.cs:423"
+  },
+  {
+    "group": "Play",
+    "name": "Bouncing mushrooms",
+    "prompt": [],
+    "what": "Land on a cap and jump in time to bounce higher. At the tree follow three caps into the hollow.",
+    "where": "Forest clearing northwest of the gate and the Heart Tree",
+    "count": 6,
+    "journal": "Mushroom Trampoline",
+    "source": "Landmarks/GiantTree.cs:285, Landmarks/BounceMushroom.cs:114, tools/world/dress_island.py:826"
+  },
+  {
+    "group": "Air and wind",
+    "name": "Windmill lever",
+    "prompt": [
+      "Pull the lever",
+      "Hold [Interact] and keep pulling",
+      "Press [Interact] to let go"
+    ],
+    "what": "Hold beside the door until the brake gives and the sails turn. In tap mode press again to let go.",
+    "where": "West of the village",
+    "count": 1,
+    "journal": "The Old Windmill",
+    "source": "Landmarks/WindmillLever.cs:24, Landmarks/Windmill.cs:8"
+  },
+  {
+    "group": "Music",
+    "name": "Singing stones",
+    "prompt": [
+      "Touch the stone",
+      "Play the stone"
+    ],
+    "what": "Wait for the five notes to finish, then touch the stones in order. After several tries the next one hums. Repeat the song after waking them for another wave of petals.",
+    "where": "Meadow north of the village",
+    "count": 5,
+    "journal": "The Singing Stones",
+    "source": "Landmarks/SingingStone.cs:25, Landmarks/SingingStones.cs:162, Landmarks/SingingStones.cs:281, Landmarks/SingingStones.cs:175, Landmarks/SingingStones.cs:37"
+  },
+  {
+    "group": "Water",
+    "name": "Lake gate wheel",
+    "prompt": [
+      "Push the big wheel",
+      "Push the big wheel again",
+      "[Move] walk to push the wheel",
+      "[Move] keep walking"
+    ],
+    "what": "Take a bar and walk forward until the gate opens. If you stop, take hold again.",
+    "where": "South end of the lake",
+    "count": 1,
+    "journal": "The Lake Gate",
+    "source": "Landmarks/CapstanBar.cs:21, Landmarks/CapstanBar.cs:164"
+  },
+  {
+    "group": "Finds",
+    "name": "Lost lights",
+    "prompt": [
+      "Touch the light",
+      "Reach into the log"
+    ],
+    "what": "Find one southeast of the tree, one in a hollow log northwest and one northeast. Follow the fleeing light until it tires. Touch each and lead it within 15 m of the tree.",
+    "where": "West Forest",
+    "count": 3,
+    "journal": "The Heart Tree",
+    "source": "Landmarks/Wisp.cs:34, Landmarks/GiantTree.cs:257, Landmarks/Wisp.cs:288"
+  },
+  {
+    "group": "Garden and wood",
+    "name": "Heart seed",
+    "prompt": [
+      "Touch the seed",
+      "Feel the heart beat"
+    ],
+    "what": "Touch it for a pulse and a clue to the lights. After the tree wakes, touch again for petals.",
+    "where": "Heart Tree",
+    "count": 1,
+    "journal": "The Heart Tree",
+    "source": "Landmarks/HeartSeed.cs:14, Landmarks/GiantTree.cs:408"
+  },
+  {
+    "group": "Fire and light",
+    "name": "Lamp wheel",
+    "prompt": [
+      "Turn the lamp wheel",
+      "Turn it further",
+      "Hold [Interact] and keep turning",
+      "Press [Interact] to let go"
+    ],
+    "what": "Climb the tower and hold to turn the wheel until the beam shines. Resume if you let go early.",
+    "where": "East Lighthouse",
+    "count": 1,
+    "journal": "The East Lighthouse",
+    "source": "Landmarks/LampWheel.cs:20, Landmarks/Lighthouse.cs:7"
+  },
+  {
+    "group": "Music",
+    "name": "Summit bell",
+    "prompt": [
+      "Pull the log back",
+      "Ring the bell",
+      "Hold [Interact] and keep pulling",
+      "Pull more, or let go of [Interact]",
+      "Let go of [Interact] now!",
+      "Press [Interact] to let go",
+      "Press [Interact] now!"
+    ],
+    "what": "Pull the log back and release at the signal, or tap again to release. A strong ring wakes the rising air. Ring again to call the whale once she wakes.",
+    "where": "Mountain top",
+    "count": 1,
+    "journal": "The Summit Bell",
+    "source": "Landmarks/BellStriker.cs:23, Landmarks/SummitBell.cs:10, Landmarks/SummitBell.cs:167, Landmarks/SkyWhale.cs:233"
+  },
+  {
+    "group": "Homes",
+    "name": "Rocking chair",
+    "prompt": "Sit in the rocking chair",
+    "what": "When free, sit and lean forward and back to rock.",
+    "where": "Wren's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Homes",
+    "name": "Tall clock",
+    "prompt": "Turn the hands",
+    "what": "Hold to speed up the passing hours.",
+    "where": "Wren's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Homes",
+    "name": "Cup",
+    "prompt": [
+      "Take the tea",
+      "Take the cup",
+      "Sip the tea",
+      "Put the cup down",
+      "Let go of [Use] to throw"
+    ],
+    "what": "Take the cup to the hot kettle. Sip when full or put the empty cup down.",
+    "where": "Wren's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Homes",
+    "name": "Hearth",
+    "prompt": [
+      "Pour some tea",
+      "Quiet the kettle",
+      "Put a log on the fire"
+    ],
+    "what": "Add a log and let the kettle heat. Bring the cup to pour tea or quiet the kettle without it.",
+    "where": "Wren's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Homes",
+    "name": "Ball of wool",
+    "prompt": [
+      "Wind up the wool",
+      "Roll the ball of wool"
+    ],
+    "what": "Roll it across the floor. Let it stop and wind the trail back up.",
+    "where": "Wren's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Homes",
+    "name": "Scarf",
+    "prompt": "Lift the scarf",
+    "what": "Lift it after the whale wakes and she wears it. Go outside and keep her scarf in clear view for over 1.2 seconds for the journal.",
+    "where": "Wren's house",
+    "count": null,
+    "journal": "It Fits",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Homes",
+    "name": "Whale book",
+    "prompt": [
+      "Read about the whale",
+      "Turn the page",
+      "Put the book back"
+    ],
+    "what": "Read the illustrated pages in order and put the book back.",
+    "where": "Wren's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/WrenThings.cs:24, Homes/WrenThings.cs:109, Homes/WrenThings.cs:216, Homes/WrenThings.cs:392, Homes/WrenThings.cs:580, Homes/WrenThings.cs:708, Homes/WhaleBook.cs:47, UI/HintLine.cs:344, Landmarks/SkyWhale.cs:192, Interact/HandItem.cs:181"
+  },
+  {
+    "group": "Homes",
+    "name": "Paper whales",
+    "prompt": "Blow on the paper whales",
+    "what": "Blow to set them moving.",
+    "where": "Pip's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:328, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/PipThings.cs:18, Homes/PipThings.cs:100, Homes/PipThings.cs:295, Homes/PipThings.cs:407, Homes/PipThings.cs:477"
+  },
+  {
+    "group": "Homes",
+    "name": "Marble run",
+    "prompt": [
+      "Ride along",
+      "Let the marble run"
+    ],
+    "what": "Release the marble. Use again while it rolls to follow it with the camera.",
+    "where": "Pip's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:328, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/PipThings.cs:18, Homes/PipThings.cs:100, Homes/PipThings.cs:295, Homes/PipThings.cs:407, Homes/PipThings.cs:477"
+  },
+  {
+    "group": "Homes",
+    "name": "Springy bed",
+    "prompt": "Hop on the bed",
+    "what": "Hop and press Jump as you land to go higher.",
+    "where": "Pip's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:328, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/PipThings.cs:18, Homes/PipThings.cs:100, Homes/PipThings.cs:295, Homes/PipThings.cs:407, Homes/PipThings.cs:477"
+  },
+  {
+    "group": "Homes",
+    "name": "Top",
+    "prompt": [
+      "Give it another turn",
+      "Spin the top"
+    ],
+    "what": "Spin it and tap again while it turns to speed it up.",
+    "where": "Pip's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:328, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/PipThings.cs:18, Homes/PipThings.cs:100, Homes/PipThings.cs:295, Homes/PipThings.cs:407, Homes/PipThings.cs:477"
+  },
+  {
+    "group": "Homes",
+    "name": "Slate",
+    "prompt": "Look at the slate",
+    "what": "Read your score. There is room for 40 marks.",
+    "where": "Pip's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:328, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/PipThings.cs:18, Homes/PipThings.cs:100, Homes/PipThings.cs:295, Homes/PipThings.cs:407, Homes/PipThings.cs:477"
+  },
+  {
+    "group": "Homes",
+    "name": "Oven",
+    "prompt": [
+      "Open the oven",
+      "Take your loaf",
+      "Take a loaf",
+      "Close the oven"
+    ],
+    "what": "Open it, take bread or collect your own loaf after 16 seconds of baking. Close the empty oven.",
+    "where": "Bram's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:612, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/BramThings.cs:27, Homes/BramThings.cs:210, Homes/BramThings.cs:284, Homes/BramThings.cs:354"
+  },
+  {
+    "group": "Homes",
+    "name": "Dough",
+    "prompt": [
+      "Put it in the oven",
+      "Knead the dough"
+    ],
+    "what": "Knead five times and put the dough into the free oven.",
+    "where": "Bram's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:612, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/BramThings.cs:27, Homes/BramThings.cs:210, Homes/BramThings.cs:284, Homes/BramThings.cs:354"
+  },
+  {
+    "group": "Homes",
+    "name": "Ladles",
+    "prompt": "Run a hand along the ladles",
+    "what": "Brush the row to set them swinging and ringing.",
+    "where": "Bram's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:612, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/BramThings.cs:27, Homes/BramThings.cs:210, Homes/BramThings.cs:284, Homes/BramThings.cs:354"
+  },
+  {
+    "group": "Homes",
+    "name": "Flour sack",
+    "prompt": "Pat the flour sack",
+    "what": "Pat the sack for a puff of flour.",
+    "where": "Bram's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:612, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/BramThings.cs:27, Homes/BramThings.cs:210, Homes/BramThings.cs:284, Homes/BramThings.cs:354"
+  },
+  {
+    "group": "Homes",
+    "name": "Bed",
+    "prompt": [
+      "Lie down",
+      "Sleep until evening",
+      "Sleep until morning"
+    ],
+    "what": "Lie down and interact again. From 05:30 to before 16:30 you wake at 18:12. Otherwise you wake at 06:54 in clear weather.",
+    "where": "Your house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/YourThings.cs:19, Homes/YourThings.cs:160, Homes/YourThings.cs:708, Homes/YourThings.cs:817, Homes/YourThings.cs:985, Homes/YourThings.cs:999, Sky/WeatherDirector.cs:111, Homes/YourThings.cs:73"
+  },
+  {
+    "group": "Homes",
+    "name": "Model island",
+    "prompt": [
+      "Look at the island",
+      "Blow on the tiny windmill",
+      "Touch the sleeping windmill",
+      "Run a finger round the tiny stones",
+      "Touch the sleeping stones",
+      "Dip a finger into the tiny lake",
+      "Touch the sleeping gate",
+      "Shake the tiny Heart Tree",
+      "Touch the sleeping tree",
+      "Flick the tiny lighthouse",
+      "Touch the sleeping lighthouse",
+      "Ring the tiny summit bell",
+      "Touch the sleeping bell",
+      "Tap on your own roof",
+      "Stroke the tiny whale"
+    ],
+    "what": "Look at a place and touch it. Awake landmarks answer from far away. Find the tiny whale once she wakes.",
+    "where": "Your house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/YourThings.cs:19, Homes/YourThings.cs:160, Homes/YourThings.cs:708, Homes/YourThings.cs:817, Homes/YourThings.cs:985, Homes/YourThings.cs:999, Sky/WeatherDirector.cs:111, Homes/YourThings.cs:73"
+  },
+  {
+    "group": "Homes",
+    "name": "Music boxes",
+    "prompt": [
+      "Wind up the little windmill",
+      "Wind up the little stones",
+      "Wind up the little lake gate",
+      "Wind up the little Heart Tree",
+      "Wind up the little lighthouse",
+      "Wind up the little bell",
+      "Wind up the little whale",
+      "Stop the music box"
+    ],
+    "what": "Wake the matching landmark or whale to get its tune. Wind it up and tap again to stop.",
+    "where": "Your house",
+    "count": 7,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/YourThings.cs:19, Homes/YourThings.cs:160, Homes/YourThings.cs:708, Homes/YourThings.cs:817, Homes/YourThings.cs:985, Homes/YourThings.cs:999, Sky/WeatherDirector.cs:111, Homes/YourThings.cs:73"
+  },
+  {
+    "group": "Homes",
+    "name": "Picture frame",
+    "prompt": [
+      "Look at the empty frame",
+      "Straighten the picture",
+      "Another picture"
+    ],
+    "what": "Take photos first. Straighten one picture or switch between several.",
+    "where": "Your house",
+    "count": 6,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/YourThings.cs:19, Homes/YourThings.cs:160, Homes/YourThings.cs:708, Homes/YourThings.cs:817, Homes/YourThings.cs:985, Homes/YourThings.cs:999, Sky/WeatherDirector.cs:111, Homes/YourThings.cs:73"
+  },
+  {
+    "group": "Homes",
+    "name": "Barometer",
+    "prompt": "Tap the barometer",
+    "what": "Tap to cycle through clouds, rain and clear sky. Wait 1.6 seconds for the choice to take effect. After the bell wakes, the sky stays clear for the first northern lights after 19:54 or before 04:36.",
+    "where": "Your house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:195, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/YourThings.cs:19, Homes/YourThings.cs:160, Homes/YourThings.cs:708, Homes/YourThings.cs:817, Homes/YourThings.cs:985, Homes/YourThings.cs:999, Sky/WeatherDirector.cs:111, Homes/YourThings.cs:73"
+  },
+  {
+    "group": "Homes",
+    "name": "Gramophone",
+    "prompt": [
+      "Lift the needle",
+      "Wind up the gramophone"
+    ],
+    "what": "Wind it to play the island tune. Lift the needle to stop.",
+    "where": "Juno's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/JunoThings.cs:23, Homes/JunoThings.cs:131, Homes/JunoThings.cs:174, Interact/Instrument.cs:40"
+  },
+  {
+    "group": "Homes",
+    "name": "Metronome",
+    "prompt": [
+      "Stop the metronome",
+      "Start the metronome"
+    ],
+    "what": "Start a steady beat or stop it.",
+    "where": "Juno's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/JunoThings.cs:23, Homes/JunoThings.cs:131, Homes/JunoThings.cs:174, Interact/Instrument.cs:40"
+  },
+  {
+    "group": "Homes",
+    "name": "Wall lute",
+    "prompt": "Strum the lute",
+    "what": "Brush the strings for a chord.",
+    "where": "Juno's house",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/JunoThings.cs:23, Homes/JunoThings.cs:131, Homes/JunoThings.cs:174, Interact/Instrument.cs:40"
+  },
+  {
+    "group": "Homes",
+    "name": "Little piano",
+    "prompt": "Play the little piano",
+    "what": "Play keys 1 to 8 or aim and click. On a pad move the left stick, use LB and RB for lower and higher notes or LT for the note in view. Play three notes for the journal.",
+    "where": "Juno's house",
+    "count": null,
+    "journal": "Joining In",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/JunoThings.cs:23, Homes/JunoThings.cs:131, Homes/JunoThings.cs:174, Interact/Instrument.cs:40, Interact/Instrument.cs:130, Interact/Instrument.cs:231"
+  },
+  {
+    "group": "Homes",
+    "name": "Coloured glass",
+    "prompt": "Touch the glass",
+    "what": "Touch it and watch the light move.",
+    "where": "Studio of Ines",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/InesThings.cs:23, Homes/InesThings.cs:114, Homes/InesThings.cs:176, Homes/InesThings.cs:301"
+  },
+  {
+    "group": "Homes",
+    "name": "Canvases",
+    "prompt": [
+      "Look through the canvases",
+      "The next picture",
+      "Lean them back"
+    ],
+    "what": "Turn through the stack and lean the pictures back.",
+    "where": "Studio of Ines",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/InesThings.cs:23, Homes/InesThings.cs:114, Homes/InesThings.cs:176, Homes/InesThings.cs:301"
+  },
+  {
+    "group": "Homes",
+    "name": "Paint puddles",
+    "prompt": [],
+    "what": "Walk through a puddle without pressing a button. Your feet leave coloured prints.",
+    "where": "Studio of Ines",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/InesThings.cs:23, Homes/InesThings.cs:114, Homes/InesThings.cs:176, Homes/InesThings.cs:301"
+  },
+  {
+    "group": "Homes",
+    "name": "Big picture",
+    "prompt": [
+      "Paint the sky",
+      "Paint the water",
+      "Paint the boat",
+      "Paint the sails",
+      "Paint whoever is in it",
+      "Paint the scarf",
+      "Look at the picture"
+    ],
+    "what": "Fill the bare corner in six steps. Come back to see the finished picture.",
+    "where": "Studio of Ines",
+    "count": null,
+    "journal": "",
+    "source": "tools/world/dress_island.py:215, tools/art/blender/buildings.py:523, Interact/Door.cs:207, Homes/HomeFurnish.cs:42, People/VillagerBook.cs:198, Homes/HomeWays.cs:16, Homes/InesThings.cs:23, Homes/InesThings.cs:114, Homes/InesThings.cs:176, Homes/InesThings.cs:301, Homes/InesThings.cs:256"
+  },
+  {
+    "group": "Play",
+    "name": "Little red toadstool",
+    "prompt": [],
+    "what": "Land on a small red cap to hop up. Hold Jump for a stronger bounce on repeat landings.",
+    "where": "Forest floor",
+    "count": 95,
+    "journal": "",
+    "source": "World/Scatter.cs:103, World/Toadstools.cs:58, World/Toadstools.cs:76, ../Editor/Stillwind/WorldBuilder.cs:118"
+  },
+  {
+    "group": "Village life",
+    "name": "Pier ladder",
+    "prompt": [],
+    "what": "Keep swimming into the ladder to climb out when there is room above.",
+    "where": "Harbour and lake dock",
+    "count": 2,
+    "journal": "",
+    "source": "../Editor/Stillwind/PropKinds.cs:17, World/Ladder.cs:5, Player/PlayerMotorSwim.cs:84"
+  }
+]

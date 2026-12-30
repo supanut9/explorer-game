@@ -1,0 +1,142 @@
+{
+  "day": {
+    "real_minutes": 25,
+    "start": "Day 1, 09:12. An hour takes 62.5 seconds. Midnight starts the next day.",
+    "journal": {
+      "00:00": "in the middle of the night",
+      "04:48": "just before sunrise",
+      "06:12": "early morning",
+      "08:30": "late morning",
+      "11:18": "around noon",
+      "13:12": "afternoon",
+      "16:48": "late afternoon",
+      "18:24": "at sunset",
+      "20:00": "evening",
+      "22:30": "late at night"
+    },
+    "changes": "The light changes hands at about 05:14 and 19:46. Sunrise is about 05:53 and sunset 19:07 on an open horizon. The sun is highest at 12:30. Daylight builds from 05:12 to 07:24 and fades from 18:12 to 20:12. Golden light peaks at 06:36 and 18:36. Watch for low rays among trees. Fires and lying spots count night after 19:48 and before 05:24.",
+    "source": "Core/Wind.cs:56-69; UI/UiWords.cs:12-27; Sky/SkySystem.cs:33,98-118,152-157,177-182; Sky/SkyPalette.cs:13; Sky/AirParticles.cs:128-130"
+  },
+  "weather": [
+    {
+      "name": "Clear",
+      "seconds": "100–200",
+      "when": "Possible from the start",
+      "changes": "About 17% cloud. Good for sun, stars and northern lights.",
+      "source": "Sky/WeatherCycle.cs:21,46-47,63-79,85-104; Sky/WeatherDirector.cs:83-99; Audio/AmbienceDirector.cs:145; Interact/Campfire.cs:155"
+    },
+    {
+      "name": "Fair",
+      "seconds": "110–240",
+      "when": "First 60 seconds of a fresh weather cycle, then a frequent return",
+      "changes": "Around 38% cloud and no rain.",
+      "source": "Sky/WeatherCycle.cs:22,46-47,63-79,85-104; Sky/WeatherDirector.cs:83-99; Audio/AmbienceDirector.cs:145; Interact/Campfire.cs:155"
+    },
+    {
+      "name": "Cloudy",
+      "seconds": "60–130",
+      "when": "From one awake place, after clear or fair skies",
+      "changes": "Roughly 64% cloud, slight haze and stronger wind. There may be mountain flakes.",
+      "source": "Sky/WeatherCycle.cs:23,46-47,63-79,85-104; Sky/WeatherDirector.cs:83-99; Audio/AmbienceDirector.cs:145; Interact/Campfire.cs:155"
+    },
+    {
+      "name": "Light rain",
+      "seconds": "50–100",
+      "when": "Two awake places, after fair or cloudy skies",
+      "changes": "Cloud builds towards 80% before rain. Ground darkens, birds grow quiet and fires burn lower.",
+      "source": "Sky/WeatherCycle.cs:24,46-47,63-79,85-104; Sky/WeatherDirector.cs:83-99; Audio/AmbienceDirector.cs:145; Interact/Campfire.cs:155"
+    },
+    {
+      "name": "Shower",
+      "seconds": "40–75",
+      "when": "Three awake places and light rain first, or use the barometer",
+      "changes": "Heavy rain, about 94% cloud, strong wind and thick haze. Watch for snow high up.",
+      "source": "Sky/WeatherCycle.cs:25,46-47,63-79,85-104; Sky/WeatherDirector.cs:83-99; Audio/AmbienceDirector.cs:145; Interact/Campfire.cs:155"
+    },
+    {
+      "name": "Clearing",
+      "seconds": "70–110",
+      "when": "After a natural shower or light rain that stays light",
+      "changes": "Rain stops first. Clouds thin towards 50%. The ground dries faster in sun. A rainbow may form.",
+      "source": "Sky/WeatherCycle.cs:26,46-47,63-79,85-104; Sky/WeatherDirector.cs:83-99; Audio/AmbienceDirector.cs:145; Interact/Campfire.cs:155"
+    },
+    {
+      "name": "Mist",
+      "when": "03:48–08:24, strongest around 05:36–06:24",
+      "changes": "Rain weakens morning mist. A separate veil over the island halves after one awakening and lifts after two.",
+      "source": "Sky/WeatherDirector.cs:68,96-98"
+    },
+    {
+      "name": "Mountain snow",
+      "when": "Within 230 m of the summit, strongest within 170 m. Rain changes into snow between heights of 78 and 92 m.",
+      "changes": "Even thick cloud can bring light flakes. Snow gathers while it falls and slowly melts.",
+      "source": "Sky/WeatherDirector.cs:11,87-94,121"
+    },
+    {
+      "name": "Rainbow",
+      "when": "As cloud breaks, while drops linger for up to two minutes. Sun between 1.5° and 42.5°, best between 6° and 36°.",
+      "changes": "Face away from the sun. Keep two parts of the bright arc clear for 1.4 seconds.",
+      "source": "Sky/WeatherCycle.cs:79; Sky/WeatherDirector.cs:82,100; Sky/SkyWatcher.cs:23,35-47"
+    },
+    {
+      "name": "Timing",
+      "when": "Before two places wake, multiply normal lengths by 1.5. Weather blends gradually. Clouds vary by up to five percentage points.",
+      "changes": "Natural rain is most likely at 07:00–08:36 and 14:00–15:48. New rain is suppressed from 17:00 to 20:12. A long dry spell and more awake places help.",
+      "source": "Sky/WeatherCycle.cs:65-75,86-104"
+    },
+    {
+      "name": "Choosing the weather",
+      "when": "At home choose “Tap the barometer”. Tap through sun, clouds and rain. Stop for 1.6 seconds.",
+      "changes": "Even early on, choose 200 seconds of clear or cloudy weather or 110 seconds of shower. The change takes about 7 seconds. The first aurora can keep the sky clear.",
+      "source": "Homes/YourThings.cs:984-1041"
+    },
+    {
+      "name": "Clearing the sky",
+      "when": "A strong Summit Bell strike in unsettled weather, waking the bell, settling on the star quilt at night, a full sleep or waking the whale.",
+      "changes": "Expect clear weather for 150 seconds from the bell, 180 from the quilt, 240 from sleep or 600 from the whale. Another change can replace it.",
+      "source": "Sky/WeatherDirector.cs:26,49-55; Landmarks/SummitBell.cs:216; Play/StarPictures.cs:184; Homes/YourThings.cs:79; Landmarks/SkyWhale.cs:449"
+    }
+  ],
+  "night": {
+    "stars": "The sky darkens as the sun sinks from 1° to 12° below the horizon. Stars turn 7.5° an hour. Lie on a star quilt on a dark night and hold the left mouse button to join them.",
+    "moon": "Highest at 00:30. Watch the moon go from broad to a slim crescent and back over eight nights.",
+    "shooting_stars": "Once the sky is more than 60% dark, look 28° to 62° up in any direction. A streak lasts 0.95 seconds. The first timer starts at 9 seconds and counts down even by day. Later waits are 12–45 seconds.",
+    "aurora": "Wake The Summit Bell. Look north about 28° up for 2 seconds. Below 42% cloud the lights are strongest. By 68% cloud they fade out. The first display keeps skies clear after 19:54 and before 04:36 until a night has given over 90 seconds of bright lights and daylight returns. Later nights vary.",
+    "fireflies": "On dry dark nights stay close to the ground, within about 80 m of the Heart Tree or 82 m of the lake centre. Wait over 4 seconds in a thick group. The awake tree has its own gathering within 26 m.",
+    "source": "Sky/SkySystem.cs:33,51,182,208-215,228-251; Sky/WeatherDirector.cs:103-118; Sky/AirParticles.cs:72,98-108,122; Sky/SkyWatcher.cs:24,50; Play/StarPictures.cs:183-186; Landmarks/GiantTree.cs:478-481"
+  },
+  "time_travel": [
+    {
+      "name": "Sit",
+      "how": "Sit on a bench, stool or log, including by a campfire. After 1.5 seconds hold Interact longer than 0.35 seconds. Time speeds up to half an extra hour per second. Release to slow down. Tap or jump to stand. Lighting the fire alone leaves time at its usual speed.",
+      "source": "Interact/Seat.cs:14,75,200-227; Interact/Campfire.cs:127-155"
+    },
+    {
+      "name": "Other seats",
+      "how": "The same hold works while warming your feet, in Wren’s rocking chair, on a beached boat seat and on the whale’s bench.",
+      "source": "Interact/HotSpring.cs:7; Homes/WrenThings.cs:8; Interact/Rowboat.cs:86-92; Landmarks/SkyWhaleBody.cs:310"
+    },
+    {
+      "name": "Wren’s clock",
+      "how": "Hold “Turn the hands” to speed time like a bench. Release to slow down.",
+      "source": "Homes/HomeFurnish.cs:43-45; Homes/WrenThings.cs:109-145"
+    },
+    {
+      "name": "Your bed",
+      "how": "Choose “Lie down”, settle and press Interact. From 05:30 to just before 16:30, “Sleep until evening” goes to 18:12. Otherwise “Sleep until morning” goes forward to 06:54 and clears the sky.",
+      "source": "Homes/YourThings.cs:45-85"
+    },
+    {
+      "name": "The whale",
+      "how": "If she wakes before 06:36 or after 18:24, time travels forward to 07:06 over 6 seconds.",
+      "source": "Landmarks/SkyWhale.cs:450"
+    },
+    {
+      "name": "Waiting and photos",
+      "how": "Time passes in play and films. The journal and pause menu hold it still. Photo mode lets you try a different hour and gives the old one back when you leave.",
+      "source": "Sky/SkySystem.cs:111-120; UI/PhotoMode.cs:131,255,443"
+    }
+  ],
+  "wind": "The wind blows inland, 30° west of north. Its base strength starts at 22% and gains 13 percentage points per awakening. Storms and the whale add gusts. Watch grass, cloth, sails, drifting seeds, bubbles, lanterns, paper boats and kites. It carries the glider sideways and turns it back at the edge. After the bell, glide into bright rising threads by cliffs and release movement to circle up.",
+  "source": "Core/Wind.cs:8-34; Landmarks/WakeZones.cs:11,87-93; Player/PlayerMotorGlide.cs:94,145; Play/Dandelions.cs:268; Play/SwallowKite.cs:208; Play/SoapBubbles.cs:162; Play/LanternSky.cs:164; Play/PaperBoat.cs:363; Landmarks/Updrafts.cs:104; UI/HintLine.cs:93"
+}

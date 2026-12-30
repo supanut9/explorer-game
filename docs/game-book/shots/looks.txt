@@ -1,0 +1,13 @@
+run UiSetup.Late 0,1,2,3,4 false - true 10
+at 0 -60 0 15.5 Fair 2
+look 0
+cam look_natural 150 5 2.2 1.2 55 900 765
+look 1
+cam look_golden 150 5 2.2 1.2 55 900 765
+look 2
+cam look_watercolour 150 5 2.2 1.2 55 900 765
+look 3
+cam look_moonlight 150 5 2.2 1.2 55 900 765
+look 4
+cam look_oldfilm 150 5 2.2 1.2 55 900 765
+look -1

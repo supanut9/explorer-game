@@ -1,0 +1,58 @@
+# ---- single things, used by the explorer
+run UiSetup.Late 0,1,2,3,4 false - true 10
+wait 2
+at -91.95 -189.35 343 10 Clear 2
+run Bot.Interact
+wait 3
+cam t_bench_0 25 3.6 1.5 0.8 44 900 675
+cam t_bench_1 160 3.6 1.7 0.9 50 900 675
+at 82.4 281.2 195 10 Clear 2
+run Bot.Interact
+wait 3
+cam t_log_seat_0 25 3.6 1.5 0.7 44 900 675
+cam t_log_seat_1 60 3.6 1.5 0.7 44 900 675
+at 13.05 78.1 352 10 Clear 2
+run Bot.Interact
+wait 3
+cam t_stool_0 25 3.6 1.4 0.7 44 900 675
+cam t_stool_1 -40 3.6 1.4 0.7 44 900 675
+at 51.6 16.9 20 10 Clear 2
+run Bot.Interact
+wait 3
+cam t_picnic_blanket_0 25 3.6 1.6 0.5 46 900 675
+cam t_picnic_blanket_1 -40 3.6 1.6 0.5 46 900 675
+at 4.5 -268.1 180 10 Clear 2
+run Bot.Interact
+wait 3
+cam t_pier_edge_0 40 3.8 1.2 0.4 48 900 675
+cam t_pier_edge_1 -50 3.8 1.2 0.4 48 900 675
+at 4.2 -267.8 214 10 Clear 2
+run Bot.Interact
+wait 0.5
+cam t_small_bell_0 90 3 1.2 1.0 44 900 675
+cam t_small_bell_1 -90 3 1.2 1.0 44 900 675
+at 6 -262 180 10 Clear 2
+abs t_pier_ladder_0 9.5 -271.5 2 6 -267.6 1.2 46 900 675
+abs t_pier_ladder_1 3.5 -272 1.6 6 -267.6 1.2 46 900 675
+at 0.5 67.7 0 19.9 Clear 2
+run Bot.Interact
+wait 3
+cam t_stone_lantern_0 60 3 1.2 0.6 44 900 675
+cam t_stone_lantern_1 -60 3 1.2 0.6 44 900 675
+at -9.8 -217.4 135 20.3 Clear 2
+run Bot.Interact
+wait 4
+cam t_lantern_post_0 60 4.2 1.4 1.4 48 900 675
+cam t_lantern_post_1 -60 4.2 1.4 1.4 48 900 675
+abs a_moth_0 -8.2 -217.0 2.6 -9.1 -218.1 2.6 36 900 675
+abs a_moth_1 -10.6 -217.2 2.5 -9.1 -218.1 2.7 40 900 675
+at 138 -210 60 10.4 Clear 2
+abs t_palm 134 -198 2 128.6 -200.6 3.4 60 900 675
+abs t_coconut 126 -203 1.6 129.4 -200.0 4.4 44 900 675
+at -138 2 -60 8.5 Clear 3
+beast animals_hero Deer 90 7 2000 1029 1 8
+at 0 -300 0 10 Clear 4
+abs island_hero_0 -330 -330 70 0 0 20 46 2000 1029
+abs island_hero_1 -120 -420 60 20 0 30 46 2000 1029
+abs island_hero_2 340 -330 80 0 0 20 46 2000 1029
+abs island_hero_3 40 -430 40 10 0 40 46 2000 1029

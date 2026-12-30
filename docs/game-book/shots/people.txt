@@ -1,0 +1,80 @@
+# ---- the seven neighbours
+run UiSetup.Late 0,1,2 false - true 10
+wait 2
+run Bot.Weather Clear
+run Bot.Meet elder 4
+wait 3
+folk p_wren elder 2.1 5 800 940
+run Bot.Meet fisher 4
+wait 3
+folk p_tam fisher 2.1 5 800 940
+run Bot.Meet painter 4
+wait 3
+folk p_ines painter 2.1 5 800 940
+run Bot.Meet miller 4
+wait 3
+folk p_bram miller 2.1 5 800 940
+run Bot.Meet keeper 4
+wait 3
+folk p_sol keeper 2.1 5 800 940
+run Bot.Meet musician 4
+wait 3
+folk p_juno musician 2.1 5 800 940
+run Bot.Meet kid 4
+wait 3
+folk p_pip kid 1.9 5 800 940
+run Bot.Meet elder 1.9
+wait 2.5
+cam people_hero_0 90 4.2 1.4 0.9 50 2000 1029
+cam people_hero_1 -90 4.2 1.4 0.9 50 2000 1029
+cam people_hero_2 150 3.4 1.7 0.9 55 2000 1029
+run Bot.Meet musician 2.2
+wait 2.5
+cam people_hero_3 90 4.6 1.4 0.9 50 2000 1029
+cam people_hero_4 -90 4.6 1.4 0.9 50 2000 1029
+cam people_hero_5 150 3.6 1.7 0.9 55 2000 1029
+# ---- the six houses from outside, and the village by day and night
+run UiSetup.Late 0,1,2,3,4 false - true 10
+wait 2
+at 0 -198 0 10.5 Clear 3
+side h_juno_out_0 -14 -176 2.4 13 3 48 900 810 195
+side h_juno_out_1 -14 -176 2.4 13 3 48 900 810 145
+side h_wren_out_0 10 -174 2.4 13 3 48 900 810 210
+side h_wren_out_1 10 -174 2.4 13 3 48 900 810 160
+side h_pip_out_0 33 -186 2.4 13 3 48 900 810 255
+side h_pip_out_1 33 -186 2.4 13 3 48 900 810 205
+side h_home_out_0 -38 -186 2.4 13 3 48 900 810 155
+side h_home_out_1 -38 -186 2.4 13 3 48 900 810 105
+side h_bram_out_0 -46 -210 2.4 13 3 48 900 810 115
+side h_bram_out_1 -46 -210 2.4 13 3 48 900 810 65
+side h_ines_out_0 46 -211 2.4 13 3 48 900 810 295
+side h_ines_out_1 46 -211 2.4 13 3 48 900 810 245
+abs homes_hero_0 0 -200 2.4 -8 -170 4 60 2000 1029
+abs homes_hero_1 0 -205 5 0 -170 3 62 2000 1029
+abs homes_hero_2 -30 -196 4 14 -176 3 55 2000 1029
+at 0 -190 0 20.6 Clear 3
+abs homes_night 0 -205 5 0 -170 3 60 1300 812
+abs people_evening_0 0 -200 2.4 -8 -170 4 60 1800 900
+abs people_evening_1 -30 -196 4 14 -176 3 55 1800 900
+# ---- ways to move
+at 20 -40 200 10 Clear 2
+go 1.4 sprint
+cam move_run_0 40 4 1.2 0.9 42 900 675
+cam move_run_1 120 4 1.2 0.9 42 900 675
+run Bot.Jump 10
+wait 0.3
+cam move_jump_0 60 4.6 0.9 1.0 46 900 675
+cam move_jump_1 -60 4.6 0.9 1.0 46 900 675
+stop
+at 48 12 40 10 Clear 2
+run Bot.Stick 0 0.3
+wait 1.4
+cam move_soft_0 40 3.6 1.1 0.8 42 900 675
+cam move_soft_1 100 3.6 1.1 0.8 42 900 675
+cam move_soft_2 160 3.6 1.4 0.8 42 900 675
+stop
+at 24 -290 150 10 Clear 2
+go 2.4
+cam move_swim_0 50 4 1.6 0.2 42 900 675
+cam move_swim_1 120 4 1.6 0.2 42 900 675
+stop

@@ -1,0 +1,64 @@
+# ---- swarms
+run UiSetup.Late 0,1,2,3,4 false - true 10
+wait 2
+at 20 -4 40 10 Clear 3
+crowd a_butterfly _butterflies _fliers 0.8 14 8 900 675
+at 109 34 90 10 Clear 3
+crowd a_dragonfly _dragonflies _fliers 0.9 14 8 900 675
+at 6 -266 180 10 Clear 5
+crowd a_fish _fish _kinds 2.4 45 8 900 675
+at 60 -100 0 10 Clear 3
+crowd a_distant_birds _far _birds 14 -8 6 900 675
+at 18 -336 180 11 Clear 6
+crowd a_manta_ray _mantas _rays 8 60 8 900 675
+at 48 14 40 9 Clear 6
+run BookShots.Zoo 70
+beast a_songbird Songbird 120 6 900 675 2.6 8
+# ---- neighbours again
+run Bot.Meet kid 4
+wait 3
+folk p_pip kid 2.35 5 800 940
+run Bot.Meet keeper 4
+wait 3
+folk p_sol keeper 2.7 5 800 940
+at -86 -181 -70 14.5 Clear 3
+wait 4
+run Bot.Meet miller 4
+wait 3
+folk p_bram miller 2.2 5 800 940
+# ---- rising air, and gliding
+at 90 214 90 10 Clear 2
+run Bot.Put 90.4 34 213.9 60
+wait 0.4
+run Bot.Jump 3
+wait 1.2
+cam move_rise_0 60 7 -1 1 50 900 1035
+wait 1.5
+cam move_rise_1 60 7 -1.5 1 50 900 1035
+wait 1.5
+cam move_rise_2 120 7 -1.5 1 50 900 1035
+wait 1.5
+cam move_rise_3 160 7 0.5 1 50 900 1035
+at 24 -290 150 10 Clear 2
+go 2.4
+cam move_swim_0 50 4 0.9 0.5 42 900 675
+cam move_swim_1 120 4 0.9 0.5 42 900 675
+stop
+run UiSetup.Late 0,1,2,3,4 false all true 10
+run UiSetup.Book 0
+wait 3
+sheet map
+run UiSetup.Book -1
+wait 1
+at 0 -60 0 15.5 Fair 2
+look 0
+cam look_natural 150 5 2.2 1.2 55 900 765
+look 1
+cam look_golden 150 5 2.2 1.2 55 900 765
+look 2
+cam look_watercolour 150 5 2.2 1.2 55 900 765
+look 3
+cam look_moonlight 150 5 2.2 1.2 55 900 765
+look 4
+cam look_oldfilm 150 5 2.2 1.2 55 900 765
+look -1

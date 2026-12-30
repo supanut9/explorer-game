@@ -1,0 +1,41 @@
+{
+  "saving": {
+    "journeys": 1,
+    "when": "After the opening, when you find a journal entry, wake a place or the whale, take a photo, pause, return to the title, or the app is suspended or closes normally during a journey. While playing, the game saves again if 60 seconds have passed since the last save.",
+    "kept": "The game remembers the explorer, day and real island hour, play time, discoveries, awakened places, progress, photo links, map trail, last spread and read pages. Settings have their own file.",
+    "location": "The folder containing Photos holds stillwind-save.json, its previous copy stillwind-save.old.json and stillwind-settings.json. A new copy is written separately before replacing the last one. The game can try the old copy if it cannot load the current one.",
+    "continue_game": "Choose “Continue” to return to the last safe ground and facing direction. Flying, swimming, riding the whale or standing on a rowboat leaves the earlier safe spot in place. If blocked, the game looks nearby. Without a saved spot you start on the pier. If you quit before the whale page was recorded, the ending can play again.",
+    "new_game": "Choose “New Game”. With a journey in progress you see “This starts a new game. Your old one ends.” You can go back before choosing red or teal. Choosing an explorer starts day 1 on the pier with an empty book. The game tries to put the previous save aside with “before” and the date and time in its name. Only the current journey has a Continue button. Old photo files stay on disk.",
+    "source": "Core/Progress.cs:10-25; UI/SaveSystem.cs:16-44,89-140,169-210,240-258,313-340,376-390; UI/UiRoot.cs:67-69,120-138,167-170,196-202; UI/PhotoMode.cs:421; UI/Journey.cs:39-75,133-142; UI/ExplorerChoice.cs:149-154,182-207; UI/TitleScreen.cs:80-89"
+  },
+  "photos": {
+    "mac": "~/Library/Application Support/unity.Explorer Game.Stillwind/Photos",
+    "mac_if_already_present": "~/Library/Application Support/Explorer Game/Stillwind/Photos",
+    "windows": "%USERPROFILE%\\AppData\\LocalLow\\Explorer Game\\Stillwind\\Photos",
+    "find": "After taking a photo, choose “Open the photo folder” in photo mode. On Mac the game uses the second location if its parent folder already exists.",
+    "original": "A PNG at the full pixel size of the game window or screen, with the controls hidden. File size varies. Names start with Stillwind and include the date and time.",
+    "prints": "The Prints folder beside Photos holds 480 × 360 pixel JPEG copies. The latest matching photo can replace a journal sketch. The home album keeps up to 60 choices and protects pictures chosen for frames. Older originals stay in Photos.",
+    "source": "Assets/Game/Editor/Stillwind/Builder.cs:126-132; UI/SaveSystem.cs:89; UI/PhotoMode.cs:41,75,383-421; UI/PhotoAlbum.cs:16,33-53,139-167,196-223; docs/planning/stillwind-handoff.md:102-104; https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/application/persistentdatapath"
+  },
+  "quit": {
+    "steps": [
+      "Press Escape or Start to pause.",
+      "Check for “Your game is saved.” If you see “Your game could not be saved. Is the disk full?” check free space before leaving.",
+      "Choose “Save and go to main menu”, then “Quit”."
+    ],
+    "closing": "On normal exit the game waits for pending saves and photos. It also saves settings if their page is still open.",
+    "source": "Core/GameInput.cs:199; UI/PauseMenu.cs:37-41,144; UI/UiRoot.cs:120-127,167-177; UI/Journey.cs:137-144; UI/TitleScreen.cs:199-211; UI/PhotoAlbum.cs:208"
+  },
+  "two_minutes": {
+    "title": "After 25 seconds without input the title menu fades away. The first touch brings it back.",
+    "screen": "After more than two idle minutes on the title, in pause or in the journal, the display may sleep according to the computer’s own settings. In play, films and photo mode the wait is 15 minutes. The game stays open.",
+    "input": "A held key, mouse movement, a left or right click, a controller button or a clear stick movement resets the wait. Switching to another window lets the display rest immediately. Time and music wait in the background.",
+    "source": "World/DisplayCare.cs:12-48; UI/TitleScreen.cs:11,252-270; Assets/Game/Editor/Stillwind/Builder.cs:133"
+  },
+  "system": {
+    "mac": "The Mac app needs Apple silicon, M1 or newer. On a MacBook Air M1 at 2880 × 1800 on Medium, two full-screen tests averaged 59.5 and 57.1 frames per second. The game drew the world at a lower resolution and enlarged it. The fanless Mac warmed up during testing.",
+    "windows": "A 64-bit Windows app was built. The M25 handoff says nobody had run it on a PC. Windows performance and minimum hardware remain untested.",
+    "controls": "Keyboard and mouse or a gamepad. On Mac, C is a convenient key for walking softly.",
+    "source": "README.md:13-30,35-36; Assets/Game/Editor/Stillwind/Builder.cs:47,126-136; docs/planning/stillwind-handoff.md:8-9,76,100-109; docs/ai-evaluation.md:56,229"
+  }
+}

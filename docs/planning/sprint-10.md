@@ -138,5 +138,12 @@ Each lane edits only its own folders. Shared contracts are in `Assets/Game/Still
 - Files: `.gitattributes`, `.gitignore`, `Packages`, `ProjectSettings`, `Assets/Settings`
 - Acceptance: the project opens in Unity 6000.7.1f1 without questions, and pictures, sounds and models are stored in Git LFS.
 
+### EG-84 Game book
+- Story Order: `24.13`
+- Status: in progress
+- Owner: `Docs`
+- Files: `docs/game-book`, `Assets/Game/Editor/Stillwind/BookShots.cs`
+- Acceptance: a book for players shows how to play, every place, neighbour, house, animal, thing and find of version 2.0.0, with pictures from the game itself.
+
 ## Status
 The game is finished enough to play. What is still open: [stillwind-handoff.md](stillwind-handoff.md).

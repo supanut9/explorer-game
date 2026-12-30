@@ -1,0 +1,34 @@
+run UiSetup.Late 0,1,2,3,4 false - true 10
+wait 2
+at -136 -146 -40 10 Clear 3
+beast a_sheep Sheep 60 6 900 675 2 18
+at 48 12 40 10 Clear 3
+beast a_rabbit Rabbit 60 8 900 675 2.8 32
+at -8 -204 90 10 Clear 3
+beast a_cat Cat 60 8 900 675 3 28
+beast a_dog Dog 60 6 900 675 2.6 14
+at 109 34 90 10 Clear 3
+beast a_duck Duck 80 6 900 675 2.2 14
+crowd a_dragonfly _dragonflies _fliers 1.1 14 6 900 675
+at 6 -256 180 10 Clear 3
+beast a_gull Gull 90 8 900 675 2.8 5
+crowd a_fish _fish _kinds 2.6 40 6 900 675
+crowd a_distant_birds _far _birds 16 -8 5 900 675
+at 150 -214 180 10 Clear 3
+beast a_crab Crab 60 6 900 675 3 20
+at 0 -203 40 9 Clear 5
+beast a_songbird Songbird 120 6 900 675 2.6 8
+at 20 -4 40 10 Clear 3
+crowd a_butterfly _butterflies _fliers 0.8 14 8 900 675
+at -138 2 -60 8.5 Clear 3
+beast a_deer Deer 90 7 900 675 1.2 8
+at -123 -9 -90 17 Clear 3
+beast a_fox Fox 60 8 900 675 2.6 18
+at 112 34 90 17 Clear 3
+beast a_frog Frog 60 6 900 675 2.6 22
+at -123 -9 -90 19.3 Clear 3
+beast a_owl Owl 60 8 900 675 2.8 4
+at 20 -295 180 11 Clear 6
+beast a_sea_turtle Turtle 90 6 900 675 2.4 34
+at 18 -336 180 11 Clear 6
+crowd a_manta_ray _mantas _rays 7 45 6 900 675

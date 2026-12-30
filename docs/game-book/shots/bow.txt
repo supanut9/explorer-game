@@ -1,0 +1,15 @@
+run UiSetup.Late 0,1,2,3,4 false - true 10
+at -20 -60 90 17.4 Shower 4
+run Bot.Weather Clearing
+wait 6
+abs bow_0 -20 -60 4 60 -56 14 74 1280 800
+wait 6
+abs bow_1 -20 -60 4 60 -56 14 74 1280 800
+wait 8
+abs bow_2 -20 -60 4 60 -56 14 74 1280 800
+abs bow_3 -60 -230 6 40 -190 22 74 1280 800
+at 20 -90 270 7.2 Shower 4
+run Bot.Weather Clearing
+wait 12
+abs bow_4 20 -90 6 -70 -140 20 74 1280 800
+abs bow_5 40 -240 6 -60 -190 24 74 1280 800

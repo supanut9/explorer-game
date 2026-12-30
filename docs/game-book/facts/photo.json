@@ -1,0 +1,232 @@
+[
+  {
+    "name": "The Camera",
+    "keyboard_mouse": "P",
+    "gamepad": "D-pad up",
+    "what": "Open directly or choose “Take a photo” while paused. There are no weather, frame or sticker controls. For different weather, use the barometer at home before opening the camera.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:69, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17, UI/PauseMenu.cs:39, Homes/YourThings.cs:999"
+  },
+  {
+    "name": "Move",
+    "keyboard_mouse": "W A S D, Shift for speed",
+    "gamepad": "Left stick",
+    "what": "Fly in the direction of the view, up to 25 m from your explorer. The camera slides along obstacles.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:464, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Look around",
+    "keyboard_mouse": "Mouse",
+    "gamepad": "Right stick",
+    "what": "Turn and look up or down. Camera speed and Reverse up and down still apply.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:452, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Down and up",
+    "keyboard_mouse": "Q and E",
+    "gamepad": "LB and RB",
+    "what": "Lower or raise the camera.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:466, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Menu",
+    "keyboard_mouse": "Arrows and Enter",
+    "gamepad": "D-pad and A",
+    "what": "Move up or down to choose a row. Move left or right to change it. Confirm buttons with Enter or A. Pad labels here use Xbox buttons. On PlayStation use Cross for A, Circle for B, Triangle for Y, L1 and R1 for LB and RB, R2 for RT and Share or Create for View.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:325, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17, UI/UiFocus.cs:210"
+  },
+  {
+    "name": "Mouse pointer",
+    "keyboard_mouse": "Tab or Right button",
+    "gamepad": "",
+    "what": "Switch between looking around and clicking the menu. The words along the bottom also work as buttons.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:189, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Colours",
+    "keyboard_mouse": "F or Left and Right",
+    "gamepad": "Y or D-pad left and right",
+    "what": "Cycle the colours. F and Y work without selecting this row.",
+    "options": [
+      "Natural",
+      "Golden",
+      "Watercolour",
+      "Moonlight",
+      "Old Film"
+    ],
+    "source": "UI/PhotoMode.cs:70, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17, UI/PhotoLooks.cs:11"
+  },
+  {
+    "name": "Pose",
+    "keyboard_mouse": "Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Available on the ground. The camera starts with the current moment. After choosing a pose you can cycle through the four gestures. Time runs briefly so the pose can settle.",
+    "options": [
+      "none",
+      "wave",
+      "cheer",
+      "sit",
+      "stretch"
+    ],
+    "source": "UI/PhotoMode.cs:274, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Zoom",
+    "keyboard_mouse": "Wheel or Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Change the lens from 16 mm for a wide view to 120 mm for a close view.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:97, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Blur",
+    "keyboard_mouse": "Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Start with no blur. Raise it to soften things away from the focus distance.",
+    "options": [
+      "none",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "source": "UI/PhotoMode.cs:73, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "More",
+    "keyboard_mouse": "Enter",
+    "gamepad": "A",
+    "what": "Show the extra camera settings. This hides the folder button.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:218, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Open the photo folder",
+    "keyboard_mouse": "Enter or click",
+    "gamepad": "A",
+    "what": "Opens Photos in the computer’s file browser. It appears on the short menu when a saved PNG exists or just after a shot. Choose Less if the long menu is open.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:223, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17, UI/PhotoAlbum.cs:33, UI/PhotoAlbum.cs:44, UI/PhotoMode.cs:417"
+  },
+  {
+    "name": "Eyes look",
+    "keyboard_mouse": "Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Turn your explorer’s gaze towards the camera or ahead.",
+    "options": [
+      "forward",
+      "at the camera"
+    ],
+    "source": "UI/PhotoMode.cs:312, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Tilt",
+    "keyboard_mouse": "Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Roll the view from −45° to 45°. Set 0° for a level horizon.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:100, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Focus",
+    "keyboard_mouse": "Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Use auto to focus on the middle of the view or set a distance up to 120 m. Raise Blur to see the difference.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:501, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Brightness",
+    "keyboard_mouse": "Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Lighten or darken the picture from −2.0 to +2.0. Start at 0.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:101, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Time of day",
+    "keyboard_mouse": "Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Change the light across a full day. The original hour returns when you leave.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:443, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17, UI/PhotoMode.cs:255"
+  },
+  {
+    "name": "Time",
+    "keyboard_mouse": "Left and Right",
+    "gamepad": "D-pad left and right",
+    "what": "Slow runs at 12 percent speed. The camera starts slow on the ground below 1 m/s and stopped otherwise. Changing a pose or gaze briefly lets time move.",
+    "options": [
+      "slow",
+      "stopped"
+    ],
+    "source": "UI/PhotoMode.cs:149, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17, UI/PhotoMode.cs:48"
+  },
+  {
+    "name": "Grid lines",
+    "keyboard_mouse": "Enter",
+    "gamepad": "A",
+    "what": "Show or hide guides for lining up the picture. The guides stay out of the saved photo.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:313, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Hide this menu",
+    "keyboard_mouse": "Enter",
+    "gamepad": "A or View",
+    "what": "Hide the controls and keep shooting. Bring them back with Esc, Tab or right click, or with B, Menu or View on a pad.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:329, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Less",
+    "keyboard_mouse": "Enter",
+    "gamepad": "A",
+    "what": "Return to the short menu.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:218, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Subject",
+    "keyboard_mouse": "",
+    "gamepad": "",
+    "what": "Aim at a discovery. Its title appears if known. An unfamiliar subject can show “What is that?”.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:356, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Take a photo",
+    "keyboard_mouse": "Space or left click while looking around",
+    "gamepad": "RT",
+    "what": "Save the full view without the interface. Use Space while the pointer is active. A small print shows where the picture went.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:383, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  },
+  {
+    "name": "Saved pictures",
+    "keyboard_mouse": "",
+    "gamepad": "",
+    "what": "Find full PNG files in Photos inside the Stillwind save folder. Names follow Stillwind yyyy-MM-dd HH.mm.ss.png. Small JPEG copies go in Prints. The album keeps 60 names. New shots replace older pictures on the same journal page but keep the old files on disk. Your house has six frames.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:415, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17, UI/PhotoAlbum.cs:138, UI/SaveSystem.cs:89, ../Editor/Stillwind/Builder.cs:126, Homes/HomeFurnish.cs:74"
+  },
+  {
+    "name": "Close the camera",
+    "keyboard_mouse": "Esc or P, or select and press Enter",
+    "gamepad": "B or Menu, or select and press A",
+    "what": "Show the menu first if hidden. Closing returns you to the original view and hour.",
+    "options": [],
+    "source": "UI/PhotoMode.cs:334, UI/PhotoMode.cs:11, UI/PhotoMode.cs:70, UI/PhotoMode.cs:325, Core/GameInput.cs:189, UI/UiKeys.cs:17"
+  }
+]

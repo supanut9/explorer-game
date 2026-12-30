@@ -1,0 +1,31 @@
+{
+  "tabs": [
+    "Map",
+    "Landmarks",
+    "To try",
+    "Places",
+    "Animals",
+    "Sky"
+  ],
+  "opening": "Press Tab or J, or Select on a controller. The newest unread find opens first. Otherwise the book remembers your spread. M or right on the direction pad opens the map directly.",
+  "page_turning": "Q goes back and E goes forward. You can also use the shoulder buttons, wheel, trackpad or page corners. Click a tab or use Use and Sprint on a controller. Choose a found card with the arrows and Enter or Space to look closer. Back puts it down. Escape or the journal key closes the book. There are nine spreads. Each discovery page holds up to four cards.",
+  "marks": "A dashed frame and ? leave room for a discovery. Read the clue below it. Visiting a sleeping place adds the rest of its clue. A new sketch draws itself beside “new!” and a matching album photo can take its place. Leaving the spread marks both pages as read. For the six sleeping places, approach within 45 m, or 75 m for the Heart Tree, to learn more.",
+  "counting": "The headings count finds in each group. Landmarks starts at six and grows to seven when the whale wakes. Things to Try has 10, Places 10, Animals 13 and The Sky 6. The whole book counts all 46 from the start.",
+  "map_page": {
+    "left": "The Island",
+    "right": "Six Sleeping Places",
+    "guide": "North is up. The arrow shows where you are and which way you face. The large red ? suggests a destination. A clue can reveal a sleeping place. After hearing someone speak or one awakening, all six can be marked. Choose a pin for a clue or note. Eight visited places also have pins. Wren’s door can become the next destination. A dashed pencil line follows your travels. The page gives the day, time of day and location. Point to a pin or petal to read it and select it to turn to its page.",
+    "flower": "Each waking opens a petal. Choose one for its clue or note. Leave them unselected to see the count and what to do next."
+  },
+  "last_page": {
+    "heading": "So Far",
+    "contents": "Day, time played, photos and discoveries, ending with “There is no hurry.”",
+    "complete": "I have found everything. I am not leaving."
+  },
+  "all_found": {
+    "title": "The Last Page",
+    "text": "The book is full. Stay as long as you like.",
+    "flower": "All 46 things found. The book is full."
+  },
+  "source": "Core/GameInput.cs:191-207; UI/JournalScreen.cs:12-18,156-225,320,488-527; UI/JournalPages.cs:81-104,140-189,317-384,417-449,531-572; UI/HintLine.cs:403; UI/ToastCards.cs:60; UI/HudScreen.cs:79; UI/JournalScreen.cs:12,442-445; UI/JournalPages.cs:193-206; UI/HintLine.cs:361,382-400"
+}

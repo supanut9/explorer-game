@@ -27,6 +27,8 @@ Open `Assets/Scenes/Stillwind.unity` in Unity and press Play. If this computer a
 | Journal, map | Tab, M | Select, D-pad right |
 | Photo, pause | P, Esc | D-pad up, Start |
 
+The [game book](docs/game-book/Stillwind-Game-Book.pdf) shows how to play and everything there is to find, with pictures.
+
 The pause menu shows the same list for whatever you are holding. The Mac app needs a Mac with an Apple chip (M1 or newer).
 
 ## Getting Started

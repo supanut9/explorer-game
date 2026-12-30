@@ -656,3 +656,10 @@
   - Files: `.gitattributes`, `.gitignore`, `Packages`, `ProjectSettings`, `Assets/Settings`
   - Acceptance: the project opens in Unity 6000.7.1f1 without questions, and pictures, sounds and models are stored in Git LFS.
   - Sprint detail: `docs/planning/sprint-10.md`
+- Story 24.13: Game book
+  - Tracking ID: `EG-84`
+  - Status: in progress
+  - Owner: `Docs`
+  - Files: `docs/game-book`, `Assets/Game/Editor/Stillwind/BookShots.cs`
+  - Acceptance: a book for players shows how to play, every place, neighbour, house, animal, thing and find of version 2.0.0, with pictures from the game itself.
+  - Sprint detail: `docs/planning/sprint-10.md`

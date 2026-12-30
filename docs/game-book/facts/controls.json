@@ -1,0 +1,105 @@
+[
+  {
+    "action": "walk and swim",
+    "keyboard_mouse": "W A S D",
+    "gamepad": "Left stick",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "look around",
+    "keyboard_mouse": "Mouse",
+    "gamepad": "Right stick",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "see nearer or farther",
+    "keyboard_mouse": "Wheel",
+    "gamepad": "RS",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "use things, talk, get up",
+    "keyboard_mouse": "E",
+    "gamepad": "X",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "jump, and again in the air: glide",
+    "keyboard_mouse": "Space",
+    "gamepad": "A",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "hold it to run",
+    "keyboard_mouse": "Shift",
+    "gamepad": "RT",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "hold it to walk softly",
+    "keyboard_mouse": "Ctrl",
+    "gamepad": "",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "throw or use what you hold",
+    "keyboard_mouse": "Left button",
+    "gamepad": "LT",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "wave",
+    "keyboard_mouse": "G",
+    "gamepad": "D-pad down",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "journal",
+    "keyboard_mouse": "Tab",
+    "gamepad": "View",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "map",
+    "keyboard_mouse": "M",
+    "gamepad": "D-pad right",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "take a photo",
+    "keyboard_mouse": "P",
+    "gamepad": "D-pad up",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "walk on by itself",
+    "keyboard_mouse": "R",
+    "gamepad": "",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "tap it once to run",
+    "keyboard_mouse": "Right Shift",
+    "gamepad": "",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "action": "walk as well",
+    "keyboard_mouse": "Arrows",
+    "gamepad": "",
+    "source": "UI/KeySlip.cs:9, UI/UiKeys.cs:17, UI/UiKeys.cs:34"
+  },
+  {
+    "notes": [
+      "The page changes with your device and keyboard layout. These are the usual English keys and Xbox labels. Blank rows are hidden on a pad. The last three keyboard rows appear under “With one hand”.",
+      "On Mac the soft walk key reads “C”. Ctrl and C both work. On a pad tilt the left stick gently.",
+      "For DualShock and DualSense, RS is R3, X is Square, A is Cross, RT is R2 and LT is L2. View is Share on DualShock and Create on DualSense. On Switch, X is Y, A is B, RT is ZR, LT is ZL and View is Minus.",
+      "Move the mouse or slide a finger on the trackpad to look. Scroll with the wheel or two fingers to change distance. Click the right stick to cycle distances.",
+      "Enter also interacts, J opens the journal and Y also uses an item. The label changes while Y is pressed. Esc or Menu pauses.",
+      "Tap to interact. Hold for actions with a filling bar. On the mill lever, lamp wheel and bell log a quick tap under 0.35 seconds keeps your grip until the next press. Hold Use and release to throw.",
+      "Tap Right Shift while moving to keep running until you stop. While walking on by yourself, tap Shift to change pace.",
+      "To turn off tips, pause, open Settings and clear Show tips."
+    ],
+    "source": "UI/KeySlip.cs:42, UI/UiKeys.cs:17, Core/GameInput.cs:106, Core/GameInput.cs:184, Player/CameraRig.cs:287, Player/PlayerActor.cs:223, Landmarks/LandmarkMath.cs:110, UI/SettingsPage.cs:47, UI/SettingsPage.cs:52"
+  }
+]
