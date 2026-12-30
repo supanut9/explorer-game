@@ -1,0 +1,51 @@
+// A square of ground around the player that remembers feet: grass stays bent for a while, prints in sand and snow longer.
+// The square wraps around, so walking never moves the picture, it only clears the strip that comes into view.
+#pragma kernel Remember
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/Common.hlsl"
+#include "Packages/com.unity.render-pipelines.core/ShaderLibrary/GlobalSamplers.hlsl"
+#include "Assets/Art/Shaders/SwGlobals.hlsl"
+#include "Assets/Art/Shaders/Water/SwSea.hlsl"
+#define N 512
+Texture2D<float4> _Before;
+RWTexture2D<float4> _After;
+StructuredBuffer<float4> _Stamps; // two per stamp: xz, radius, strength / walking direction xz, print depth, unused
+int _StampCount;
+int4 _Cells;        // centre now, centre before
+float4 _Keep;       // size of a cell, what is left of bending, flattening and prints after this step
+float _Wash;        // 1: look whether the sea runs over the sand right now
+
+[numthreads(8, 8, 1)]
+void Remember(uint3 id : SV_DispatchThreadID)
+{
+    int2 p = (int2)id.xy;
+    int2 w = p + N * (int2)floor((float2)(_Cells.xy + (N / 2 - 1) - p) / N);
+    int2 o = w - _Cells.zw;
+    float4 v = _Before[id.xy];
+    if (any(o < -(N / 2)) || any(o >= N / 2)) v = 0;
+    v *= float4(_Keep.yy, _Keep.z, _Keep.w);
+    float2 xz = ((float2)w + 0.5) * _Keep.x;
+    UNITY_BRANCH if (_Wash > 0.5 && v.a > 0.004)
+    {
+        float ground = SwHeight(xz);
+        if (ground < 1.5 && SwShoreAt(xz, ground).height > ground + 0.01) v.a *= 0.35; // a wave needs a second to smooth the sand
+    }
+    for (int i = 0; i < _StampCount; i++)
+    {
+        float4 a = _Stamps[i * 2], b = _Stamps[i * 2 + 1];
+        float2 d = xz - a.xy;
+        float r = length(d) / max(a.z, 0.01);
+        if (r < 1.0)
+        {
+            float f = saturate((1.0 - r * r) * 1.6) * a.w;
+            float2 push = normalize(d + b.xy * a.z * 0.6 + 1e-4);
+            v.rg = lerp(v.rg, push * min(a.w, 1.0), saturate(f));
+            v.b = max(v.b, f); // above 1: something lies here
+            // a boot is longer than wide, everything else is round
+            float walks = dot(b.xy, b.xy);
+            float2 way = walks > 0.01 ? b.xy / sqrt(walks) : float2(0, 1);
+            float sole = walks > 0.01 ? length(float2(dot(d, way), dot(d, float2(-way.y, way.x)) * 1.9)) / max(a.z, 0.01) : r;
+            v.a = max(v.a, saturate((1.0 - sole) / 0.32) * b.z);
+        }
+    }
+    _After[id.xy] = v;
+}
